@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-11-28T04:14:54.370Z",
+ "updatedAt": "2026-11-29T03:15:43.324Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -31510,6 +31510,699 @@
    },
    "errors": [
     "tagged-content-fail, lists-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://www.fastlane.nsf.gov/NSFHelp/Printdocs/FastLane_Help/pd_fastlane_registration/pd_fastlane_registration.pdf": {
+   "checkedAt": "2026-11-29T03:14:58.502Z",
+   "week": "2026-W48",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "connection reset"
+   ]
+  },
+  "https://www.nsf.gov/bio/pubs/reports/npgi_five_year_plan_2009_2013.pdf": {
+   "checkedAt": "2026-11-29T03:15:09.953Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/cise/aci/cif21/CIF21Vision2012current.pdf": {
+   "checkedAt": "2026-11-29T03:15:12.255Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/cise/aci/cif21/DataVision2012.pdf": {
+   "checkedAt": "2026-11-29T03:15:14.628Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/cise/aci/taskforces/TaskForceReport_Data.pdf": {
+   "checkedAt": "2026-11-29T03:15:16.936Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/cise/aci/taskforces/TaskForceReport_Software.pdf": {
+   "checkedAt": "2026-11-29T03:15:19.871Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/eng/eccs/nanotechnology_infrastructure_workshop_report.pdf": {
+   "checkedAt": "2026-11-29T03:15:22.635Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/home/crssprgm/nano/04044_report.pdf": {
+   "checkedAt": "2026-11-29T03:15:24.910Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/broadeningparticipation/resources/BIO_BroadeningParticipation_2021_BR_v1Bmt_508_Final.pdf": {
+   "checkedAt": "2026-11-29T03:15:27.625Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oia/activities/ceose/reports/2019-2020-ceose-letter-to-colleagues-508.pdf": {
+   "checkedAt": "2026-11-29T03:15:29.949Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oia/publications/Broader_Impacts.pdf": {
+   "checkedAt": "2026-11-29T03:15:31.554Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/opp/antarct/aca/nsf01151/aca4_permit.pdf": {
+   "checkedAt": "2026-11-29T03:15:34.177Z",
+   "week": "2026-W48",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2018/nsf18521/nsf18521.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.306Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "60810c7b6bdea0859412ef9ce766a8a5",
+   "bytes": 715871,
+   "etag": "W/\"60810c7b6bdea0859412ef9ce766a8a5\"",
+   "lastModified": "Sat, 27 Jan 2024 02:04:12 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2018-11-07",
+    "title": "NSF/CASIS Collaboration on Fluid Dynamics and Particulate and Multiphase Processes Research on the International Space Station to Benefit Life on Earth (nsf18521) | NSF – National Science Foundation",
+    "pages": 13,
+    "words": 7873,
+    "images": 10,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2019/nsf19532/nsf19532.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.307Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "eee2093b790b88f4e52f3e86e1a6f5a6",
+   "bytes": 761811,
+   "etag": "W/\"eee2093b790b88f4e52f3e86e1a6f5a6\"",
+   "lastModified": "Sat, 27 Jan 2024 02:02:19 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-01-15",
+    "title": "Enabling Quantum Leap: Quantum Idea Incubator for Transformational Advances in Quantum Systems (QII - TAQS) (nsf19532) | NSF - National Science Foundation",
+    "pages": 15,
+    "words": 10398,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2019/nsf19567/nsf19567.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.308Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "2c6585ee4c09c304906630c47d80cf4f",
+   "bytes": 870980,
+   "etag": "W/\"2c6585ee4c09c304906630c47d80cf4f\"",
+   "lastModified": "Sat, 27 Jan 2024 02:01:42 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-10-26",
+    "title": "Science and Technology Centers: Integrative Partnerships (nsf19567) | NSF – National Science Foundation",
+    "pages": 16,
+    "words": 12574,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2021/nsf21507/nsf21507.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.308Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "5dfa7bfcd1716d299b5e81c316735a7a",
+   "bytes": 1442691,
+   "etag": "W/\"5dfa7bfcd1716d299b5e81c316735a7a\"",
+   "lastModified": "Sat, 27 Jan 2024 01:58:43 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-02-13",
+    "title": "Plant Genome Research Program (PGRP) (nsf21507) | NSF - National Science Foundation",
+    "pages": 13,
+    "words": 9287,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2021/nsf21601/nsf21601.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.309Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "6781f155f2c4f49dba8bb7942182d98b",
+   "bytes": 366919,
+   "etag": "W/\"6781f155f2c4f49dba8bb7942182d98b\"",
+   "lastModified": "Thu, 23 Jan 2025 18:56:27 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-23",
+    "title": "2024 American National Election Study Competition (ANES) (nsf21601)  | NSF - National Science Foundation",
+    "pages": 13,
+    "words": 9579,
+    "images": 3,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "fail",
+     "headings": "fail",
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, figures missing alt text (count=91), headings-skip, lists-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22631/nsf22631.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.309Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "5c1dd88102d96a448d297dc2929d0e68",
+   "bytes": 967410,
+   "etag": "W/\"5c1dd88102d96a448d297dc2929d0e68\"",
+   "lastModified": "Sat, 27 Jan 2024 01:54:20 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-02-22",
+    "title": "Computer and Information Science and Engineering (CISE): Core Programs (nsf22631) | NSF - National Science Foundation",
+    "pages": 17,
+    "words": 11789,
+    "images": 4,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf.gov/attachments/304552/public/POSE_Phase_I_Reviewer_Training_Final.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.309Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "6cc0eea093da9811c4af63dc3148b2fa",
+   "bytes": 519610,
+   "etag": "W/\"6cc0eea093da9811c4af63dc3148b2fa\"",
+   "lastModified": "Mon, 28 Jul 2025 15:29:09 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/304552/public/POSE_Phase_I_Reviewer_Training_Final.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-06-15",
+    "title": "PowerPoint Presentation",
+    "pages": 23,
+    "words": 1386,
+    "images": 22,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": null,
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=12), headings-warn, "
+   ]
+  },
+  "https://nsf.gov/attachments/305691/public/POSE_Phase_II_Reviewer_Training_Final.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.310Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "29d11ff5e8984620a5b63cc2c2b86ca3",
+   "bytes": 541959,
+   "etag": "W/\"29d11ff5e8984620a5b63cc2c2b86ca3\"",
+   "lastModified": "Mon, 28 Jul 2025 15:30:13 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/305691/public/POSE_Phase_II_Reviewer_Training_Final.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-12-13",
+    "title": "PowerPoint Presentation",
+    "pages": 23,
+    "words": 1465,
+    "images": 22,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": null,
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=13), headings-warn, "
+   ]
+  },
+  "https://www.nsf.gov/attachments/305691/public/POSE_Phase_II_Proposal_Preparation_Submission_and_Review_Sep_2022.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.310Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "d67ad7daf823b2e070d41ede42e70f9e",
+   "bytes": 430295,
+   "etag": "W/\"d67ad7daf823b2e070d41ede42e70f9e\"",
+   "lastModified": "Mon, 28 Jul 2025 15:30:13 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/305691/public/POSE_Phase_II_Proposal_Preparation_Submission_and_Review_Sep_2022.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-09-16",
+    "title": "PowerPoint Presentation",
+    "pages": 28,
+    "words": 1867,
+    "images": 29,
+    "category": "Procurement",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": null,
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=69), headings-none, "
+   ]
+  },
+  "https://www.nsf.gov/attachments/305691/public/POSE_Phase_II_Webinar_Presentation_Sep_2022.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.310Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "7f4fa0bf20b0b8eed891e48f25c4bb16",
+   "bytes": 571105,
+   "etag": "W/\"7f4fa0bf20b0b8eed891e48f25c4bb16\"",
+   "lastModified": "Mon, 28 Jul 2025 15:30:12 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/305691/public/POSE_Phase_II_Webinar_Presentation_Sep_2022.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-09-16",
+    "title": "PowerPoint Presentation",
+    "pages": 35,
+    "words": 1939,
+    "images": 35,
+    "category": "Slides",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": null,
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=31), headings-warn, "
+   ]
+  },
+  "https://www.nsf.gov/attachments/308362/public/NSF-PEL-23-627-Webinar-FINAL.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.311Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "732187f199a6d791a7cb2b83fc5a9550",
+   "bytes": 362673,
+   "etag": "W/\"732187f199a6d791a7cb2b83fc5a9550\"",
+   "lastModified": "Mon, 28 Jul 2025 15:43:55 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/308362/public/NSF-PEL-23-627-Webinar-FINAL.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-10-30",
+    "title": "NSF 23-627Ideas Lab: Personalized Engineering Learning (PEL)",
+    "pages": 32,
+    "words": 2724,
+    "images": 7,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "lists-warn, "
+   ]
+  },
+  "https://www.nsf.gov/attachments/309157/public/SRS-webinar-2024-03-05.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.311Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "1af467958a88097190ac68988b37b026",
+   "bytes": 1339001,
+   "etag": "W/\"1af467958a88097190ac68988b37b026\"",
+   "lastModified": "Mon, 28 Jul 2025 15:43:46 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/309157/public/SRS-webinar-2024-03-05.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-03-25",
+    "title": "Sustainable Regional Systems Research Networks (SRS RNs, NSF 24-533)",
+    "pages": 18,
+    "words": 1320,
+    "images": 36,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": []
+  },
+  "https://www.nsf.gov/bfa/dias/policy/papp/pappg17_1/environimpacts_checklist.pdf": {
+   "checkedAt": "2026-11-29T03:15:43.312Z",
+   "week": "2026-W48",
+   "httpStatus": 200,
+   "md5": "ffd8d030a631ad4ecb1e1b93dc84542f",
+   "bytes": 373744,
+   "etag": "W/\"ffd8d030a631ad4ecb1e1b93dc84542f\"",
+   "lastModified": "Mon, 12 May 2025 18:27:50 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/files/environmental-impacts-checklist.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2016-12-16",
+    "title": null,
+    "pages": 9,
+    "words": 3598,
+    "images": 0,
+    "category": "Policy",
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": "fail",
+     "taggedForms": "fail",
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, forms-fail, forms-untagged, "
    ]
   }
  }
