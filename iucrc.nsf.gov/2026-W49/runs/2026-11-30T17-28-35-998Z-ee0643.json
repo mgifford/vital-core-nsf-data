@@ -1,0 +1,129 @@
+{
+ "runId": "2026-11-30T17-28-35-998Z-ee0643",
+ "week": "2026-W49",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T17:28:39.527Z",
+ "scanned": [
+  "d797819d7f930736",
+  "aae5682a223b2c9a",
+  "a8c2bba5974cfa78",
+  "a0d39f043cb71f24",
+  "60b512933bde72e6",
+  "a84a4674073a0d29",
+  "530f658744e31525",
+  "b27f6c93e53005f3",
+  "d271b2cdf5b82275",
+  "4ee7f78f50c84454",
+  "7b8d424dc4fcb7b3",
+  "15da606d5e971918",
+  "8567f6dd7035b14f",
+  "cca2f520c8377229",
+  "102f751138d824f0",
+  "3f548323a950c140",
+  "743b68bcbe8ee18b",
+  "89aeca6c9b3a7051",
+  "b8cc7a0997ef8184",
+  "9de9dab646bde450",
+  "1969de495e88916a",
+  "420e3a390cda9835",
+  "7bf418d9c009a882",
+  "1d474bbbcc2f3e78",
+  "bf72588c17844bc9"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 199,
+  "checked": 199,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://usdairy.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying"
+    ]
+   },
+   {
+    "url": "https://www.amd.com/en.html",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-soil-technologies-soiltech",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/2"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "axe": 23,
+  "resources": 23,
+  "images": 23,
+  "standards": 11,
+  "third-party": 7,
+  "link-check": 23,
+  "plain-language": 11,
+  "alfa": 13,
+  "lighthouse": 4,
+  "tech": 1,
+  "deprecated-html": 1,
+  "public-interest": 2,
+  "security": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T17:31:34.159Z"
+}
