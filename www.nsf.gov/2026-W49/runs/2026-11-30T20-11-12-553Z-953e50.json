@@ -1,0 +1,287 @@
+{
+ "runId": "2026-11-30T20-11-12-553Z-953e50",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T20:11:16.456Z",
+ "scanned": [
+  "0ee9a9034cb28a81",
+  "36457d5dbe5a1d69",
+  "8adbb70f2d9abf54",
+  "abde18218a4ae37c",
+  "e7f4fee7414f609f",
+  "127ee834a6c20678",
+  "e2588e52e28d234b",
+  "6a92d65837087bf0",
+  "15e028c19fba16c6",
+  "4d29ddd0c3e2fddc",
+  "0f710ace94075343",
+  "6b4cde5e4a91be16",
+  "0da092a274b8eb73",
+  "65f010459545151c",
+  "849903538f812dd0",
+  "641bf322b5ec7de8",
+  "9ac3ff0fc8c84e1a",
+  "9ca3b09e2ca9f6e7",
+  "a69fcc7c17774acd",
+  "744a6ba45bedc437",
+  "76b1bfe0f631006c",
+  "d26a480eae292031",
+  "be989a171c750530",
+  "882397bf06662027"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 273,
+  "checked": 273,
+  "brokenCount": 20,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/events/boosting-research-ideas-transformative-equitable-advances-0",
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation",
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-how-write-great-nsf-proposal/2024-04-10",
+     "https://www.nsf.gov/events/cybersecurity-innovation-cyberinfrastructure-cici-program-0/2023-01-10",
+     "https://www.nsf.gov/events/revolutionizing-engineering-departments-program-webinar",
+     "https://www.nsf.gov/events/opp-postdoctoral-research-fellowship-information-webinar",
+     "https://www.nsf.gov/news/national-secure-data-service-demonstration-project-builds",
+     "https://www.nsf.gov/news/nsf-announces-new-initiative-launch-scale-new-generation",
+     "https://www.nsf.gov/news/nsf-doe-announce-partnership-science-engineering-research",
+     "https://www.nsf.gov/funding/opportunities/cer-ceramics",
+     "https://www.nsf.gov/geo/opp/updates/funding-opportunity-facilitator-polar-science-technology",
+     "https://www.nsf.gov/events/engineering-research-center-program-qa-webinar",
+     "https://www.nsf.gov/reports/statistics/doctorate-recipients-us-universities-2019",
+     "https://www.nsf.gov/funding/opportunities/robert-noyce-teacher-scholarship-program/5733/nsf21-578",
+     "https://www.nsf.gov/funding/opportunities/dcl-fy-2013-career-life-balance-clb-supplemental-funding/nsf13-109",
+     "https://www.nsf.gov/funding/opportunities/world-class-activities-supported-bes/13514/14879",
+     "https://www.nsf.gov/events/ati-pi-meeting/2025-10-07",
+     "https://www.nsf.gov/funding/opportunities/academic-research-infrastructure-program-recovery/503380/nsf09-562",
+     "https://www.nsf.gov/reports/performance/office-inspector-general-semiannual-report-congress-march-1",
+     "https://www.nsf.gov/policies/document/general-programmatic-terms-conditions-ptcs-technical",
+     "https://www.nsf.gov/funding/opportunities/geomm-geomechanics-geomaterials/13350/pd12-1634",
+     "https://www.nsf.gov/news/week-nsf-director-panchanathan-26",
+     "https://www.nsf.gov/funding/opportunities/lsamp-louis-stokes-alliances-minority-participation/13646/nsf11-543",
+     "https://www.nsf.gov/policies/document/general-programmatic-terms-conditions-ptc-center-research"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2018/07/Addressing-Americas-Reskilling-Challenge.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "http://gnu.org/licenses/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/ehr/Materials/AC_ReEnvisioning_Report_Sept_2014.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.aacu.org/pkal/sourcebook",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/crssprgm/nano/reports/ICA2_Workshop_Report_2018.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2018/12/STEM-Education-Strategic-Plan-2018.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-how-write-great-nsf-proposal/2024-04-10"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/category/blog/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-how-write-great-nsf-proposal/2024-04-10"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_px76poMQT7mygiXEs9c1Iw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-how-write-great-nsf-proposal/2024-04-10"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_5_jYZqBnS0e1__w7WCevoQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/cybersecurity-innovation-cyberinfrastructure-cici-program-0/2023-01-10"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_1l92UxZ1TbCunBaSwVzhwg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-announces-new-initiative-launch-scale-new-generation"
+    ]
+   },
+   {
+    "url": "https://www.energy.gov/eere/articles/us-department-energy-and-national-science-foundation-announce-continual-collaboration",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-doe-announce-partnership-science-engineering-research"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/programs/ari/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/academic-research-infrastructure-program-recovery/503380/nsf09-562"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf09051",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/academic-research-infrastructure-program-recovery/503380/nsf09-562"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 10,
+  "resources": 24,
+  "images": 24,
+  "standards": 15,
+  "public-interest": 1,
+  "tech": 3,
+  "link-check": 24,
+  "third-party": 7,
+  "plain-language": 9,
+  "deprecated-html": 1,
+  "lighthouse": 3,
+  "security": 1,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T20:15:13.456Z"
+}
