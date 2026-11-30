@@ -1,0 +1,302 @@
+{
+ "runId": "2026-11-30T13-24-27-699Z-7289cd",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T13:24:28.241Z",
+ "scanned": [
+  "14aa053b9566ec6e",
+  "225157fbc25c1e63",
+  "055e7c402abaacc7",
+  "3ad66571a9f4fb16",
+  "09776a6d08257212",
+  "54e002e84fb8e510",
+  "1c68ec65218bdf80",
+  "c82f65ce66c5fa6f",
+  "68e659eb6a16e822",
+  "6fdc8c6ba7da0199",
+  "32dbb2b3cb9ccbaf",
+  "b0bb7784841ed172",
+  "135b6eb1de83b1ff",
+  "b765401b14f8ea05",
+  "7ab606fcac3a01a1",
+  "c2e4c640678b6720",
+  "037ef9c01c6757ea",
+  "c29c4bbbc6acecd6",
+  "a8aebed41a61ac2b",
+  "1cbd2d326b270763",
+  "ab150b5ddef8396d",
+  "db539421e31e3d74"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 286,
+  "checked": 286,
+  "brokenCount": 22,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/biocomplexity-environment-integrated-research-education/5374/nsf02-167",
+     "https://www.nsf.gov/news/historic-records-provide-new-insight",
+     "https://www.nsf.gov/funding/opportunities/civic-civic-innovation-challenge/505728/nsf20-562",
+     "https://www.nsf.gov/funding/opportunities/msprf-mathematical-sciences-postdoctoral-research-fellowships",
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-mid-career-advancement",
+     "https://www.nsf.gov/sbe",
+     "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation",
+     "https://www.nsf.gov/funding/opportunities/extreems-qed-expeditions-training-research-education-mathematics/504765/nsf12-606/solicitation",
+     "https://www.nsf.gov/funding/opportunities/nsfcasis-collaboration-tissue-engineering-mechanobiology/505735/nsf25-513",
+     "https://www.nsf.gov/funding/opportunities/ca-ddrig-cultural-anthropology-program-doctoral-dissertation-research/505057/updates",
+     "https://www.nsf.gov/funding/opportunities/hcc-human-centered-computing/503302/103511",
+     "https://www.nsf.gov/funding/initiatives/ige/updates/ige-graduate-stem-awards-fostering",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/jionghua-judy-jin",
+     "https://www.nsf.gov/funding/opportunities/archiving-discovering-data-metadata-generated-through/505157/nsf15-543",
+     "https://www.nsf.gov/science-matters/nsfstories-what-magic-school-bus-can-teach-us-about-science",
+     "https://www.nsf.gov/funding/opportunities/bpc-broadening-participation-computing/505891/nsf21-571",
+     "https://www.nsf.gov/funding/opportunities/dcl-doe-water-power-technologies-office-nsf-engineering-research/nsf23-119",
+     "https://www.nsf.gov/notices/general/nsf-fy-2020-budget-request-congress-summary-brochure",
+     "https://www.nsf.gov/events/deb-virtual-office-hour-dear-colleague-letters/2024-10-21",
+     "https://www.nsf.gov/events/geoinformatics-webinar",
+     "https://www.nsf.gov/reports/statistics/us-residing-doctoral-scientists-engineers-report-modest",
+     "https://www.nsf.gov/funding/opportunities/juno-japan-us-network-opportunity/504949/nsf21-624"
+    ]
+   },
+   {
+    "url": "https://metrolabnetwork.org/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/civic-civic-innovation-challenge/505728/nsf20-562"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-mid-career-advancement"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/category/blog/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-mid-career-advancement"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_o96VJl6eREaLxDiUaOWI-A",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-mid-career-advancement"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation",
+     "https://www.nsf.gov/funding/opportunities/extreems-qed-expeditions-training-research-education-mathematics/504765/nsf12-606/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/CustomerSupport",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation",
+     "https://www.nsf.gov/funding/opportunities/extreems-qed-expeditions-training-research-education-mathematics/504765/nsf12-606/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation",
+     "https://www.nsf.gov/funding/opportunities/extreems-qed-expeditions-training-research-education-mathematics/504765/nsf12-606/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oci/cif21/cybinf_list.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/extreems-qed-expeditions-training-research-education-mathematics/504765/nsf12-606/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/microsites/ostp/pcast-engage-to-excel-final_feb.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/extreems-qed-expeditions-training-research-education-mathematics/504765/nsf12-606/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/extreems-qed-expeditions-training-research-education-mathematics/504765/nsf12-606/solicitation"
+    ]
+   },
+   {
+    "url": "http://nsf.gov/staff/sub_div.jsp?org=IIS&orgId=3945&from_org=IIS",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hcc-human-centered-computing/503302/103511"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/iis/hcc_pgm12.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hcc-human-centered-computing/503302/103511"
+    ]
+   },
+   {
+    "url": "https://new.acpt.nsf.gov/funding/initiatives/ige/updates/ige-graduate-stem-awards-fostering-entrepreneurship",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/initiatives/ige/updates/ige-graduate-stem-awards-fostering"
+    ]
+   },
+   {
+    "url": "https://www.americanscientist.org/article/the-95-percent-solution",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/nsfstories-what-magic-school-bus-can-teach-us-about-science"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/2021/03/08/explore-our-blog/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-dear-colleague-letters/2024-10-21"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-dear-colleague-letters/2024-10-21"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-dear-colleague-letters/2024-10-21"
+    ]
+   },
+   {
+    "url": "http://www07.grants.gov/applicants/app_help_reso.jsp",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/extreems-qed-expeditions-training-research-education-mathematics/504765/nsf12-606/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/geo-ci/geoinformatics/Geoinformatics-program-webinar-NSF-23-594-Aug2023.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/geoinformatics-webinar"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/geo-ci/geoinformatics/geoinformations-program-webinar-aug2023.mp4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/geoinformatics-webinar"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 4,
+  "axe": 22,
+  "plain-language": 13,
+  "resources": 22,
+  "images": 22,
+  "standards": 14,
+  "third-party": 5,
+  "link-check": 22,
+  "alfa": 14,
+  "security": 4,
+  "lighthouse": 7,
+  "deprecated-html": 3,
+  "tech": 4,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T13:29:04.283Z"
+}
