@@ -1,0 +1,275 @@
+{
+ "runId": "2026-11-30T15-56-54-380Z-91372e",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T15:56:57.733Z",
+ "scanned": [
+  "ecb746c5a6b7b0e0",
+  "eb47da20389c5553",
+  "12a9d87514400ac9",
+  "2083260c60e04a23",
+  "09a4a44077e895a7",
+  "f172cefc9cf85d53",
+  "d5ba1f718182ea0b",
+  "9314d17fdd0b709e",
+  "ea354bc0b35ab6bc",
+  "3dfa61b307adad1c",
+  "d9188979c3f39cb0",
+  "847a60662b84d109",
+  "ec4c603e7aedaffe",
+  "1653d0145bcb6704",
+  "aa31b70425d27f94",
+  "de30db74e742da6c",
+  "420679f7a8702133",
+  "11da9c94037d93d9",
+  "6d045a2437700214",
+  "26471c187169f251",
+  "bfdf495306678d23",
+  "c81ce98d45383974"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 257,
+  "checked": 257,
+  "brokenCount": 18,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf15-118",
+     "https://www.nsf.gov/funding/opportunities/opportunities-small-business-phase-ii-partnerships/503355/103618",
+     "https://www.nsf.gov/news/nsf-joins-uspto-council-inclusive-innovation",
+     "https://www.nsf.gov/funding/opportunities/itest-innovative-technology-experiences-students-teachers",
+     "https://www.nsf.gov/events/cise-msi-research-expansion-program-webinar/2021-11-15",
+     "https://www.nsf.gov/events/webinar-nsf-swiss-nsf-lead-agency-opportunity/2023-06-27",
+     "https://www.nsf.gov/events/2022-arctic-pre-field-season-meeting/2022-06-27",
+     "https://www.nsf.gov/reports/performance/fy-2021-agency-financial-report",
+     "https://www.nsf.gov/funding/opportunities/drrg-disaster-resilience-research-grants/505790/updates/105882",
+     "https://www.nsf.gov/funding/information/dcl-announcement-intent-use-asynchronous-review-mechanism/nsf13-119",
+     "https://www.nsf.gov/policies/document/prospective-new-awardee-guide-january-2017/pnag171",
+     "https://www.nsf.gov/funding/opportunities/pacsp-partnership-advance-conservation-science-practice/506082/updates/112296",
+     "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/bert-w-omalley",
+     "https://www.nsf.gov/funding/opportunities/golife-genealogy-life/5129/nsf03-536",
+     "https://www.nsf.gov/events/webinar-pipp-phase-ii-centers-program-0/2023-08-21",
+     "https://www.nsf.gov/events/nsf-information-intelligent-systems-office-hours",
+     "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation",
+     "https://www.nsf.gov/events/nsf-mcb-virtual-office-hour/2025-10-08",
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560",
+     "https://www.nsf.gov/events/chemistry-research-experiences-undergraduates-reu-program/2024-06-07",
+     "https://www.nsf.gov/funding/opportunities/hegs-human-environment-geographical-sciences-program/nsf21-623"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2001/nsf012/nsf0102_1.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rtg-research-training-groups-mathematical-sciences/5732/nsf04-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation"
+    ]
+   },
+   {
+    "url": "http://grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf15-118"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/staff/staff_bio.jsp?lan=spanchan&org=NSF&from_org=",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-joins-uspto-council-inclusive-innovation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_8VxeczcTSSmQy_yIYh4iHQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/cise-msi-research-expansion-program-webinar/2021-11-15"
+    ]
+   },
+   {
+    "url": "https://nsf.govhttps//www.iarpccollaborations.org/members/events/22745",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/2022-arctic-pre-field-season-meeting/2022-06-27"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/NSFSWISS/nsf-swiss.jsp.",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/webinar-nsf-swiss-nsf-lead-agency-opportunity/2023-06-27"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_56OlrHxHT0CBLZxMvqVpFA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-information-intelligent-systems-office-hours"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_d7Ds_omTRia0m6NAxrhihw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-mcb-virtual-office-hour/2025-10-08"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIscuivpj0iHiKio_5BXDEfhM-7PJlsybE%20",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/chemistry-research-experiences-undergraduates-reu-program/2024-06-07"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "resources": 22,
+  "images": 22,
+  "standards": 12,
+  "link-check": 22,
+  "alfa": 12,
+  "plain-language": 11,
+  "public-interest": 4,
+  "third-party": 7,
+  "deprecated-html": 3,
+  "lighthouse": 2,
+  "sustainability": 2,
+  "tech": 2,
+  "security": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T16:00:25.340Z"
+}
