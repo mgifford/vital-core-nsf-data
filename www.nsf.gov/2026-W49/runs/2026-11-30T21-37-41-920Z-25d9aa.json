@@ -1,0 +1,364 @@
+{
+ "runId": "2026-11-30T21-37-41-920Z-25d9aa",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T21:37:44.651Z",
+ "scanned": [
+  "b991db0d4ce520e8",
+  "4efaf941f6c19418",
+  "04d5356d11840b7b",
+  "b2f36b535ac2f3f3",
+  "f2d9b45aa0424cc1",
+  "0cfdca0cf45e089a",
+  "f89f75de0013a05b",
+  "22b22cdf5eacc648",
+  "fadf5f56654cd46f",
+  "bb3073618288cec2",
+  "7d7ee83b580d6fb9",
+  "a37ba7b9953f0a4f",
+  "1859dd0613933f58",
+  "9675df0b05581bc2",
+  "2490aa94ce4b1a73",
+  "2fdef673568d6d0d",
+  "ed57ab8694eb900f",
+  "1612325a5b863afe",
+  "e4b344c4e45a7323",
+  "329886ca41b919fe",
+  "7d6e6ff762b2117b",
+  "9d3f5ff0ced991cb",
+  "e6bb63f0e74c84db"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 378,
+  "checked": 378,
+  "brokenCount": 30,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-brite-fellows-explore-diverse-bold-engineering-research",
+     "https://www.nsf.gov/funding/information/faq-regional-resilience-innovation-incubator-r2i2",
+     "https://www.nsf.gov/funding/opportunities/dcl-mps-lsamp-bridge-doctorate-bd-phase-iii-lsamp-alliances/nsf04-038",
+     "https://www.nsf.gov/funding/opportunities/iusepfe-red-iuseprofessional-formation-engineers-revolutionizing/nsf15-607",
+     "https://www.nsf.gov/about/history/big-ideas",
+     "https://www.nsf.gov/funding/opportunities/dcl-incorporating-human-behavior-epidemiological-models-ihbem/nsf22-054",
+     "https://www.nsf.gov/funding/opportunities/rsb-decision-frameworks-multi-hazard-resilient-sustainable/6192/nsf07-506",
+     "https://www.nsf.gov/events/intro-nsf-tech-labs-rfi/2026-01-14",
+     "https://www.nsf.gov/funding/opportunities/csbe-center-synthesis-biological-evolution/5360/nsf03-570",
+     "https://www.nsf.gov/events/slightly-improved-approximation-algorithm-traveling",
+     "https://www.nsf.gov/events/nsf-career-webinar-engineering-education-research-proposals-0",
+     "https://www.nsf.gov/science-matters/why-are-supercomputers-so-important-covid-19-research",
+     "https://www.nsf.gov/virtual-backgrounds/beautiful-earth",
+     "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-conduct-experimental-research",
+     "https://www.nsf.gov/events/deb-virtual-office-hours-how-write-great-budget/2023-02-13",
+     "https://www.nsf.gov/funding/opportunities/moms-mechanics-materials-structures/13355/pd19-1630",
+     "https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs/nsf12-589",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/yoky-matsuoka",
+     "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-program-phase-i/505233/nsf21-562/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ags-ic-infrastructure-cluster/506311/updates/111223",
+     "https://www.nsf.gov/events/nsf-dst-india-collaborative-research-opportunities-webinar/2023-07-11"
+    ]
+   },
+   {
+    "url": "https://nca2023.globalchange.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/faq-regional-resilience-innovation-incubator-r2i2"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2004/nsf042/5.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-mps-lsamp-bridge-doctorate-bd-phase-iii-lsamp-alliances/nsf04-038"
+    ]
+   },
+   {
+    "url": "https://giesbusiness.illinois.edu/bridging-disciplinary-divides-conference",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-incorporating-human-behavior-epidemiological-models-ihbem/nsf22-054"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_rjzKZULsRzaKB8g4F1tzBQ?utm_medium=email&utm_source=govdelivery",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/intro-nsf-tech-labs-rfi/2026-01-14"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_jdCKRE_eQ9KFiX5Pvof34w",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/slightly-improved-approximation-algorithm-traveling"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/yhFjYGHCTYOO7e58BndW1A",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-career-webinar-engineering-education-research-proposals-0"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/coronavirus-simulations-completed-supercomputer",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/why-are-supercomputers-so-important-covid-19-research"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/how-risk-are-you-getting-virus-airplane",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/why-are-supercomputers-so-important-covid-19-research"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/2021/03/08/explore-our-blog/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hours-how-write-great-budget/2023-02-13"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hours-how-write-great-budget/2023-02-13"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hours-how-write-great-budget/2023-02-13"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/fastlane/form-prep-3/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-program-phase-i/505233/nsf21-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsfiip.force.com/sbir",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-program-phase-i/505233/nsf21-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/fastlane/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-program-phase-i/505233/nsf21-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/registration/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-program-phase-i/505233/nsf21-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/resources/awardees/phase-1/bootcamp/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-program-phase-i/505233/nsf21-562/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-program-phase-i/505233/nsf21-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-program-phase-i/505233/nsf21-562/solicitation"
+    ]
+   },
+   {
+    "url": "http://spoofer.cmand.org/index.php",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://fasterdata.es.net/fasterdata/science-dmz/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oci/taskforces/TaskForceReport_CampusBridging.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf16-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_hJiq4_CfQra6V2wpgFx4Hw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-dst-india-collaborative-research-opportunities-webinar/2023-07-11"
+    ]
+   },
+   {
+    "url": "https://new.nsf.gov/funding/opportunities/ags-ic-infrastructure-cluster%22HYPERLINK%20%22https://new.nsf.gov/funding/opportunities/ags-ic-infrastructure-cluster",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ags-ic-infrastructure-cluster/506311/updates/111223"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 11,
+  "plain-language": 9,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "third-party": 7,
+  "deprecated-html": 3,
+  "standards": 15,
+  "security": 2,
+  "public-interest": 3,
+  "lighthouse": 1,
+  "tech": 1,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T21:41:16.289Z"
+}
