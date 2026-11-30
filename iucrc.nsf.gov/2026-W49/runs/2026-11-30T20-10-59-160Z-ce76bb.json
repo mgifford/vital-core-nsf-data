@@ -1,0 +1,161 @@
+{
+ "runId": "2026-11-30T20-10-59-160Z-ce76bb",
+ "week": "2026-W49",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T20:11:02.663Z",
+ "scanned": [
+  "132bd42e74987681",
+  "73c4d8fa77c40f86",
+  "a61512c1f52d06c4",
+  "b316c4fe06fe4692",
+  "4dde3ff038aa5b63",
+  "e0ea06998adb4334",
+  "aa2bb65a27d91da0",
+  "5f203d98fb8735bf",
+  "e7565176cdb66f56",
+  "ed854310377f66f4",
+  "aa3335b6ac950ef7",
+  "47fb30f3fb860e81",
+  "3d60f0b7dd49562d",
+  "681e71c352c6327d",
+  "bf2665a589266a3b",
+  "970e2491656bd049",
+  "6fcb309ae5c223d9",
+  "af0a446423d7aaa7",
+  "7697a5f0d56621a1",
+  "f4dde08c846d9326",
+  "2114299063fcd666",
+  "a565d36ae70a47eb",
+  "308e0488f8896ccc",
+  "e0923ae76e0412ad",
+  "aff84d2f5d0bb447"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 240,
+  "checked": 240,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://www.cimsepp.org/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp"
+    ]
+   },
+   {
+    "url": "https://www.wright.edu/center-for-surveillance-research",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-surveillance-research"
+    ]
+   },
+   {
+    "url": "https://www.raytheon.com/cyber",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-soil-technologies-soiltech",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment"
+    ]
+   },
+   {
+    "url": "http://www.ststnett.no/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation"
+    ]
+   },
+   {
+    "url": "https://www.analog.com/en/index.html",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic"
+    ]
+   },
+   {
+    "url": "http://www.analog.com/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 15,
+  "deprecated-html": 2,
+  "resources": 22,
+  "images": 22,
+  "standards": 15,
+  "third-party": 4,
+  "link-check": 22,
+  "plain-language": 12,
+  "security": 3,
+  "sustainability": 2,
+  "public-interest": 1,
+  "lighthouse": 2,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T20:13:55.601Z"
+}
