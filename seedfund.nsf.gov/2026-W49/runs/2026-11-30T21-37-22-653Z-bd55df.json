@@ -1,0 +1,144 @@
+{
+ "runId": "2026-11-30T21-37-22-653Z-bd55df",
+ "week": "2026-W49",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T21:37:23.115Z",
+ "scanned": [
+  "94f0f62fa7fdcb56",
+  "7f4d7dabaa8b80d2",
+  "56bea2833609a4ce",
+  "b54cab956d10a25e",
+  "1e1d872ee9f27751",
+  "cd72a4c70c69e2ee",
+  "33c648652f128614",
+  "1b4cbbc886dc0b5e",
+  "a2ed6f19b525a9f7",
+  "47d8a6f639bbbf3e",
+  "f1655b7e1fd5f362",
+  "72f6fbee2733615b",
+  "6f34c1d2cc5dfe08",
+  "5b79f2f0c445cfaa",
+  "10d1ce1721aa70e1",
+  "f771ef44db8cd5bd",
+  "86ff29184c5769a3",
+  "06eb0ba2067ac460",
+  "77588d37b08f7cc1",
+  "1584845e17444853",
+  "444489e1fe93c7cf",
+  "bbbfc2dec227eb46",
+  "263b5f0f7a1eda3f",
+  "79d7f2f6895f3691",
+  "4afcd32f8ce11070"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 130,
+  "checked": 130,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://betahatch.com/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/beta-hatch"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/resources/awardees/supplement/overview/[/assets/files/awardees/ED-Supp-Template.docx](https://seedfund.nsf.gov/assets/files/awardees/ED-Supp-Template.docx)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
+    ]
+   },
+   {
+    "url": "https://iperf.asee.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
+    ]
+   },
+   {
+    "url": "http://www.medeciphersolutions.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=medecipher-inc"
+    ]
+   },
+   {
+    "url": "http://www.betahatch.com/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=beta-hatch-inc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 13,
+  "resources": 25,
+  "images": 25,
+  "third-party": 7,
+  "link-check": 25,
+  "plain-language": 6,
+  "standards": 12,
+  "tech": 4,
+  "security": 3,
+  "lighthouse": 4,
+  "sustainability": 4,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T21:40:25.277Z"
+}
