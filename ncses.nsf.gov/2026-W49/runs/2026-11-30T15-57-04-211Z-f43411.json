@@ -1,0 +1,110 @@
+{
+ "runId": "2026-11-30T15-57-04-211Z-f43411",
+ "week": "2026-W49",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T15:57:04.822Z",
+ "scanned": [
+  "675b37620b7dc1eb",
+  "b49502cb9470e5e7",
+  "0d2a842e860a3488",
+  "4074a1edd680525a",
+  "8025a17a75046587",
+  "f3719cdfa3604755",
+  "077fc4475a1a56fa",
+  "d9da2b40678203c4",
+  "52c0387a24975628",
+  "e3520f5c616196c1",
+  "007bbdc1c1b91278",
+  "817bffa2dcceda23",
+  "12431d42b8ec5212",
+  "d4bb8f2d2fbc1d58",
+  "a1d7c5f731e4d356",
+  "5db8bca1095a1b26",
+  "1325636c823879a0",
+  "67c12f5721898fe1",
+  "3a34e181adfa8d6d",
+  "7501535016fd6341",
+  "768cf9aad1632e38",
+  "c0b67176a36dc224"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3336,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf23315/report",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20245/table/LBR-4"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 11,
+  "resources": 22,
+  "images": 22,
+  "third-party": 8,
+  "link-check": 22,
+  "plain-language": 15,
+  "standards": 9,
+  "sustainability": 5,
+  "deprecated-html": 2,
+  "security": 2,
+  "lighthouse": 2,
+  "tech": 1,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 10,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T16:01:25.370Z"
+}
