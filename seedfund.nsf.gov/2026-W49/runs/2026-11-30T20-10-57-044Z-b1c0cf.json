@@ -1,0 +1,121 @@
+{
+ "runId": "2026-11-30T20-10-57-044Z-b1c0cf",
+ "week": "2026-W49",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T20:10:59.807Z",
+ "scanned": [
+  "5b9835460684d33e",
+  "bcc61f4b956fe7f9",
+  "2c3429cb0f1c19cb",
+  "a4f1401416e2c30f",
+  "37f31e50e185f52b",
+  "b4a93d7a357cf1c9",
+  "7b009c7ab289e7fd",
+  "2b3e18622e7c42d2",
+  "d8651b69c99af8d8",
+  "178212f4f90f7411",
+  "578dadf4bf5c2077",
+  "433af29e40536a77",
+  "cbc187adecb5df78",
+  "c9456120041df621",
+  "8a9fca0dc624c9a6",
+  "0cbf349d3fa6dd86",
+  "e5224464a2ad175c",
+  "938fa446dfc51a59",
+  "26d7366c0016deef",
+  "bab790cacaaa0822",
+  "b3adc0513b872fc0",
+  "547ece7cf590ac8c",
+  "6a459802d03748da",
+  "2885181a4600863e",
+  "9c5d33415d141a88"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 114,
+  "checked": 114,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.usmd.edu/newsroom/news/2397",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/minnowtech"
+    ]
+   },
+   {
+    "url": "https://www.skiptek.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/SkipTechnology"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 16,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "alfa": 13,
+  "standards": 13,
+  "public-interest": 3,
+  "lighthouse": 2,
+  "third-party": 5,
+  "tech": 2,
+  "sustainability": 1,
+  "security": 4,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T20:13:30.648Z"
+}
