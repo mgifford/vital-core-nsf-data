@@ -1,6 +1,6 @@
 {
  "domain": "seedfund.nsf.gov",
- "updatedAt": "2026-11-26T21:54:10.760Z",
+ "updatedAt": "2026-12-01T03:06:19.660Z",
  "links": {
   "https://relavomedical.com/": {
    "status": 0,
@@ -21,13 +21,14 @@
    "status": 500,
    "reason": "HTTP 500",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W43",
     "2026-W44",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/apply/full-proposal"
    ]
@@ -110,27 +111,20 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W43",
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 6,
+   "weeksBroken": 7,
    "foundOn": [
-    "https://seedfund.nsf.gov/centers/ceps/liquid-metal-based-thermal-interface-materials-keep-microelectronics-cool",
-    "https://seedfund.nsf.gov/centers/ceps/novel-aerogel-based-insulation-may-transform-building-efficiency",
-    "https://seedfund.nsf.gov/centers/ceps/high-carotenoid-orange-corn-promises-nutritional-enhancement",
-    "https://seedfund.nsf.gov/centers/ceps/paper-coating-enables-worlds-first-water-filter-for-pennies",
-    "https://seedfund.nsf.gov/centers/ceps/combating-pests-with-a-new-class-of-rna-based-pesticides",
-    "https://seedfund.nsf.gov/centers/ceps/novel-additives-promise-strong-lightweight-composites-for-commercial-transportation",
-    "https://seedfund.nsf.gov/centers/ceps/a-novel-low-cost-sustainable-process-to-produce-silicon-carbide",
-    "https://seedfund.nsf.gov/centers/ceps/industrial-3d-printing-surges-forward-with-high-performance-elastomers",
     "https://seedfund.nsf.gov/centers/ceps/a-sustainable-alternative-to-performance-plastics-makes-a-debut",
-    "https://seedfund.nsf.gov/centers/ceps/novel-rnai-technology-targets-leading-global-crop-pest"
+    "https://seedfund.nsf.gov/centers/ceps/redefining-protein-therapeutics-with-an-expanded-amino-acid-universe"
    ]
   },
   "http://www.pcka.com/": {
@@ -183,33 +177,35 @@
    ]
   },
   "https://nsf.gov/staff/staff_bio.jsp?lan=spanchan&org=EF&from_org=EF": {
-   "status": 404,
-   "reason": "HTTP 404",
+   "status": 410,
+   "reason": "HTTP 410",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W43",
     "2026-W44",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/press"
    ]
   },
   "https://www.nsf.gov/staff/": {
-   "status": 404,
-   "reason": "HTTP 404",
+   "status": 410,
+   "reason": "HTTP 410",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W43",
     "2026-W44",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/press"
    ]
@@ -248,29 +244,30 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W43",
     "2026-W44",
     "2026-W45",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
-    "https://seedfund.nsf.gov/resources/awardees/supplement/overview",
-    "https://seedfund.nsf.gov/resources/awardees/supplement/additional"
+    "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
    ]
   },
   "http://www.miradatechnologies.com/": {
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W44",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W44"
+    "2026-W44",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=mirada-technologies-inc"
    ]
@@ -323,11 +320,12 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W44",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W44"
+    "2026-W44",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/history/details?company=medecipher-inc"
    ]
@@ -669,16 +667,17 @@
   },
   "https://www.skiptek.com/": {
    "status": 0,
-   "reason": "EAI_AGAIN",
+   "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
-    "https://seedfund.nsf.gov/showcase/news"
+    "https://seedfund.nsf.gov/news/SkipTechnology"
    ]
   },
   "https://www.nrel.gov/news/press/2024/more-awards-given-out-than-ever-before-at-2024-industry-growth-forum.html": {
@@ -715,15 +714,16 @@
    "status": 0,
    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
-    "https://seedfund.nsf.gov/showcase/news"
+    "https://seedfund.nsf.gov/news/minnowtech"
    ]
   },
   "https://www.sdbj.com/manufacturing/making-market-headway-with-microplastics-solution/": {
@@ -743,13 +743,14 @@
    "status": 500,
    "reason": "HTTP 500",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W45",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/history/details?company=beta-hatch-inc"
    ]
@@ -904,13 +905,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W45",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
    ]
@@ -1000,11 +1002,12 @@
    "status": 500,
    "reason": "HTTP 500",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/news/beta-hatch"
    ]
@@ -1550,6 +1553,19 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=crookes-research-llc"
+   ]
+  },
+  "https://www.nsf.gov/staff/orglist.jsp": {
+   "status": 410,
+   "reason": "HTTP 410",
+   "firstSeen": "2026-W49",
+   "lastSeen": "2026-W49",
+   "_weeks": [
+    "2026-W49"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://seedfund.nsf.gov/press"
    ]
   }
  }

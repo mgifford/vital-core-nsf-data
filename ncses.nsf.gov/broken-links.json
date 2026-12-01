@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-11-26T21:54:09.126Z",
+ "updatedAt": "2026-12-01T03:06:17.418Z",
  "links": {
   "http://ncses.nsf.gov/pubs/nsf23300/": {
    "status": 0,
@@ -972,49 +972,38 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W45",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb202332/table/SHED-11",
-    "https://ncses.nsf.gov/pubs/nsb202332/table/SAHED-1",
-    "https://ncses.nsf.gov/pubs/nsbsep20261/translation-to-impact-u-s-and-global-science-technology-and-innovation-output-2",
-    "https://ncses.nsf.gov/pubs/nsb202332/table/SHED-6",
-    "https://ncses.nsf.gov/pubs/nsb20261/path-to-stem-employment",
-    "https://ncses.nsf.gov/pubs/nsb20261/executive-summary",
-    "https://ncses.nsf.gov/pubs/nsb20223/data/table/SHED-5",
-    "https://ncses.nsf.gov/pubs/nsbsep20261/supplemental-tables",
-    "https://ncses.nsf.gov/pubs/nsb202332/table/SHED-5"
+    "https://ncses.nsf.gov/pubs/nsbsep20261/notes",
+    "https://ncses.nsf.gov/pubs/nsb202332/data"
    ]
   },
   "https://www.sbir.gov/sbirsearch/award/all": {
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-21",
-    "https://ncses.nsf.gov/pubs/nsb20204/supplemental-tables",
-    "https://ncses.nsf.gov/pubs/nsb20262",
-    "https://ncses.nsf.gov/pubs/nsb20241/data",
-    "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-60",
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-18",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-34",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-68",
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-D",
-    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-D"
+    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-29",
+    "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-18",
+    "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-35",
+    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-21"
    ]
   },
   "http://ncses.nsf.gov/search?aois=STEM+Education&query=&topics=Family+Characteristics": {
@@ -1693,13 +1682,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/surveys/earned-doctorates/2023"
+    "https://ncses.nsf.gov/surveys/early-career-doctorates/2017"
    ]
   },
   "https://ncsesdata.nsf.gov/herd/2015/html/HERD2015_DST_13.html": {
@@ -2587,21 +2577,16 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-21",
-    "https://ncses.nsf.gov/pubs/nsb20241/data",
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-18",
-    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-D",
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-13",
-    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-23",
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-G",
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-35"
+    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-29",
+    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-21"
    ]
   },
   "https://www.src.isr.umich.edu/": {
@@ -2975,6 +2960,94 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsf21315"
+   ]
+  },
+  "https://ncses.nsf.gov/indicators/methodology": {
+   "status": 0,
+   "reason": "UND_ERR_CONNECT_TIMEOUT",
+   "firstSeen": "2026-W49",
+   "lastSeen": "2026-W49",
+   "_weeks": [
+    "2026-W49"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20205/technical-appendix",
+    "https://ncses.nsf.gov/pubs/nsb20245/data",
+    "https://ncses.nsf.gov/pubs/nsbsep20261",
+    "https://ncses.nsf.gov/pubs/nsb202333/table/SPBS-28",
+    "https://ncses.nsf.gov/pubs/nsb20225/figure/RD-3",
+    "https://ncses.nsf.gov/pubs/nsb20205/global-trade-in-high-and-medium-high-r-d-intensive-products",
+    "https://ncses.nsf.gov/pubs/nsb20241/figure/INV-6",
+    "https://ncses.nsf.gov/pubs/nsb20223/demographic-attributes-of-s-e-degree-recipients",
+    "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-21",
+    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-40"
+   ]
+  },
+  "https://www.oecd.org/sti/ind/49894138.pdf": {
+   "status": 410,
+   "reason": "HTTP 410",
+   "firstSeen": "2026-W49",
+   "lastSeen": "2026-W49",
+   "_weeks": [
+    "2026-W49"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20205/technical-appendix"
+   ]
+  },
+  "https://www.mckinsey.com/~/media/McKinsey/Industries/Advanced%20Electronics/Our%20Insights/How%20artificial%20intelligence%20can%20deliver%20real%20value%20to%20companies/MGI-Artificial-Intelligence-Discussion-paper.ashx": {
+   "status": 0,
+   "reason": "ERR_HTTP2_STREAM_ERROR",
+   "firstSeen": "2026-W49",
+   "lastSeen": "2026-W49",
+   "_weeks": [
+    "2026-W49"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20205/technical-appendix"
+   ]
+  },
+  "https://www.strategyand.pwc.com/innovation1000": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W49",
+   "lastSeen": "2026-W49",
+   "_weeks": [
+    "2026-W49"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20205/technical-appendix"
+   ]
+  },
+  "https://ncses.nsf.gov/pubs/nsf23315/report": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W49",
+   "lastSeen": "2026-W49",
+   "_weeks": [
+    "2026-W49"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20245/data",
+    "https://ncses.nsf.gov/pubs/nsb20245/table/LBR-4"
+   ]
+  },
+  "https://ncses.nsf.gov/wmpd/": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W49",
+   "lastSeen": "2026-W49",
+   "_weeks": [
+    "2026-W49"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/surveys/early-career-doctorates/2017"
    ]
   }
  }
