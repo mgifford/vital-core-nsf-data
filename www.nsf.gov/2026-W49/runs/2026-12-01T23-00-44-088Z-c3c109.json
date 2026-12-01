@@ -1,0 +1,194 @@
+{
+ "runId": "2026-12-01T23-00-44-088Z-c3c109",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T23:00:45.828Z",
+ "scanned": [
+  "5fc0704115ec5a95",
+  "6ba56e8c9b3b1249",
+  "5ac828601225cf36",
+  "c27fc7ec37faf03d",
+  "4af32948047fc7a6",
+  "db8a71f4eb00bd60",
+  "d465080a4734544e",
+  "7cddcb9d0ca70f9b",
+  "fd85abe2f095da68",
+  "dd80b0a471a69a82",
+  "279bc602f3ecb3b8",
+  "5b5ce050627b033a",
+  "49e529e4d4d1642a",
+  "31b8281bf6978155",
+  "62464beea2e1e9d6",
+  "346d48e30a8dd09a",
+  "a0e1a9f30ccf2766",
+  "76d01232e3baf566"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 274,
+  "checked": 274,
+  "brokenCount": 10,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/msprf-mathematical-sciences-postdoctoral-research-fellowships/updates/115702",
+     "https://www.nsf.gov/funding/opportunities/ddig-doctoral-dissertation-improvement-grants-directorate/5234/nsf13-568",
+     "https://www.nsf.gov/funding/information/dcl-request-information-mid-scale-research-infrastructure/nsf18-013",
+     "https://www.nsf.gov/funding/opportunities/sai-strengthening-american-infrastructure/506000/nsf25-534/solicitation",
+     "https://www.nsf.gov/funding/opportunities/recode-reproducible-cells-organoids-directed-differentiation/505776/updates/94762",
+     "https://www.nsf.gov/funding/opportunities/nrdz-spectrum-innovation-initiative-national-radio-dynamic-zones/505788/nsf20-557/solicitation",
+     "https://www.nsf.gov/funding/opportunities/nsf-iss-transport-phenomena-research-international-space-station/505258/nsf21-525",
+     "https://www.nsf.gov/tip/updates/new-20-million-program-promotes-capacity-building-broaden",
+     "https://www.nsf.gov/news/bering-land-bridge-formed-surprisingly-late-during-last-ice",
+     "https://www.nsf.gov/events/national-science-board-committee-oversight-co-teleconference-24/2023-04-19",
+     "https://www.nsf.gov/od/opp/arc/iarpc",
+     "https://www.nsf.gov/policies/document/grant-proposal-guide-april-2009/gpg0929",
+     "https://www.nsf.gov/news",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/daniel-r-gamelin",
+     "https://www.nsf.gov/funding/information/faq-gen-4-engineering-research-centers-erc-solicitation-nsf",
+     "https://www.nsf.gov/reports/performance/executive-summary-todays-data-tomorrows-discoveries",
+     "https://www.nsf.gov/funding/opportunities/innovations-graduate-education-program/updates/101126"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/broadeningparticipation/bp_portfolio_dynamic.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sai-strengthening-american-infrastructure/506000/nsf25-534/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/applicants",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sai-strengthening-american-infrastructure/506000/nsf25-534/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/Research-and-Development-Priorities-for-American-Leadership-in-Wireless-Communications-Report-May-2019.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nrdz-spectrum-innovation-initiative-national-radio-dynamic-zones/505788/nsf20-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.ntia.doc.gov/category/national-spectrum-strategy",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nrdz-spectrum-innovation-initiative-national-radio-dynamic-zones/505788/nsf20-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://go.usa.gov/xRV8Q",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nrdz-spectrum-innovation-initiative-national-radio-dynamic-zones/505788/nsf20-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nrdz-spectrum-innovation-initiative-national-radio-dynamic-zones/505788/nsf20-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nrdz-spectrum-innovation-initiative-national-radio-dynamic-zones/505788/nsf20-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nrdz-spectrum-innovation-initiative-national-radio-dynamic-zones/505788/nsf20-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://obamawhitehouse.archives.gov/sites/whitehouse.gov/files/documents/Progress%20Report%20on%20the%20Implementation%20of%20the%20National%20Strategy%20for%20the%20Arctic%20Region.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/od/opp/arc/iarpc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 17,
+  "alfa": 9,
+  "plain-language": 6,
+  "resources": 17,
+  "images": 17,
+  "public-interest": 5,
+  "link-check": 17,
+  "sustainability": 2,
+  "standards": 7,
+  "security": 2,
+  "deprecated-html": 2,
+  "tech": 1,
+  "lighthouse": 3,
+  "third-party": 1
+ },
+ "tally": {
+  "ok": 17,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 6,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T23:03:59.388Z"
+}
