@@ -1,0 +1,140 @@
+{
+ "runId": "2026-12-01T22-58-00-499Z-39e862",
+ "week": "2026-W49",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T22:58:00.997Z",
+ "scanned": [
+  "1bf918a61ad13e02",
+  "4d3cc21f054b008f",
+  "572949f2e393a1e7",
+  "4892ba233917029d",
+  "9a2566b51b1f2fc1",
+  "1b1d5cc0f731b838",
+  "988060243f185127",
+  "c626ce2e90c6af91",
+  "8545eff0c96a0bcf",
+  "04ec43ebad24b834",
+  "28f73d42d57cded3",
+  "3273c19d244314f9",
+  "4f0fb657b2b306d5",
+  "5971b5ab0df7dac9",
+  "0e0e9e3f3086e014",
+  "130dcdfb780fd5ed",
+  "3d3a8dd2d0411146",
+  "9b4292c7ac0d1568",
+  "63b8ea3abffc9d8c",
+  "7a34fd1178a2989b",
+  "be44507fafbef060",
+  "5901fc8670f1a40a",
+  "f68d82b602bce4eb",
+  "77e91cfb6b060f24",
+  "a656769f9cc8f72f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 116,
+  "checked": 116,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/high-carotenoid-orange-corn-promises-nutritional-enhancement",
+     "https://seedfund.nsf.gov/centers/ceps/photonic-smart-coatings-unlock-new-efficiencies-in-solar-panels",
+     "https://seedfund.nsf.gov/centers/ceps/innovation-sparks-life-into-hplc-detection-of-compounds",
+     "https://seedfund.nsf.gov/centers/ceps/digital-fabrication-of-aluminum-components-redefines-the-metal-manufacturing-industry"
+    ]
+   },
+   {
+    "url": "http://www.alloyenterprises.co/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/digital-fabrication-of-aluminum-components-redefines-the-metal-manufacturing-industry"
+    ]
+   },
+   {
+    "url": "https://captionhealth.com/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://seedfund.nsf.gov/topics/artificial-intelligence"
+    ]
+   },
+   {
+    "url": "https://time.com/collection/best-inventions-2023/6324114/iambic-model-t/",
+    "status": 406,
+    "reason": "HTTP 406",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/iambic"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 13,
+  "resources": 25,
+  "images": 25,
+  "third-party": 9,
+  "link-check": 25,
+  "sustainability": 4,
+  "standards": 13,
+  "tech": 1,
+  "plain-language": 8,
+  "public-interest": 4,
+  "lighthouse": 3,
+  "deprecated-html": 2,
+  "security": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T23:00:57.048Z"
+}
