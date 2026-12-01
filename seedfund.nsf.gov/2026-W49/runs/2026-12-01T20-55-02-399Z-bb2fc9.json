@@ -1,0 +1,145 @@
+{
+ "runId": "2026-12-01T20-55-02-399Z-bb2fc9",
+ "week": "2026-W49",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T20:55:03.141Z",
+ "scanned": [
+  "9d81a72d8de0b672",
+  "66d62882f3e624bc",
+  "fbc3b0c39240b6f5",
+  "dab9c094b4a4bb14",
+  "871a1b6f68818bec",
+  "306a74e500169e2d",
+  "0566d3dc60ac7f39",
+  "dabb3b1886574e9f",
+  "d4aabf11933f3329",
+  "17f26dfbf0824691",
+  "b3b2b3f62a8232f7",
+  "a418727b2cab54b9",
+  "99b2c917de691a86",
+  "3dfabe5967dbacfb",
+  "5aac9d8608bc9587",
+  "faccc7feef70751f",
+  "b94ae4c52a1f1d47",
+  "cc4ac7acfb5faa6f",
+  "98356b6e74285710",
+  "219eda1769df659a",
+  "1981e5a42f234a0b",
+  "046a12df1866dbf6",
+  "33ce62e511d17ace",
+  "723d8ae82d6ceeeb",
+  "5a402d0a37847d77"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 152,
+  "checked": 152,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://pages.18f.gov/brand/typography/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/typography"
+    ]
+   },
+   {
+    "url": "https://standards.usa.gov/components/typography/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/typography"
+    ]
+   },
+   {
+    "url": "https://github.com/18F/18f.gsa.gov/blob/master/_sass/_libs/wds/stylesheets/core/_variables.scss",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/typography"
+    ]
+   },
+   {
+    "url": "https://github.com/18F/18f.gsa.gov/blob/master/_sass/_core/variables.scss",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/typography"
+    ]
+   },
+   {
+    "url": "https://www.sam.gov/SAM/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://seedfund.nsf.gov/how-to-submit/unique-entity-id"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 12,
+  "deprecated-html": 2,
+  "resources": 25,
+  "images": 25,
+  "lighthouse": 2,
+  "link-check": 25,
+  "plain-language": 14,
+  "standards": 14,
+  "public-interest": 3,
+  "third-party": 5,
+  "tech": 5,
+  "security": 3,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T20:58:06.573Z"
+}
