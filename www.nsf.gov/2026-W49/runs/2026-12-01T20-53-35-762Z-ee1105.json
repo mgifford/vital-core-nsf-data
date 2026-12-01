@@ -1,0 +1,257 @@
+{
+ "runId": "2026-12-01T20-53-35-762Z-ee1105",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T20:53:37.353Z",
+ "scanned": [
+  "66ede83714356198",
+  "f697f3d4f65ef242",
+  "dee1e2f7ebffaca3",
+  "2e9a4cfa0681cdd7",
+  "3f7de4d7f8706366",
+  "fac11a4c67626003",
+  "31b82c3e2d9ac639",
+  "a847ce3d36d8695f",
+  "d9cc42f3150fbeea",
+  "8a426c703b501d78",
+  "72f9b63c3fa8c7b9",
+  "d77e889f47acfa86",
+  "fa4c717c30c104a4",
+  "c279db207e4a20ef",
+  "fd6d38a673036924",
+  "c9ca9c7980381754",
+  "8036c65444be9141",
+  "5aba77e24499c25b",
+  "d176064a2ed9cc54",
+  "d1e1b582d7b2c528",
+  "82d1d02cd9d95020",
+  "7a795e6cc8a263e2",
+  "b3bb5a14a4f1dc45",
+  "d97bc9c6ce26967a",
+  "d400372d6e70f777"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 374,
+  "checked": 374,
+  "brokenCount": 16,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/irfp-international-research-fellowship-program/5179/nsf02-149",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/antonius-dieker",
+     "https://www.nsf.gov/funding/opportunities/scisip-ddrig-science-science-innovation-policy-doctoral-dissertation/505092/nsf15-583/solicitation",
+     "https://www.nsf.gov/funding/opportunities/sees-science-engineering-education-sustainability-nsf-wide/504707/pd12-8055",
+     "https://www.nsf.gov/funding/initiatives/ige/updates/pioneering-future-cultivating-stem-leaders-environmental",
+     "https://www.nsf.gov/policies/document/sbir-phase-ii-grant-general-conditions-october-1-2010",
+     "https://www.nsf.gov/funding/opportunities/nsf-dfg-lead-agency-opportunity-chemistry-chemical-process/nsf21-626/solicitation",
+     "https://www.nsf.gov/nsb/members/nominations",
+     "https://www.nsf.gov/about/budget/fy2027",
+     "https://www.nsf.gov/funding/opportunities/psychological-language-sciences/503215/103337",
+     "https://www.nsf.gov/author-tools/components/tabs",
+     "https://www.nsf.gov/funding/opportunities/genetic-mechanisms",
+     "https://www.nsf.gov/policies/document/grantsgov-application-guide-january-2018/grantsgovguide0118",
+     "https://www.nsf.gov/geo/updates/appointment-dr-wendy-graham-division-director-rise",
+     "https://www.nsf.gov/funding/opportunities/csas-changing-seasonality-arctic-system/503195/nsf08-567",
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-anr-chemistry-lead-agency-opportunity-sustainable/nsf24-129",
+     "https://www.nsf.gov/funding/opportunities/nri-30-national-robotics-initiative-30-innovations-integration/503641/nsf17-518",
+     "https://www.nsf.gov/funding/opportunities/dcl-nsfnoaa-sees-fellows/nsf13-011",
+     "https://www.nsf.gov/science-matters/nsf-101-granted",
+     "https://www.nsf.gov/news/week-nsf-director-panchanathan-10",
+     "https://www.nsf.gov/funding/opportunities/mri-major-research-instrumentation-program/updates/96453",
+     "https://www.nsf.gov/reports/nsb/board/report-nsb-committee-foreign-involvement-us-universities",
+     "https://www.nsf.gov/policies/document/general-programmatic-terms-conditions-ptc-louis-stokes",
+     "https://www.nsf.gov/events/geo-embrace-virtual-office-hour-0/2023-09-25"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-ddrig-science-science-innovation-policy-doctoral-dissertation/505092/nsf15-583/solicitation",
+     "https://www.nsf.gov/funding/opportunities/nsf-dfg-lead-agency-opportunity-chemistry-chemical-process/nsf21-626/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-ddrig-science-science-innovation-policy-doctoral-dissertation/505092/nsf15-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-ddrig-science-science-innovation-policy-doctoral-dissertation/505092/nsf15-583/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-ddrig-science-science-innovation-policy-doctoral-dissertation/505092/nsf15-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-ddrig-science-science-innovation-policy-doctoral-dissertation/505092/nsf15-583/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/http://www.nsf.gov/news/news_summ.jsp?cntn_id=132978",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sees-science-engineering-education-sustainability-nsf-wide/504707/pd12-8055"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/geo/sees/sees_news-releases.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sees-science-engineering-education-sustainability-nsf-wide/504707/pd12-8055"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubs/2014/nsf14080/nsf14080.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sees-science-engineering-education-sustainability-nsf-wide/504707/pd12-8055"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubs/2012/nsf12079/nsf12079.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sees-science-engineering-education-sustainability-nsf-wide/504707/pd12-8055"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/geo/sees/sees_contacts.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sees-science-engineering-education-sustainability-nsf-wide/504707/pd12-8055"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nsf/ere",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sees-science-engineering-education-sustainability-nsf-wide/504707/pd12-8055"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubs/2012/disco12001/disco12001.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sees-science-engineering-education-sustainability-nsf-wide/504707/pd12-8055"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-dfg-lead-agency-opportunity-chemistry-chemical-process/nsf21-626/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-dfg-lead-agency-opportunity-chemistry-chemical-process/nsf21-626/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.dfg.de/en/research_funding/proposal_review_decision/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-dfg-lead-agency-opportunity-chemistry-chemical-process/nsf21-626/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 12,
+  "resources": 24,
+  "images": 24,
+  "standards": 11,
+  "tech": 1,
+  "link-check": 24,
+  "plain-language": 14,
+  "public-interest": 1,
+  "third-party": 6,
+  "sustainability": 3,
+  "lighthouse": 3,
+  "deprecated-html": 2,
+  "security": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T20:57:46.482Z"
+}
