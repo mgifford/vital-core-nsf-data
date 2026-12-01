@@ -1,0 +1,185 @@
+{
+ "runId": "2026-12-01T20-53-41-386Z-b2e69b",
+ "week": "2026-W49",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T20:53:41.842Z",
+ "scanned": [
+  "fa5a83013d5c48df",
+  "6fb1400e2198563c",
+  "c4c0f4f61b09a8b5",
+  "7f03914e5c868060",
+  "4b178a1251662af9",
+  "25e1eab0b5fe277b",
+  "e660082b7b357ab8",
+  "08f8222fbe092ac3",
+  "91607c5617604add",
+  "7210766fb55603f2",
+  "4b97ce9ca0a4913d",
+  "820fade24a2a2e4a",
+  "38468354b72e05af",
+  "9abd8d598ecf78ab",
+  "2510038527ab736a",
+  "b6a909f18c16548e",
+  "564d4a83757398b7",
+  "0da3104d764bd171",
+  "2a4bf47cd1d4243b",
+  "7dc30bd0fb5e9239",
+  "c61b70e2988bb6f8",
+  "72f70afcec7651cc",
+  "4f01deb779cf6e3d",
+  "9f78441fbe6658f8",
+  "af76da9b0cea54d6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 169,
+  "checked": 169,
+  "brokenCount": 10,
+  "broken": [
+   {
+    "url": "http://www.netcentric.cse.unt.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/net-centric-and-cloud-software-and-system"
+    ]
+   },
+   {
+    "url": "http://compositescici.statler.wvu.edu/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-the-integration-of-composites-into-infrastructure"
+    ]
+   },
+   {
+    "url": "http://www.research.gov/research-portal/appmanager/base/desktop?_nfpb=true&_pageLabel=programIncome",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation/cost-sharing-program-income-archive"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/universities/solicitation/annual-costs",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation/cost-sharing-program-income-archive"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/sites/default/files/2020-04/annual-costs.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation/annual-costs-archive"
+    ]
+   },
+   {
+    "url": "http://www.inrf.uci.edu/cadmim/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics"
+    ]
+   },
+   {
+    "url": "http://www.samsungsem.com/global/index.do",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics"
+    ]
+   },
+   {
+    "url": "http://www.sabic.com/en/products/specialties",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics"
+    ]
+   },
+   {
+    "url": "http://fiwin.ece.gatech.edu/Index.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/fiber-wireless-integration-and-networking-for-heterogeneous-mobile-data-communications"
+    ]
+   },
+   {
+    "url": "https://energysafety.ca.gov/wp-content/uploads/2025/06//recommendations-to-energy-safety-2025-adopted-1.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/achievements/firebench"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "alfa": 9,
+  "plain-language": 10,
+  "resources": 23,
+  "images": 23,
+  "third-party": 8,
+  "link-check": 23,
+  "public-interest": 7,
+  "security": 4,
+  "tech": 2,
+  "standards": 8,
+  "sustainability": 1,
+  "lighthouse": 1,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T20:56:05.498Z"
+}
