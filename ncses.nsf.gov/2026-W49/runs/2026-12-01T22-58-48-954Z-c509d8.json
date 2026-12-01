@@ -1,0 +1,134 @@
+{
+ "runId": "2026-12-01T22-58-48-954Z-c509d8",
+ "week": "2026-W49",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T22:58:51.374Z",
+ "scanned": [
+  "624e3641f5bdc750",
+  "6fb841fa2426e985",
+  "2cadeea7bc75cb2f",
+  "74312251fe4d44c7",
+  "a4019303f29f6c7d",
+  "6e20619dc0e9e2e7",
+  "48d301a056703916",
+  "6cacc4f2fd0f30a0",
+  "58f13ae3b64aeaf3",
+  "bfa715caf30bb253",
+  "c3917fcd2d480739",
+  "e8a9cba6f702cc50",
+  "c70fceeede189de4",
+  "00434018488f4a7a",
+  "6750f144e879a2d2",
+  "f9e5f1ca6ba46e68",
+  "8881fb377def8dba",
+  "d61cc8e29d8c1678",
+  "9f3eaa7046ae92d7",
+  "8c3b8677201bdba7"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2520,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2022/02/02-2022-Critical-and-Emerging-Technologies-List-Update.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf25307/table/1"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2022/10/National-Strategy-for-Advanced-Manufacturing-10072022.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf25307/table/1"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20224/assets/knowledge-transfer-indicators-making-information-available/figures/nsb20224-figinv-016.png",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-75",
+     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-95"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/sbirsearch/award/all",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-75",
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-40",
+     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-95"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "resources": 20,
+  "images": 20,
+  "standards": 11,
+  "third-party": 5,
+  "link-check": 20,
+  "alfa": 10,
+  "public-interest": 2,
+  "plain-language": 9,
+  "security": 1,
+  "tech": 2,
+  "lighthouse": 2,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 7,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T23:05:28.358Z"
+}
