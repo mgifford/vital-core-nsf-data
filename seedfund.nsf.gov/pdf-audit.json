@@ -1,6 +1,6 @@
 {
  "domain": "seedfund.nsf.gov",
- "updatedAt": "2026-11-18T03:56:53.201Z",
+ "updatedAt": "2026-12-01T11:15:54.268Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -633,6 +633,90 @@
    },
    "errors": [
     "headings-none, "
+   ]
+  },
+  "https://seedfund.nsf.gov/assets/files/applicants/research_101_for_engineers.pdf": {
+   "checkedAt": "2026-12-01T11:15:54.267Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "39ca00f53d6842a4b887a2b7904bf6da",
+   "bytes": 110139,
+   "etag": "\"39ca00f53d6842a4b887a2b7904bf6da\"",
+   "lastModified": "Fri, 15 Aug 2025 18:41:24 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-08-14",
+    "title": "RESEARCH 101 FOR ENGINEERS",
+    "pages": 13,
+    "words": 7480,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://seedfund.nsf.gov/assets/files/applicants/submission-logistics-webinar.pdf": {
+   "checkedAt": "2026-12-01T11:15:54.268Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "32eb41832eba4eb8440f277cc53c6f8a",
+   "bytes": 1979667,
+   "etag": "\"32eb41832eba4eb8440f277cc53c6f8a\"",
+   "lastModified": "Mon, 13 Jul 2026 17:19:07 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2026-07-13",
+    "title": "U.S. National Science Foundation SBIR/STTR Proposal Submission Logistics Webinar",
+    "pages": 34,
+    "words": 2940,
+    "images": 165,
+    "category": "Form",
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "lists-warn, "
    ]
   }
  }
