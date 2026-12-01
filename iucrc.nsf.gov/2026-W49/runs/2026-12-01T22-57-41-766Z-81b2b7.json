@@ -1,0 +1,136 @@
+{
+ "runId": "2026-12-01T22-57-41-766Z-81b2b7",
+ "week": "2026-W49",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T22:57:42.697Z",
+ "scanned": [
+  "72a6d2305f31edf9",
+  "dd2ba41ebe1c0a4d",
+  "8da37a7b0875a26e",
+  "30441429fed56555",
+  "168c1a3ae2f575fd",
+  "553af46288df4349",
+  "c907094144528796",
+  "3ce1d8da3b2f7243",
+  "ecbf06e1359c4235",
+  "7ced58e1fe57f5b5",
+  "002fef63abed1048",
+  "fd3793de8ca957a1",
+  "51cd74f046078b10",
+  "ec1d56132b4ae10e",
+  "d02babcf0e4bc563",
+  "2cfa44ab869bef19",
+  "1c7bd59cf1ba69af",
+  "1a16a9d61a9470fd",
+  "9212677a4fa1fea1",
+  "497a931523aca590",
+  "93c5c45605765a61",
+  "51be754c54945aeb",
+  "89a60b496be41404",
+  "38a755bc087a46e3",
+  "b78d21630edb2acc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 213,
+  "checked": 213,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "http://chmpr.umbc.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hybrid-multicore-productivity-research"
+    ]
+   },
+   {
+    "url": "http://www.janssen.com/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/advanced-mammalian-biomanufacturing-innovation-center"
+    ]
+   },
+   {
+    "url": "https://www.lanl.gov/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-non-ferrous-structural-alloy"
+    ]
+   },
+   {
+    "url": "https://www.amd.com/en.html",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-intelligent-distributed-embedded-applications-and-systems-ideas"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "alfa": 7,
+  "standards": 9,
+  "security": 6,
+  "public-interest": 2,
+  "sustainability": 2,
+  "third-party": 5,
+  "plain-language": 6,
+  "lighthouse": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T23:00:41.674Z"
+}
