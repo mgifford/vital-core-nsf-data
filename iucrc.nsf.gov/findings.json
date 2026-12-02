@@ -1,6 +1,6 @@
 {
  "domain": "iucrc.nsf.gov",
- "updatedAt": "2026-12-01T03:06:18.552Z",
+ "updatedAt": "2026-12-02T11:17:17.728Z",
  "findings": {
   "VS-179ad9b3": {
    "engine": "Siteimprove Alfa",
@@ -28,7 +28,7 @@
    "ruleId": "list",
    "summary": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements (WCAG 1.3.1)",
    "wcag": "1.3.1",
-   "severity": "Serious",
+   "severity": "Critical",
    "firstSeen": "2026-W44",
    "lastSeen": "2026-W49",
    "_weeks": [
@@ -40,33 +40,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 74,
+   "lastPagesAffected": 114,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/",
+    "https://iucrc.nsf.gov/centers/center-for-composite-and-hybrid-materials-interfacing-chmi",
+    "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/center-for-data-driven-drug-development-and-treatment-assessment-data",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/universities/solicitation/iucrc-interagency-agreement-requests",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/universities/solicitation/annual-report-instructions",
+    "https://iucrc.nsf.gov/centers/center-for-unmanned-aircraft-system",
     "https://iucrc.nsf.gov/centers/atomically-thin-multifunctional-coatings",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
     "https://iucrc.nsf.gov/centers/building-energy-smart-technologies-center-best",
+    "https://iucrc.nsf.gov/centers/center-for-science-management-applications-regulation-and-training-cyber-smart",
+    "https://iucrc.nsf.gov/centers/grid-connected-advanced-power-electronic-systems",
     "https://iucrc.nsf.gov/centers/center-for-identification-technology-research",
     "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
     "https://iucrc.nsf.gov/centers/center-for-innovations-in-structural-integrity-assurance-cisia",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
-    "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
-    "https://iucrc.nsf.gov/centers/center-for-surveillance-research",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-forensic-science",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
-    "https://iucrc.nsf.gov/centers/next-generation-photovoltaics",
-    "https://iucrc.nsf.gov/centers/center-for-big-data-learning",
-    "https://iucrc.nsf.gov/centers/center-for-infrastructure-trustworthiness-in-energy-systems-cites",
-    "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms"
+    "https://iucrc.nsf.gov/centers/center-for-tire-research"
    ]
   },
   "VS-6175596b": {
@@ -86,14 +86,19 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 11,
+   "lastPagesAffected": 16,
    "lastAffectedPages": [
+    "https://iucrc.nsf.gov/centers/focus-area/biotechnology",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-materials",
     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-electronics",
     "https://iucrc.nsf.gov/centers/focus-area/health-and-safety",
     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/4",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-manufacturing",
     "https://iucrc.nsf.gov/centers/focus-area/advanced-materials/page/2",
     "https://iucrc.nsf.gov/centers/focus-area/biotechnology/page/3",
     "https://iucrc.nsf.gov/centers/focus-area/biotechnology/page/2",
+    "https://iucrc.nsf.gov/centers/focus-area/information-communication-and-computing",
     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/2",
     "https://iucrc.nsf.gov/centers/focus-area/sensing-and-information-systems",
     "https://iucrc.nsf.gov/centers/focus-area/civil-infrastructure-systems",
@@ -118,33 +123,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 34,
+   "lastPagesAffected": 47,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
     "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
+    "https://iucrc.nsf.gov/centers/center-for-tire-research",
     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
+    "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites",
     "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
+    "https://iucrc.nsf.gov/centers/center-for-infrastructure-security-in-the-era-of-ai-iseai",
     "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms",
     "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic",
     "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely",
+    "https://iucrc.nsf.gov/centers/net-centric-and-cloud-software-and-system",
+    "https://iucrc.nsf.gov/centers/center-for-metamaterials",
     "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites",
-    "https://iucrc.nsf.gov/centers/center-for-child-injury-prevention-studies",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance",
-    "https://iucrc.nsf.gov/centers/center-for-industrial-metal-forming-cimf",
-    "https://iucrc.nsf.gov/centers/center-for-spatiotemporal-thinking-computing-and-applications",
-    "https://iucrc.nsf.gov/centers/center-for-autonomous-air-mobility-and-sensing-caams",
-    "https://iucrc.nsf.gov/centers/center-for-computing-and-genomics",
-    "https://iucrc.nsf.gov/centers/center-for-research-toward-advancing-financial-technologies-craft",
-    "https://iucrc.nsf.gov/centers/science-of-heterogeneous-additive-printing-of-3d-materials",
-    "https://iucrc.nsf.gov/centers/center-for-quantum-technologies",
-    "https://iucrc.nsf.gov/centers?foc=&prifoc=0&sta=&uni="
+    "https://iucrc.nsf.gov/centers/fiber-wireless-integration-and-networking-for-heterogeneous-mobile-data-communications",
+    "https://iucrc.nsf.gov/centers/center-for-child-injury-prevention-studies"
    ]
   },
   "VS-e5294462": {
@@ -164,10 +169,13 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 3,
+   "lastPagesAffected": 6,
    "lastAffectedPages": [
+    "https://iucrc.nsf.gov/centers/achievements",
+    "https://iucrc.nsf.gov/centers/achievements/page/6",
     "https://iucrc.nsf.gov/centers?foc=&prifoc=0&sta=&uni=",
     "https://iucrc.nsf.gov/universities/solicitation",
+    "https://iucrc.nsf.gov/centers/achievements/page/3",
     "https://iucrc.nsf.gov/industry"
    ]
   },
@@ -255,10 +263,11 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 41,
+   "lastPagesAffected": 59,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
@@ -266,22 +275,21 @@
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
     "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
     "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
+    "https://iucrc.nsf.gov/centers/center-for-tire-research",
     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
+    "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites",
+    "https://iucrc.nsf.gov/centers/achievements/next-generation-photovoltaics",
     "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
     "https://iucrc.nsf.gov/centers/achievements/ai-helps-shift-touch-id-to-touchless",
     "https://iucrc.nsf.gov/centers/achievements/uncovering-the-life-cycle-of-the-ocean-quahog",
+    "https://iucrc.nsf.gov/centers/center-for-infrastructure-security-in-the-era-of-ai-iseai",
     "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms",
-    "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic",
-    "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely",
-    "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites",
-    "https://iucrc.nsf.gov/centers/achievements/quantifying-wildfire-mitigation-activities-done-by-residents",
-    "https://iucrc.nsf.gov/centers/center-for-child-injury-prevention-studies",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance",
-    "https://iucrc.nsf.gov/centers/center-for-industrial-metal-forming-cimf",
-    "https://iucrc.nsf.gov/industry/joining-a-center/membership-agreement"
+    "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic"
    ]
   },
   "VS-c80d5faa": {
@@ -291,20 +299,20 @@
    "wcag": "2.4.2",
    "severity": "Serious",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksSeen": 5,
+   "weeksSeen": 6,
    "lastPagesAffected": 1,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/google40b1afc156dd6a97.html"
-   ],
-   "_coverageLost": true
+   ]
   },
   "VS-c126b6a6": {
    "engine": "axe-core",
@@ -313,20 +321,20 @@
    "wcag": "3.1.1",
    "severity": "Serious",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksSeen": 5,
+   "weeksSeen": 6,
    "lastPagesAffected": 1,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/google40b1afc156dd6a97.html"
-   ],
-   "_coverageLost": true
+   ]
   },
   "VS-9425a266": {
    "engine": "axe-core",
@@ -345,15 +353,20 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 9,
+   "lastPagesAffected": 14,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
     "https://iucrc.nsf.gov/",
+    "https://iucrc.nsf.gov/centers/achievements",
+    "https://iucrc.nsf.gov/centers/achievements/page/6",
+    "https://iucrc.nsf.gov/government",
     "https://iucrc.nsf.gov/universities",
     "https://iucrc.nsf.gov/centers/achievements/page/2",
     "https://iucrc.nsf.gov/centers?foc=&prifoc=0&sta=&uni=",
     "https://iucrc.nsf.gov/centers/achievements/page/4",
     "https://iucrc.nsf.gov/universities/solicitation",
+    "https://iucrc.nsf.gov/centers/achievements/page/3",
+    "https://iucrc.nsf.gov/centers/achievements/page/7",
     "https://iucrc.nsf.gov/centers/achievements/page/5",
     "https://iucrc.nsf.gov/industry"
    ]
@@ -396,8 +409,7 @@
    "lastPagesAffected": 1,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/admin"
-   ],
-   "_coverageLost": true
+   ]
   },
   "VS-646b1e0b": {
    "engine": "Siteimprove Alfa",
@@ -416,33 +428,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 60,
+   "lastPagesAffected": 85,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
+    "https://iucrc.nsf.gov/centers/achievements",
     "https://iucrc.nsf.gov/document-with-sidenav",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
+    "https://iucrc.nsf.gov/document",
     "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/achievements/page/6",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
     "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
+    "https://iucrc.nsf.gov/centers/center-for-tire-research",
     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-electronics",
+    "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites",
     "https://iucrc.nsf.gov/universities/solicitation/sample-first-iab-meeting-agenda",
-    "https://iucrc.nsf.gov/universities/solicitation/nsf-cost-recovery-estimates",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
-    "https://iucrc.nsf.gov/centers/achievements/ai-helps-shift-touch-id-to-touchless",
-    "https://iucrc.nsf.gov/centers/achievements/uncovering-the-life-cycle-of-the-ocean-quahog",
-    "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms",
-    "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic",
-    "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely",
-    "https://iucrc.nsf.gov/universities/solicitation/funding",
-    "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites",
-    "https://iucrc.nsf.gov/industry/joining-a-center"
+    "https://iucrc.nsf.gov/centers/achievements/next-generation-photovoltaics"
    ]
   },
   "VS-2208081b": {
@@ -462,33 +474,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 60,
+   "lastPagesAffected": 85,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
+    "https://iucrc.nsf.gov/centers/achievements",
     "https://iucrc.nsf.gov/document-with-sidenav",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
+    "https://iucrc.nsf.gov/document",
     "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/achievements/page/6",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
     "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
+    "https://iucrc.nsf.gov/centers/center-for-tire-research",
     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-electronics",
+    "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites",
     "https://iucrc.nsf.gov/universities/solicitation/sample-first-iab-meeting-agenda",
-    "https://iucrc.nsf.gov/universities/solicitation/nsf-cost-recovery-estimates",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
-    "https://iucrc.nsf.gov/centers/achievements/ai-helps-shift-touch-id-to-touchless",
-    "https://iucrc.nsf.gov/centers/achievements/uncovering-the-life-cycle-of-the-ocean-quahog",
-    "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms",
-    "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic",
-    "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely",
-    "https://iucrc.nsf.gov/universities/solicitation/funding",
-    "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites",
-    "https://iucrc.nsf.gov/industry/joining-a-center"
+    "https://iucrc.nsf.gov/centers/achievements/next-generation-photovoltaics"
    ]
   },
   "VS-cb53cc4d": {
@@ -508,33 +520,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 60,
+   "lastPagesAffected": 85,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
+    "https://iucrc.nsf.gov/centers/achievements",
     "https://iucrc.nsf.gov/document-with-sidenav",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
+    "https://iucrc.nsf.gov/document",
     "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/achievements/page/6",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
     "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
+    "https://iucrc.nsf.gov/centers/center-for-tire-research",
     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-electronics",
+    "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites",
     "https://iucrc.nsf.gov/universities/solicitation/sample-first-iab-meeting-agenda",
-    "https://iucrc.nsf.gov/universities/solicitation/nsf-cost-recovery-estimates",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
-    "https://iucrc.nsf.gov/centers/achievements/ai-helps-shift-touch-id-to-touchless",
-    "https://iucrc.nsf.gov/centers/achievements/uncovering-the-life-cycle-of-the-ocean-quahog",
-    "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms",
-    "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic",
-    "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely",
-    "https://iucrc.nsf.gov/universities/solicitation/funding",
-    "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites",
-    "https://iucrc.nsf.gov/industry/joining-a-center"
+    "https://iucrc.nsf.gov/centers/achievements/next-generation-photovoltaics"
    ]
   },
   "VS-30db094d": {
@@ -554,13 +566,17 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 135,
+   "lastPagesAffected": 204,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/search",
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/center-calendar",
     "https://iucrc.nsf.gov/",
+    "https://iucrc.nsf.gov/centers/center-for-composite-and-hybrid-materials-interfacing-chmi",
+    "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/center-for-data-driven-drug-development-and-treatment-assessment-data",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/universities/solicitation/SRO-membership-certification",
@@ -569,18 +585,14 @@
     "https://iucrc.nsf.gov/universities/solicitation/iucrc-interagency-agreement-requests",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/universities/solicitation/annual-report-instructions",
+    "https://iucrc.nsf.gov/centers/center-for-unmanned-aircraft-system",
     "https://iucrc.nsf.gov/blog/page/2",
     "https://iucrc.nsf.gov/centers/atomically-thin-multifunctional-coatings",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
+    "https://iucrc.nsf.gov/centers/achievements",
     "https://iucrc.nsf.gov/document-with-sidenav",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
-    "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
-    "https://iucrc.nsf.gov/centers/center-for-electrified-and-automated-trucking-ceat",
-    "https://iucrc.nsf.gov/centers/achievements/establishing-a-reference-cell-culture-platform",
-    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3",
-    "https://iucrc.nsf.gov/centers/achievements/new-ai-tool",
-    "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
-    "https://iucrc.nsf.gov/centers/building-energy-smart-technologies-center-best"
+    "https://iucrc.nsf.gov/document"
    ]
   },
   "VS-054101da": {
@@ -600,13 +612,17 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 135,
+   "lastPagesAffected": 204,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/search",
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/center-calendar",
     "https://iucrc.nsf.gov/",
+    "https://iucrc.nsf.gov/centers/center-for-composite-and-hybrid-materials-interfacing-chmi",
+    "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/center-for-data-driven-drug-development-and-treatment-assessment-data",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/universities/solicitation/SRO-membership-certification",
@@ -615,18 +631,14 @@
     "https://iucrc.nsf.gov/universities/solicitation/iucrc-interagency-agreement-requests",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/universities/solicitation/annual-report-instructions",
+    "https://iucrc.nsf.gov/centers/center-for-unmanned-aircraft-system",
     "https://iucrc.nsf.gov/blog/page/2",
     "https://iucrc.nsf.gov/centers/atomically-thin-multifunctional-coatings",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
+    "https://iucrc.nsf.gov/centers/achievements",
     "https://iucrc.nsf.gov/document-with-sidenav",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
-    "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
-    "https://iucrc.nsf.gov/centers/center-for-electrified-and-automated-trucking-ceat",
-    "https://iucrc.nsf.gov/centers/achievements/establishing-a-reference-cell-culture-platform",
-    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3",
-    "https://iucrc.nsf.gov/centers/achievements/new-ai-tool",
-    "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
-    "https://iucrc.nsf.gov/centers/building-energy-smart-technologies-center-best"
+    "https://iucrc.nsf.gov/document"
    ]
   },
   "VS-8806389c": {
@@ -646,13 +658,17 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 135,
+   "lastPagesAffected": 204,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/search",
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/center-calendar",
     "https://iucrc.nsf.gov/",
+    "https://iucrc.nsf.gov/centers/center-for-composite-and-hybrid-materials-interfacing-chmi",
+    "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/center-for-data-driven-drug-development-and-treatment-assessment-data",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/universities/solicitation/SRO-membership-certification",
@@ -661,18 +677,14 @@
     "https://iucrc.nsf.gov/universities/solicitation/iucrc-interagency-agreement-requests",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/universities/solicitation/annual-report-instructions",
+    "https://iucrc.nsf.gov/centers/center-for-unmanned-aircraft-system",
     "https://iucrc.nsf.gov/blog/page/2",
     "https://iucrc.nsf.gov/centers/atomically-thin-multifunctional-coatings",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
+    "https://iucrc.nsf.gov/centers/achievements",
     "https://iucrc.nsf.gov/document-with-sidenav",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
-    "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
-    "https://iucrc.nsf.gov/centers/center-for-electrified-and-automated-trucking-ceat",
-    "https://iucrc.nsf.gov/centers/achievements/establishing-a-reference-cell-culture-platform",
-    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3",
-    "https://iucrc.nsf.gov/centers/achievements/new-ai-tool",
-    "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
-    "https://iucrc.nsf.gov/centers/building-energy-smart-technologies-center-best"
+    "https://iucrc.nsf.gov/document"
    ]
   },
   "VS-d25f622d": {
@@ -692,13 +704,17 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 120,
+   "lastPagesAffected": 186,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/search",
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/center-calendar",
     "https://iucrc.nsf.gov/",
+    "https://iucrc.nsf.gov/centers/center-for-composite-and-hybrid-materials-interfacing-chmi",
+    "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/center-for-data-driven-drug-development-and-treatment-assessment-data",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/universities/solicitation/SRO-membership-certification",
@@ -707,18 +723,14 @@
     "https://iucrc.nsf.gov/universities/solicitation/iucrc-interagency-agreement-requests",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/universities/solicitation/annual-report-instructions",
+    "https://iucrc.nsf.gov/centers/center-for-unmanned-aircraft-system",
     "https://iucrc.nsf.gov/centers/atomically-thin-multifunctional-coatings",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
+    "https://iucrc.nsf.gov/centers/achievements",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
     "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
-    "https://iucrc.nsf.gov/centers/center-for-electrified-and-automated-trucking-ceat",
-    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3",
-    "https://iucrc.nsf.gov/centers/achievements/new-ai-tool",
-    "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
-    "https://iucrc.nsf.gov/centers/building-energy-smart-technologies-center-best",
-    "https://iucrc.nsf.gov/centers/center-for-identification-technology-research",
-    "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
-    "https://iucrc.nsf.gov/centers/center-for-innovations-in-structural-integrity-assurance-cisia"
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/center-for-electrified-and-automated-trucking-ceat"
    ]
   },
   "VS-d5d82446": {
@@ -738,33 +750,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 87,
+   "lastPagesAffected": 136,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/search",
     "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/center-for-composite-and-hybrid-materials-interfacing-chmi",
+    "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/center-for-data-driven-drug-development-and-treatment-assessment-data",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
+    "https://iucrc.nsf.gov/centers/center-for-unmanned-aircraft-system",
     "https://iucrc.nsf.gov/centers/atomically-thin-multifunctional-coatings",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
     "https://iucrc.nsf.gov/document-with-sidenav",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
+    "https://iucrc.nsf.gov/document",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
     "https://iucrc.nsf.gov/centers/center-for-electrified-and-automated-trucking-ceat",
+    "https://iucrc.nsf.gov/centers/focus-area/biotechnology",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-materials",
+    "https://iucrc.nsf.gov/centers/center-for-environmental-sustainability-through-insect-farming",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
-    "https://iucrc.nsf.gov/centers/building-energy-smart-technologies-center-best",
-    "https://iucrc.nsf.gov/centers/center-for-identification-technology-research",
-    "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
-    "https://iucrc.nsf.gov/centers/center-for-innovations-in-structural-integrity-assurance-cisia",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
-    "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
-    "https://iucrc.nsf.gov/centers/center-for-surveillance-research",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-forensic-science",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
-    "https://iucrc.nsf.gov/centers/next-generation-photovoltaics",
-    "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    "https://iucrc.nsf.gov/centers/building-energy-smart-technologies-center-best"
    ]
   },
   "VS-f18df681": {
@@ -784,33 +796,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 87,
+   "lastPagesAffected": 135,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/search",
     "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/center-for-composite-and-hybrid-materials-interfacing-chmi",
+    "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/center-for-data-driven-drug-development-and-treatment-assessment-data",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
+    "https://iucrc.nsf.gov/centers/center-for-unmanned-aircraft-system",
     "https://iucrc.nsf.gov/centers/atomically-thin-multifunctional-coatings",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
     "https://iucrc.nsf.gov/document-with-sidenav",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
+    "https://iucrc.nsf.gov/document",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
     "https://iucrc.nsf.gov/centers/center-for-electrified-and-automated-trucking-ceat",
+    "https://iucrc.nsf.gov/centers/focus-area/biotechnology",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-materials",
+    "https://iucrc.nsf.gov/centers/center-for-environmental-sustainability-through-insect-farming",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
-    "https://iucrc.nsf.gov/centers/building-energy-smart-technologies-center-best",
-    "https://iucrc.nsf.gov/centers/center-for-identification-technology-research",
-    "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
-    "https://iucrc.nsf.gov/centers/center-for-innovations-in-structural-integrity-assurance-cisia",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
-    "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
-    "https://iucrc.nsf.gov/centers/center-for-surveillance-research",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-forensic-science",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
-    "https://iucrc.nsf.gov/centers/next-generation-photovoltaics",
-    "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    "https://iucrc.nsf.gov/centers/building-energy-smart-technologies-center-best"
    ]
   },
   "VS-c18be945": {
@@ -830,33 +842,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 60,
+   "lastPagesAffected": 85,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
+    "https://iucrc.nsf.gov/centers/achievements",
     "https://iucrc.nsf.gov/document-with-sidenav",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
+    "https://iucrc.nsf.gov/document",
     "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/achievements/page/6",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
     "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
+    "https://iucrc.nsf.gov/centers/center-for-tire-research",
     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-electronics",
+    "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites",
     "https://iucrc.nsf.gov/universities/solicitation/sample-first-iab-meeting-agenda",
-    "https://iucrc.nsf.gov/universities/solicitation/nsf-cost-recovery-estimates",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
-    "https://iucrc.nsf.gov/centers/achievements/ai-helps-shift-touch-id-to-touchless",
-    "https://iucrc.nsf.gov/centers/achievements/uncovering-the-life-cycle-of-the-ocean-quahog",
-    "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms",
-    "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic",
-    "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely",
-    "https://iucrc.nsf.gov/universities/solicitation/funding",
-    "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites",
-    "https://iucrc.nsf.gov/industry/joining-a-center"
+    "https://iucrc.nsf.gov/centers/achievements/next-generation-photovoltaics"
    ]
   },
   "VS-f054f4a4": {
@@ -876,33 +888,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 54,
+   "lastPagesAffected": 77,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies",
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/achievements/novel-palladium-graphene-catalysts",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
+    "https://iucrc.nsf.gov/centers/achievements",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
     "https://iucrc.nsf.gov/centers/achievements/a-new-generation-of-bio-based-adhesives",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/achievements/page/6",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
     "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
+    "https://iucrc.nsf.gov/centers/center-for-tire-research",
     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-electronics",
+    "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites",
     "https://iucrc.nsf.gov/universities/solicitation/sample-first-iab-meeting-agenda",
+    "https://iucrc.nsf.gov/centers/achievements/next-generation-photovoltaics",
     "https://iucrc.nsf.gov/universities/solicitation/nsf-cost-recovery-estimates",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
-    "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms",
-    "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic",
-    "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely",
-    "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites",
-    "https://iucrc.nsf.gov/industry/joining-a-center",
-    "https://iucrc.nsf.gov/centers/achievements/quantifying-wildfire-mitigation-activities-done-by-residents",
-    "https://iucrc.nsf.gov/centers/center-for-child-injury-prevention-studies",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance",
-    "https://iucrc.nsf.gov/centers/focus-area/health-and-safety"
+    "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning"
    ]
   },
   "VS-3d033717": {
@@ -922,33 +934,33 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 34,
+   "lastPagesAffected": 47,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers/center-for-pharmaceutical-development",
+    "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics",
     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems",
     "https://iucrc.nsf.gov/centers/center-for-integrated-material-science-and-engineering-of-pharmaceutical-products-cimsepp",
     "https://iucrc.nsf.gov/centers/robots-and-sensors-for-the-human-well-being",
     "https://iucrc.nsf.gov/centers/science-center-for-marine-fisheries",
     "https://iucrc.nsf.gov/centers/center-for-accurate-georeferencing-of-the-environment",
+    "https://iucrc.nsf.gov/centers/center-for-science-technology-and-advanced-research-in-space-c-stars",
+    "https://iucrc.nsf.gov/centers/novel-high-voltage-temperature-materials-and-structures",
     "https://iucrc.nsf.gov/centers/center-for-freeform-optics",
     "https://iucrc.nsf.gov/centers/alternative-sustainable-and-intelligent-computing",
+    "https://iucrc.nsf.gov/centers/center-for-tire-research",
     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying",
     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation",
+    "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites",
     "https://iucrc.nsf.gov/centers/center-for-advanced-electronics-through-machine-learning",
+    "https://iucrc.nsf.gov/centers/center-for-infrastructure-security-in-the-era-of-ai-iseai",
     "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms",
     "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic",
     "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely",
+    "https://iucrc.nsf.gov/centers/net-centric-and-cloud-software-and-system",
+    "https://iucrc.nsf.gov/centers/center-for-metamaterials",
     "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites",
-    "https://iucrc.nsf.gov/centers/center-for-child-injury-prevention-studies",
-    "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance",
-    "https://iucrc.nsf.gov/centers/center-for-industrial-metal-forming-cimf",
-    "https://iucrc.nsf.gov/centers/center-for-spatiotemporal-thinking-computing-and-applications",
-    "https://iucrc.nsf.gov/centers/center-for-autonomous-air-mobility-and-sensing-caams",
-    "https://iucrc.nsf.gov/centers/center-for-computing-and-genomics",
-    "https://iucrc.nsf.gov/centers/center-for-research-toward-advancing-financial-technologies-craft",
-    "https://iucrc.nsf.gov/centers/science-of-heterogeneous-additive-printing-of-3d-materials",
-    "https://iucrc.nsf.gov/centers/center-for-quantum-technologies",
-    "https://iucrc.nsf.gov/centers?foc=&prifoc=0&sta=&uni="
+    "https://iucrc.nsf.gov/centers/fiber-wireless-integration-and-networking-for-heterogeneous-mobile-data-communications",
+    "https://iucrc.nsf.gov/centers/center-for-child-injury-prevention-studies"
    ]
   },
   "VS-2cd767ca": {
@@ -968,11 +980,14 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 10,
+   "lastPagesAffected": 13,
    "lastAffectedPages": [
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-electronics",
     "https://iucrc.nsf.gov/centers/focus-area/health-and-safety",
+    "https://iucrc.nsf.gov/centers/focus-area/advanced-manufacturing",
     "https://iucrc.nsf.gov/centers/focus-area/advanced-materials/page/2",
     "https://iucrc.nsf.gov/centers/focus-area/biotechnology/page/2",
+    "https://iucrc.nsf.gov/centers/focus-area/information-communication-and-computing",
     "https://iucrc.nsf.gov/centers?foc=&prifoc=0&sta=&uni=",
     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/2",
     "https://iucrc.nsf.gov/universities/solicitation",
@@ -1023,8 +1038,10 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 1,
+   "lastPagesAffected": 3,
    "lastAffectedPages": [
+    "https://iucrc.nsf.gov/admin",
+    "https://iucrc.nsf.gov/google40b1afc156dd6a97.html",
     "https://iucrc.nsf.gov/collections"
    ]
   },
@@ -1056,19 +1073,19 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksSeen": 4,
+   "weeksSeen": 5,
    "lastPagesAffected": 1,
    "lastAffectedPages": [
-    "https://iucrc.nsf.gov/admin"
-   ],
-   "_coverageLost": true
+    "https://iucrc.nsf.gov/google40b1afc156dd6a97.html"
+   ]
   },
   "VS-aa242c2d": {
    "engine": "Siteimprove Alfa",
@@ -1077,19 +1094,19 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksSeen": 4,
+   "weeksSeen": 5,
    "lastPagesAffected": 1,
    "lastAffectedPages": [
-    "https://iucrc.nsf.gov/admin"
-   ],
-   "_coverageLost": true
+    "https://iucrc.nsf.gov/google40b1afc156dd6a97.html"
+   ]
   },
   "VS-7118fead": {
    "engine": "Siteimprove Alfa",
@@ -1129,10 +1146,11 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 2,
+   "lastPagesAffected": 3,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/",
-    "https://iucrc.nsf.gov/about"
+    "https://iucrc.nsf.gov/about",
+    "https://iucrc.nsf.gov/centers/achievements/test-helps-rubber-meet-the-road"
    ]
   },
   "VS-0066c67d": {
@@ -1152,9 +1170,10 @@
     "2026-W49"
    ],
    "weeksSeen": 6,
-   "lastPagesAffected": 2,
+   "lastPagesAffected": 3,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/centers/center-for-electrified-and-automated-trucking-ceat",
+    "https://iucrc.nsf.gov/centers/center-for-environmental-sustainability-through-insect-farming",
     "https://iucrc.nsf.gov/universities/solicitation/funding"
    ]
   },
@@ -1189,12 +1208,13 @@
    "wcag": "2.4.2",
    "severity": "Moderate",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W45",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksSeen": 2,
+   "weeksSeen": 3,
    "lastPagesAffected": 1,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/google40b1afc156dd6a97.html"
@@ -1207,12 +1227,13 @@
    "wcag": "3.1.1",
    "severity": "Moderate",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W45",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksSeen": 2,
+   "weeksSeen": 3,
    "lastPagesAffected": 1,
    "lastAffectedPages": [
     "https://iucrc.nsf.gov/google40b1afc156dd6a97.html"
