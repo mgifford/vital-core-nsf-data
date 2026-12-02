@@ -1,0 +1,253 @@
+{
+ "runId": "2026-12-02T06-05-32-829Z-c0b5e3",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T06:05:35.223Z",
+ "scanned": [
+  "0f51c9a5697f9816",
+  "e4553a3234832c56",
+  "8e0d73d9eeca6ab2",
+  "66d48972effecb26",
+  "95d2edcb57919a98",
+  "c408f446ac3fbed4",
+  "cd789b48ded82b25",
+  "0bd474058059f5c4",
+  "1fd0fc080ce34502",
+  "c69d3b06cc3b730b",
+  "2a34072e136bc934",
+  "1f12cd6e32e2faad",
+  "64f3ec40f87ac947",
+  "78d9cffa0c374d37",
+  "53bb59c8f7662c1e",
+  "e7f5e921ddeb3265",
+  "ca25c1a4b67a1bad",
+  "5732fc11ded4f6a5",
+  "975e8408a659e81e",
+  "885671a92912f415",
+  "7174b16a75e14238",
+  "28ecba1ac49ec8f5",
+  "2b232f3ba01801ab",
+  "1f108e2689949866",
+  "9e68d3817cacb3a1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 281,
+  "checked": 281,
+  "brokenCount": 16,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/news/reintroducing-bison-grasslands-increases-plant-diversity",
+     "https://www.nsf.gov/funding/opportunities/dcl-veterans-research-supplement-vrs-program/nsf20-111",
+     "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/gary-s-becker",
+     "https://www.nsf.gov/news/nsf-partners-micron-globalfoundries-invest-semiconductor",
+     "https://www.nsf.gov/funding/opportunities/dcl-enabling-quantum-leap-achieving-room-temperature-quantum/nsf18-046",
+     "https://www.nsf.gov/news/why-does-united-states-have-most-tornadoes-world-scientists",
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation",
+     "https://www.nsf.gov/events/introduction-nsf-regional-innovation-engines-program/2022-05-17",
+     "https://www.nsf.gov/events/nsf-bio-virtual-office-hour-webinar-updates-nsf-directorate/2026-07-16",
+     "https://www.nsf.gov/events/egfp-office-hours-future-pis-nsf-epscor-graduate-fellowship/2024-09-18",
+     "https://www.nsf.gov/funding/opportunities/r2i2-regional-resilience-innovation-incubator/506269/nsf24-595",
+     "https://www.nsf.gov/reports/nsb/board/national-science-board-2020-vision-nsf-2005",
+     "https://www.nsf.gov/events/dmr-open-hour-career-qa/2023-05-19",
+     "https://www.nsf.gov/events/expandai-virtual-office-hours-1/2024-10-21",
+     "https://www.nsf.gov/news/nsf-announces-2026-graduate-research-fellowship-program",
+     "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/rita-r-colwell",
+     "https://www.nsf.gov/funding/opportunities/sii-nrdz-spectrum-innovation-initiative-national-radio-dynamic-zones/505990/nsf22-579",
+     "https://www.nsf.gov/events/dms-virtual-office-hours-26",
+     "https://www.nsf.gov/events/mid-scale-research-infrastructure-1-program-webinar-0/2020-11-05",
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf06-517",
+     "https://www.nsf.gov/events/granted-office-hours-0/2024-07-24",
+     "https://www.nsf.gov/funding/opportunities/capacity-infrastructure-capacity-biological-research/nsf15-582",
+     "https://www.nsf.gov/notices/general/funding-opportunities-astronomers",
+     "https://www.nsf.gov/events/csforall-research-practice-partnership-workshop/2020-10-12"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/programs.jsp?org=ECCS",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-veterans-research-supplement-vrs-program/nsf20-111"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/programs.jsp?org=EFMA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-veterans-research-supplement-vrs-program/nsf20-111"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/programs.jsp?org=EEC",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-veterans-research-supplement-vrs-program/nsf20-111"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/programs.jsp?org=IIP",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-veterans-research-supplement-vrs-program/nsf20-111"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bfa/dga/policy/docs/45cfr690.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/CustomerSupport",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.systemic.com/pdfs/Sample_Cohort_6_SEIS05.pdf",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_tSHBSbCKSHOgCrCgSh66Ug",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/egfp-office-hours-future-pis-nsf-epscor-graduate-fellowship/2024-09-18"
+    ]
+   },
+   {
+    "url": "https://nca2023.globalchange.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/r2i2-regional-resilience-innovation-incubator/506269/nsf24-595"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_KV4lI3dCQsyp-2D2K1a4mQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dms-virtual-office-hours-26"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/programs/mid-scale/index.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mid-scale-research-infrastructure-1-program-webinar-0/2020-11-05"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/epublish/GRANTED",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/granted-office-hours-0/2024-07-24"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 10,
+  "resources": 24,
+  "images": 24,
+  "tech": 4,
+  "link-check": 24,
+  "plain-language": 13,
+  "public-interest": 3,
+  "standards": 10,
+  "security": 4,
+  "third-party": 5
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T06:08:46.090Z"
+}
