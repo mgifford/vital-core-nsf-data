@@ -1,0 +1,448 @@
+{
+ "runId": "2026-12-02T00-25-08-229Z-b81d09",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T00:25:08.859Z",
+ "scanned": [
+  "7f3ba624deaec17b",
+  "49ee03d314368b60",
+  "64cc7435c33a2559",
+  "ba286e072f5d695a",
+  "610951f74836afea",
+  "56ff4adb95bad425",
+  "251d1056e798f1d9",
+  "5e639f2c6dffebf5",
+  "f6804817464accb2",
+  "5237d88a6d304b5b",
+  "27cffedca9adb5a9",
+  "d665bc1c80b38858",
+  "ac6385468ba69c41",
+  "af645d50b3230e32",
+  "afca7fc512ed9094",
+  "bead82eca991839d",
+  "317a2022b065fa45",
+  "dd6ce6a62390fe2e",
+  "ecb371071592fe4f",
+  "9ebe1408dd107e23",
+  "22b958503671d029",
+  "3a4cde6c2ac59d68",
+  "6dad1e52034c885f",
+  "2802e8bc08fc0b76",
+  "ae25bb782a64bad1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 335,
+  "checked": 335,
+  "brokenCount": 39,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/reports/indicators/revisiting-stem-workforce-companion-science-engineering",
+     "https://www.nsf.gov/news/recent-changes-antarctic-sea-ice-are-unique-early-20th",
+     "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/fay-ajzenberg-selove",
+     "https://www.nsf.gov/news/nsf-announces-7-new-national-artificial-intelligence",
+     "https://www.nsf.gov/policies/document/grant-proposal-guide-january-2009/gpg091",
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation",
+     "https://www.nsf.gov/focus-areas",
+     "https://www.nsf.gov/reports/statistics/postdocs-federally-funded-rd-centers-fall-2017",
+     "https://www.nsf.gov/events/ios-virtual-office-hour-broader-impacts-demystified",
+     "https://www.nsf.gov/events/dmr-open-hour-broader-impacts-qa",
+     "https://www.nsf.gov/news/nsf-appoints-new-special-assistant-director-for-ai",
+     "https://www.nsf.gov/events/dbi-virtual-office-hours-introduction-division-biological",
+     "https://www.nsf.gov/funding/information/dcl-itrak-conversion-acm-payments/nsf14-083",
+     "https://www.nsf.gov/funding/opportunities/fluid-dynamics/13365/pd17-1443",
+     "https://www.nsf.gov/funding/opportunities/biomedical-engineering-research-aid-persons-disabilities/6176/nsf06-566",
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf18-543/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fomr-nsfintel-partnership-foundational-microarchitecture-research/505450/nsf18-588",
+     "https://www.nsf.gov/funding/opportunities/geobiology-low-temperature-geochemistry/13689/nsf09-552",
+     "https://www.nsf.gov/impacts/workforce",
+     "https://www.nsf.gov/funding/opportunities/art-accelerating-research-translation/nsf23-558",
+     "https://www.nsf.gov/events/harnessing-data-revolution-hdr-institutes-data-intensive",
+     "https://www.nsf.gov/news/week-nsf-director-panchanathan-28",
+     "https://www.nsf.gov/od/opp/updates/revised-arctic-fieldwork-update-covid-19-mitigation-2022",
+     "https://www.nsf.gov/events/ethical-responsible-research-program-office-hours/2024-09-18"
+    ]
+   },
+   {
+    "url": "https://portal.nifa.usda.gov/web/crisprojectpages/1030594-ai-climate-ai-institute-for-climate-land-interactions-mitigation-adaptation-tradeoffs-and-economy.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-announces-7-new-national-artificial-intelligence"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation",
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf18-543/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation",
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf18-543/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ree.usda.gov/ree/news/USDAREEActionPlan02-2102Final.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2014/nsf14043/nsf14043.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/crssprgm/climate/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation",
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf18-543/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation",
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf18-543/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.epa.gov/nrmrl/wswrd/facilities.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.watersnet.org/docs/WATERS_Network_SciencePlan_2009May15.pdf",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/acgeo/geovision/start.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.epa.gov/ncer/publications/workshop/pdf/2001_water_watersheds.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/ere/ereweb/ac-ere/nsf6895_ere_report_090809.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.sandia.gov/energy-water/docs/121-RptToCongress-EWwEIAcomments-FINAL.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.engineeringchallenges.org/cms/challenges.aspx",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.watersnet.org/docs/WATERS-SBE-Workshop-Report-Final-20091123.pdf",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.weather.gov/oh/src/docs/Strategic_Sience_Plan_2007-Final.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.transboundarywaters.orst.edu/publications/publications/ICA_Global%20Water%20Security%5B1%5D%20(1).pdf",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/advisory/mpsac_other_reports/subcommittee_report_mi_final.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nifa.usda.gov/business/awards/awardterms.html",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nifa.usda.gov/business/method_of_payment.html",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://nsfbiomatworkshop2012.caltech.edu/report/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.biomatworkshop.org/home.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation"
+    ]
+   },
+   {
+    "url": "https://drive.google.com/file/d/0Bwpw1ESJu-GeenJiNWNtWmVndTg/view",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nifa.usda.gov/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation",
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf18-543/solicitation"
+    ]
+   },
+   {
+    "url": "https://iosblog.nsfbio.com/virtual-office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/ios-virtual-office-hour-broader-impacts-demystified"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-appoints-new-special-assistant-director-for-ai"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsdu2hqDItGq1VIdkRCQxBGFqnI5CfET4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dmr-open-hour-broader-impacts-qa"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2023/03/National-Strategy-to-Advance-Privacy-Preserving-Data-Sharing-and-Analytics.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-appoints-new-special-assistant-director-for-ai"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2023/05/National-Artificial-Intelligence-Research-and-Development-Strategic-Plan-2023-Update.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-appoints-new-special-assistant-director-for-ai"
+    ]
+   },
+   {
+    "url": "https://dbiblog.nsfbio.com/dbi-virtual-office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/dbi-virtual-office-hours-introduction-division-biological"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_s2SOSpcSSja5Zm-lHlaglA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dbi-virtual-office-hours-introduction-division-biological"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/bes/.%C2%A0",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/biomedical-engineering-research-aid-persons-disabilities/6176/nsf06-566"
+    ]
+   },
+   {
+    "url": "http://aten.igpp.ucla.edu/gemwiki/index.php/GEM_Focus_Groups",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf18-543/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_mQEhrslSSUmaTOjYPnF5OA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/harnessing-data-revolution-hdr-institutes-data-intensive"
+    ]
+   },
+   {
+    "url": "https://www.cdc.gov/coronavirus/2019-ncov/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/od/opp/updates/revised-arctic-fieldwork-update-covid-19-mitigation-2022"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 13,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "standards": 12,
+  "plain-language": 12,
+  "third-party": 7,
+  "deprecated-html": 3,
+  "sustainability": 2,
+  "lighthouse": 2,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T00:29:43.921Z"
+}
