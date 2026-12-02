@@ -1,0 +1,129 @@
+{
+ "runId": "2026-12-02T00-25-42-546Z-e7ceca",
+ "week": "2026-W49",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T00:25:46.392Z",
+ "scanned": [
+  "0316b81adb64e3fd",
+  "d76d059e307e5b1d",
+  "e8c78816b65a2411",
+  "c8f8f0723a73ed82",
+  "0a2c0874e772c142",
+  "a9637a65eb3818dc",
+  "0e757f5cd1728ede",
+  "b10ffd62f7b2cf85",
+  "01847126e3296282",
+  "b8fb3500f941aa46",
+  "24996f46b3d77cf6",
+  "84e00aac85878c65",
+  "841fab8d01877572",
+  "e2c79eabbe6d02b6",
+  "beac04a9955452c9",
+  "9571ffc50f45854c",
+  "129f5dd22cc007bb",
+  "b0ccd0c4c83c50ee",
+  "2cafb63925b14e72",
+  "79eb977389b96994",
+  "b2ce7945c37e00a7",
+  "4b4b7a78da7ce857",
+  "2c80490d5e4209f1",
+  "ca899d02339095f1",
+  "5859503de51d24cf"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 125,
+  "checked": 125,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "http://www.swarm.space/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=swarm-technologies-llc"
+    ]
+   },
+   {
+    "url": "http://www.clearflame.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 12,
+  "resources": 25,
+  "images": 25,
+  "standards": 11,
+  "tech": 3,
+  "third-party": 6,
+  "link-check": 25,
+  "deprecated-html": 2,
+  "public-interest": 2,
+  "plain-language": 10,
+  "lighthouse": 4,
+  "security": 5,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T00:28:47.399Z"
+}
