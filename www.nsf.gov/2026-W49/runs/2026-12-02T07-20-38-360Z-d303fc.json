@@ -1,0 +1,253 @@
+{
+ "runId": "2026-12-02T07-20-38-360Z-d303fc",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T07:20:41.651Z",
+ "scanned": [
+  "96b7b5dda31b167f",
+  "70ad0951ece03df8",
+  "faa58ad0b23d355f",
+  "090d97f08289c94c",
+  "3560d079dba47f8e",
+  "371c0cbbae1cc4c9",
+  "9fe6fdb64842cf32",
+  "34063caeb0a2ffc4",
+  "3ef8e59645819f5a",
+  "4aca91fdd57ecbc7",
+  "a785a2d1795e65f3",
+  "9f8badb73f92727a",
+  "5649a47119a834ad",
+  "24bde28622bb9f03",
+  "4a6e84e77c5314b4",
+  "ad7a29db343b1d5e",
+  "d66d9492eccac119",
+  "ca50f35aaf1f7d8c",
+  "95e605386c241c1d",
+  "3e2b95463adb4ae3",
+  "d44113421a0709c1",
+  "6b4f2b3c2e82f6c7",
+  "cd0d1633b101e4d1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 267,
+  "checked": 267,
+  "brokenCount": 16,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/nsf21-505/solicitation",
+     "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/john-b-goodenough",
+     "https://www.nsf.gov/events/lessons-field-2024-perspectives-catalyzing-convergence-gcr/2024-04-24",
+     "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf20-591",
+     "https://www.nsf.gov/news/when-lightning-strikes-check-wind-turbines",
+     "https://www.nsf.gov/policies/research-performance-progress-reports",
+     "https://www.nsf.gov/reports/nsb/merit/national-science-foundation-merit-review-fy-2000",
+     "https://www.nsf.gov/funding/opportunities/paare-partnerships-astronomy-astrophysics-research-education/501046/nsf13-566",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/rahul-mangharam",
+     "https://www.nsf.gov/events/build-broaden-informational-webinar-1",
+     "https://www.nsf.gov/funding/opportunities/pacsp-partnership-advance-conservation-science-practice/506082/updates/104971",
+     "https://www.nsf.gov/funding/opportunities/process-systems-reaction-engineering-molecular/505727/pd20-1403",
+     "https://www.nsf.gov/events/postponed-astronomy-astrophysics-advisory-committee",
+     "https://www.nsf.gov/reports/topical/brain-science-mutual-opportunity-physical-mathematical",
+     "https://www.nsf.gov/science-matters/researchers-uncover-new-millipede-species-under-los-angeles",
+     "https://www.nsf.gov/funding/opportunities/advance-advance-organizational-change-gender-equity-stem-academic/5383/nsf16-594",
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-improving-undergraduate-stem-education-hispanic-serving/nsf21-101",
+     "https://www.nsf.gov/events/nsf-bio-distinguished-lecture-series-0/2021-02-26",
+     "https://www.nsf.gov/news/conserving-white-oak-tree-critical-timber-distilling",
+     "https://www.nsf.gov/events/astronomy-astrophysics-advisory-committee-december-2023",
+     "https://www.nsf.gov/funding/opportunities/ecrcore-edu-core-research/updates/94834",
+     "https://www.nsf.gov/policies/document/cooperative-agreement-financial-administrative-terms/cafatc803"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/nsf21-505/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/nsf21-505/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/programs/mid-scale/MSRI%20project%20PEP%20Template.doc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/nsf21-505/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/nsf21-505/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/CustomerSupport",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.mrl.uiuc.edu/docs/nsfgmwfinal.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2020/nsf20108/nsf20108.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf20-591"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf20110",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf20-591"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/forms/forms-repository/r-r-family",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/policies/research-performance-progress-reports"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItduqhqzguHQoBoCZg5WvaRzuIpRyJURs",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/build-broaden-informational-webinar-1"
+    ]
+   },
+   {
+    "url": "https://pgafamilyfoundation.org/press-room/2023/national-science-foundation-grantees-announced",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pacsp-partnership-advance-conservation-science-practice/506082/updates/104971"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsf-ihqzIuGVbVE2kNyytGqn0BBn_Q4XM",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/astronomy-astrophysics-advisory-committee-december-2023"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/ehr/Videos/2022ECRQAWebinar.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ecrcore-edu-core-research/updates/94834"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "plain-language": 13,
+  "deprecated-html": 4,
+  "resources": 23,
+  "images": 23,
+  "standards": 7,
+  "link-check": 23,
+  "alfa": 11,
+  "security": 6,
+  "public-interest": 2,
+  "tech": 2,
+  "third-party": 6,
+  "lighthouse": 5
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T07:24:41.739Z"
+}
