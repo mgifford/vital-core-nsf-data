@@ -1,0 +1,235 @@
+{
+ "runId": "2026-12-02T04-19-13-289Z-18be90",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T04:19:13.833Z",
+ "scanned": [
+  "a7c21e9dcdd5aaf5",
+  "cfd4895ff7ed2eac",
+  "eeb41af3482cb009",
+  "919bed82b63a2bad",
+  "d6b7b6e0e02e0395",
+  "588a0f6a93e2ed48",
+  "f6ee5b0f0fd96731",
+  "d6ccd2bf51e504d0",
+  "40707d9c4eb1f9aa",
+  "3d50b027dcba7a94",
+  "37bb8956a0f2d189",
+  "881555cebfb17dd5",
+  "66a1d11b34e00a25",
+  "af617520538c9b7f",
+  "f2967c984907f92f",
+  "5a5b8b5669365080",
+  "4699f33efe00d349",
+  "ef72ef6b53cf6a36",
+  "419bcc9712ec1cd9",
+  "e1d6efe524c5e790",
+  "8a4af5231e189364",
+  "50bd7a59d72b6b67",
+  "7fa2a9a8a9560d0d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 323,
+  "checked": 323,
+  "brokenCount": 14,
+  "broken": [
+   {
+    "url": "http://usa.gov/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/geo/opp/arctic/iarpc/arc_res_pol_act.jsp"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/od/opp/env",
+     "https://www.nsf.gov/funding/opportunities/nanotechnology-undergraduate-education-engineering/13656/nsf11-524",
+     "https://www.nsf.gov/funding/opportunities/centers-innovation-community-engagement-solid-earth",
+     "https://www.nsf.gov/od/opp/updates/dr-rainer-amon-joins-opp-program-officer-arctic-natural",
+     "https://www.nsf.gov/funding/opportunities/dcl-unleashing-new-age-ai-enabled-scientific-discovery-through",
+     "https://www.nsf.gov/funding/opportunities/s-stem-nsf-scholarships-science-technology-engineering-mathematics/updates",
+     "https://www.nsf.gov/news/deep-learning-light",
+     "https://www.nsf.gov/events/geohazards-webinar/2024-01-09",
+     "https://www.nsf.gov/funding/opportunities/cbn-science-technology-center-behavioral-neuroscience/503372/103652",
+     "https://www.nsf.gov/events/intro-nsf-i-corps-teams-program",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/melanie-m-wood",
+     "https://www.nsf.gov/funding/opportunities/arctic-research-opportunities/5521/nsf16-595",
+     "https://www.nsf.gov/funding/opportunities/fire-fostering-interdisciplinary-research-education/503479/nsf11-526",
+     "https://www.nsf.gov/funding/opportunities/mwn-materials-world-network-cooperative-activity-materials/12820/nsf10-588",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/chun-n-lau",
+     "https://www.nsf.gov/events/nsf-growing-convergence-research-lecture-knowledge-systems/2026-10-29",
+     "https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576",
+     "https://www.nsf.gov/funding/opportunities/hegs-ddri-human-environment-geographical-sciences-program-doctoral/503621/nsf12-570/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf22-553/solicitation",
+     "https://www.nsf.gov/policies/document/exhibit-300-by10-researchgov",
+     "https://www.nsf.gov/reports/performance/annual-report-1964",
+     "https://www.nsf.gov/news/human-wildlife-conflicts-increasing-worldwide-climate-change"
+    ]
+   },
+   {
+    "url": "https://future.usap.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/od/opp/env"
+    ]
+   },
+   {
+    "url": "https://www.bas.ac.uk/about/antarctica/the-antarctic-treaty/convention-for-the-conservation-of-antarctic-seals-1972/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/od/opp/env"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_sCZ3H7-HTVi3LkF4eZXVbw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/geohazards-webinar/2024-01-09"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf23086",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/bcs/grs/GSS_StrategicPlan_2011.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hegs-ddri-human-environment-geographical-sciences-program-doctoral/503621/nsf12-570/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hegs-ddri-human-environment-geographical-sciences-program-doctoral/503621/nsf12-570/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hegs-ddri-human-environment-geographical-sciences-program-doctoral/503621/nsf12-570/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hegs-ddri-human-environment-geographical-sciences-program-doctoral/503621/nsf12-570/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hegs-ddri-human-environment-geographical-sciences-program-doctoral/503621/nsf12-570/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf22-553/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf22-553/solicitation"
+    ]
+   },
+   {
+    "url": "http://www07.grants.gov/applicants/app_help_reso.jsp",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hegs-ddri-human-environment-geographical-sciences-program-doctoral/503621/nsf12-570/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "plain-language": 11,
+  "resources": 23,
+  "images": 23,
+  "link-check": 23,
+  "alfa": 9,
+  "deprecated-html": 4,
+  "standards": 16,
+  "lighthouse": 6,
+  "third-party": 6,
+  "sustainability": 3,
+  "tech": 3,
+  "security": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T04:23:21.698Z"
+}
