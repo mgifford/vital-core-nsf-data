@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-01T11:14:33.810Z",
+ "updatedAt": "2026-12-02T17:53:07.900Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -34158,6 +34158,958 @@
    },
    "errors": [
     "title, tagged, annotations-untagged, "
+   ]
+  },
+  "http://www.nsf.gov/pubs/2012/disco12001/disco12001.pdf": {
+   "checkedAt": "2026-12-02T17:50:10.715Z",
+   "week": "2026-W49",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "http://www.nsf.gov/pubs/2012/nsf12079/nsf12079.pdf": {
+   "checkedAt": "2026-12-02T17:50:12.216Z",
+   "week": "2026-W49",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "http://www.nsf.gov/pubs/2014/nsf14080/nsf14080.pdf": {
+   "checkedAt": "2026-12-02T17:50:13.719Z",
+   "week": "2026-W49",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/2023-05/AI_Research_Institutes_Map_2023.pdf?VersionId=GtBfiPXUI3e_RePJ6Ub2y5UVfhPdKKct": {
+   "checkedAt": "2026-12-02T17:53:07.865Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "ce5e351fa790c29ad117f337a7bcb2ce",
+   "bytes": 8351492,
+   "etag": "W/\"ce5e351fa790c29ad117f337a7bcb2ce\"",
+   "lastModified": "Thu, 04 May 2023 15:58:12 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-05-01",
+    "title": "National AI Research Institutes",
+    "pages": 29,
+    "words": 5590,
+    "images": 4408,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/301582/public/ClosedCaptioningTranscriptHDR11.17.2020.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.867Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "02228b4b25cec83df57219b4b559c8c7",
+   "bytes": 146998,
+   "etag": "W/\"02228b4b25cec83df57219b4b559c8c7\"",
+   "lastModified": "Mon, 28 Jul 2025 15:17:37 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2020-12-09",
+    "title": null,
+    "pages": 16,
+    "words": 10179,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/301582/public/HDR-InstitutesPIWebinarFinalCompliant.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.868Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "7e68a544d6b86119af4a7f730c683e9d",
+   "bytes": 25653694,
+   "etag": "\"7e68a544d6b86119af4a7f730c683e9d\"",
+   "lastModified": "Mon, 28 Jul 2025 15:17:36 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2020-12-09",
+    "title": null,
+    "pages": 24,
+    "words": 1597,
+    "images": 67,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "fail",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, no bookmarks and more than 20 pages, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/301809/public/BIO_Distinguished_Lecture_Moreau_508_Final.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.871Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "280e6851fd393f39db9bdf9692f46ea3",
+   "bytes": 1144272,
+   "etag": "W/\"280e6851fd393f39db9bdf9692f46ea3\"",
+   "lastModified": "Mon, 28 Jul 2025 15:17:55 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-02-18",
+    "title": "NSF BIO Distinguished Lecture Series: Ants, Plants, and Bacteria: Symbiosis as a Driver of Evolution",
+    "pages": 4,
+    "words": 697,
+    "images": 16,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/301809/public/BIO_DistinguishedLecture_2021_Jun17th_DavidAsai.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.871Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "28cfa63f7c8f52b9d0c895eacd135531",
+   "bytes": 1643687,
+   "etag": "W/\"28cfa63f7c8f52b9d0c895eacd135531\"",
+   "lastModified": "Mon, 28 Jul 2025 15:17:56 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-06-10",
+    "title": "NSF BIO Distinguished Lecture Series: Deepen Responsibility to Broaden Participation",
+    "pages": 4,
+    "words": 621,
+    "images": 19,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/301809/public/BIO_DistinguishedLecture_Mar19_2021_Boeke_FINAL.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.872Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "4df28a60fd282f1220f29ba3f9e82b8a",
+   "bytes": 778389,
+   "etag": "W/\"4df28a60fd282f1220f29ba3f9e82b8a\"",
+   "lastModified": "Mon, 28 Jul 2025 15:17:56 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-03-04",
+    "title": "NSF BIO Distinguished Lecture Series March 19th, 2021: Tormenting Genomes",
+    "pages": 4,
+    "words": 639,
+    "images": 14,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/308681/public/2_P5_Report_Hitoshi_Murayama.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.872Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "563cff04205011518728671c5d724166",
+   "bytes": 25387712,
+   "etag": "\"563cff04205011518728671c5d724166\"",
+   "lastModified": "Mon, 28 Jul 2025 15:42:17 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-12-29",
+    "title": "Pathways to Innovation and Discovery in Particle Physics - Report of the 2023 Particle Physics Project Prioritization Panel P5",
+    "pages": 55,
+    "words": 6800,
+    "images": 130,
+    "category": "Report",
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "fail",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "fail",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no bookmarks and more than 20 pages, headings-warn, lists-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/308681/public/2023-12AAAC_Meeting_Agenda.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.875Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "58704da3e1b0d263521001927308b3c4",
+   "bytes": 187878,
+   "etag": "W/\"58704da3e1b0d263521001927308b3c4\"",
+   "lastModified": "Mon, 28 Jul 2025 15:42:14 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-12-13",
+    "title": "2023-12 AAAC Meeting Agenda Final_posted",
+    "pages": 2,
+    "words": 218,
+    "images": 0,
+    "category": "Agenda",
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/308681/public/3_NASA_Update_Mark_Clampin.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.875Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "27a7d8f71c69b27c2313d86b8de5b79d",
+   "bytes": 17884705,
+   "etag": "\"27a7d8f71c69b27c2313d86b8de5b79d\"",
+   "lastModified": "Mon, 28 Jul 2025 15:42:19 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-01-03",
+    "title": "NASA Update to AAAC December 15 2023",
+    "pages": 18,
+    "words": 1295,
+    "images": 104,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "fail",
+     "lists": "fail",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-skip, lists-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/308681/public/4_DOE_Update_Kathy_Turner.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.878Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "4c53e8e72fb32a85301ad1ed6e24c7b0",
+   "bytes": 2755281,
+   "etag": "W/\"4c53e8e72fb32a85301ad1ed6e24c7b0\"",
+   "lastModified": "Mon, 28 Jul 2025 15:42:19 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-01-03",
+    "title": "AAAC-December-2024-DOE",
+    "pages": 38,
+    "words": 5483,
+    "images": 90,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "alt-nested-fail, tables-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/308681/public/4_NSF_Update_Chris_Smith.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.879Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "6af1294dcad1cc6469265e3656c6d53e",
+   "bytes": 2238969,
+   "etag": "W/\"6af1294dcad1cc6469265e3656c6d53e\"",
+   "lastModified": "Mon, 28 Jul 2025 15:42:20 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-12-19",
+    "title": "NSF AAAC Meeting Presentation by Dr. R. Chris Smith",
+    "pages": 26,
+    "words": 1503,
+    "images": 79,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "alt-nested-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/308681/public/Welcome_Charge_Carrie_Black.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.879Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "afe61ef1084ddacd2a259b6c4c97b6a0",
+   "bytes": 614439,
+   "etag": "W/\"afe61ef1084ddacd2a259b6c4c97b6a0\"",
+   "lastModified": "Mon, 28 Jul 2025 15:42:15 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-12-21",
+    "title": "Welcome AAAC meeting presentation",
+    "pages": 13,
+    "words": 1088,
+    "images": 63,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/309517/public/GCR-Lecture-April-2024-508c.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.879Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "564395424d6818eaec724d1e3d2d958b",
+   "bytes": 1111330,
+   "etag": "W/\"564395424d6818eaec724d1e3d2d958b\"",
+   "lastModified": "Mon, 28 Jul 2025 15:40:42 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-04-18",
+    "title": "Lessons from the Field 2024: Perspectives on Catalyzing Convergence in GCR Phase II",
+    "pages": 1,
+    "words": 136,
+    "images": 5,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/ar_1964.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.880Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "e7e42a90e7155de94f2caa80e1550365",
+   "bytes": 15451064,
+   "etag": "\"e7e42a90e7155de94f2caa80e1550365\"",
+   "lastModified": "Wed, 02 Apr 2025 12:30:25 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-04-02",
+    "title": "NSF 14th Annual Report - 1964",
+    "pages": 156,
+    "words": 57551,
+    "images": 2783,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": null,
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "figures missing alt text (count=3), lists-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/BIO-VOH-July-16-2026.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.882Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "5d06a690b76241abbc8195079c4dd152",
+   "bytes": 1501773,
+   "etag": "W/\"5d06a690b76241abbc8195079c4dd152\"",
+   "lastModified": "Fri, 17 Jul 2026 15:09:25 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2026-07-17",
+    "title": "BIO virtual office hour, July 2026",
+    "pages": 32,
+    "words": 1331,
+    "images": 99,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "figures missing alt text (count=32), "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/data-dictionary-guide.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.883Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "1ff72f33491d7e9f793d4e0ebd80dd13",
+   "bytes": 283074,
+   "etag": "W/\"1ff72f33491d7e9f793d4e0ebd80dd13\"",
+   "lastModified": "Tue, 13 May 2025 19:33:55 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2012-08-22",
+    "title": null,
+    "pages": 6,
+    "words": 2493,
+    "images": 6,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/data-dictionary.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.883Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "e69a7fcb11dd2b7a21e0d65632d30d53",
+   "bytes": 632357,
+   "etag": "W/\"e69a7fcb11dd2b7a21e0d65632d30d53\"",
+   "lastModified": "Tue, 13 May 2025 19:32:52 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2013-03-04",
+    "title": null,
+    "pages": 20,
+    "words": 4235,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, tables-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/FY-2027-NSF-Budget-Request-to-Congress.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.883Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "31fd246804231f68ac683eb47cfe7644",
+   "bytes": 3385274,
+   "etag": "W/\"31fd246804231f68ac683eb47cfe7644\"",
+   "lastModified": "Thu, 09 Apr 2026 18:34:35 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2026-04-09",
+    "title": null,
+    "pages": 194,
+    "words": 61009,
+    "images": 24,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lang, figures missing alt text (count=72), tables-warn, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/nsb-nominations-dcl-2025.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.884Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "cd2420e8bee503749b36867f8dc0e3da",
+   "bytes": 215927,
+   "etag": "W/\"cd2420e8bee503749b36867f8dc0e3da\"",
+   "lastModified": "Wed, 06 Aug 2025 16:16:03 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-03-14",
+    "title": "2025 NSB Nominations DCL",
+    "pages": 3,
+    "words": 784,
+    "images": 7,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": []
+  },
+  "https://nsf-gov-resources.nsf.gov/files/nsf25534.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.884Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "77d20c3cd69e5f55408c94f68408ac4f",
+   "bytes": 887977,
+   "etag": "W/\"77d20c3cd69e5f55408c94f68408ac4f\"",
+   "lastModified": "Wed, 22 Jan 2025 16:35:18 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-22",
+    "title": "NSF 25-534: Strengthening American Infrastructure (SAI) | NSF - U.S. National Science Foundation",
+    "pages": 21,
+    "words": 9941,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/documents/2001/nsb0136/nsb0136.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.884Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "bd56855c203d8f59f95f3aa5e2f91df1",
+   "bytes": 177716,
+   "etag": "W/\"bd56855c203d8f59f95f3aa5e2f91df1\"",
+   "lastModified": "Fri, 13 Dec 2024 15:03:43 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2001-03-23",
+    "title": "Report to the NSB on the NSF's Merit Review System FY 2000 (nsb0136)",
+    "pages": 40,
+    "words": 11500,
+    "images": 5,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/meetings/2023/0419/meeting.pdf": {
+   "checkedAt": "2026-12-02T17:53:07.885Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "29152f45abeef357f4119e637eb2121f",
+   "bytes": 121904,
+   "etag": "W/\"29152f45abeef357f4119e637eb2121f\"",
+   "lastModified": "Mon, 28 Jul 2025 15:29:07 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-04-12",
+    "title": "Sunshine Meeting Act Notice - National Science Board’s (NSB) Committee on Oversight - 4/19/23",
+    "pages": 1,
+    "words": 191,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
    ]
   }
  }
