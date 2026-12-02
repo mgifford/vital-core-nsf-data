@@ -1,0 +1,193 @@
+{
+ "runId": "2026-12-02T00-24-59-101Z-f270b1",
+ "week": "2026-W49",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T00:24:59.859Z",
+ "scanned": [
+  "bdf32fd9a1ccfa86",
+  "49e1576645851fcb",
+  "cb34e906e333e380",
+  "cf7b4444741bbb04",
+  "d0c61de1d01302cf",
+  "3e94b76db756a7e4",
+  "ba7a25a80f4487a4",
+  "bae1d3973065408b",
+  "a2a6e3792e818890",
+  "c24ed09982133b78",
+  "258566a29450b3b6",
+  "697b6110d5b4a36c",
+  "1e875ad20189815f",
+  "3ad78267446e8799",
+  "70607f7e896afd8a",
+  "03c01f86d677fbd6",
+  "6482386a4c1660a4",
+  "4e68ab7eb740f12e",
+  "9fea7791b8d00689",
+  "6b847ee9fb73e203",
+  "bc62be6ded3adc18",
+  "7bd6a306f40142ef",
+  "92aabf4e9fbe1ad5",
+  "f46db172fb9bdf9b",
+  "07a649197d8cebed"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 273,
+  "checked": 273,
+  "brokenCount": 11,
+  "broken": [
+   {
+    "url": "https://info.bwc.ohio.gov/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-disruptive-musculoskeletal-innovations"
+    ]
+   },
+   {
+    "url": "http://sibs.uncc.edu/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites"
+    ]
+   },
+   {
+    "url": "https://www.goodyear.co/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-tire-research"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-research-in-systems-and-storage-crss",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/information-communication-and-computing"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-electric-connected-and-autonomous-technologies-for-mobility-ecat",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/information-communication-and-computing"
+    ]
+   },
+   {
+    "url": "https://bwac.arizona.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/broadband-wireless-access-and-applications-center"
+    ]
+   },
+   {
+    "url": "https://www.avangrid.com/aboutus/avangridnetworks",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-weather-innovation-smart-energy-and-resilience-wiser"
+    ]
+   },
+   {
+    "url": "http://www.ces.asu.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-embedded-systems"
+    ]
+   },
+   {
+    "url": "http://www.nystar.state.ny.us/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-weather-innovation-smart-energy-and-resilience-wiser"
+    ]
+   },
+   {
+    "url": "https://faradaycopper.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-subsurface-earth-resource-models"
+    ]
+   },
+   {
+    "url": "https://www.usgs.gov/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-subsurface-earth-resource-models"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "standards": 12,
+  "link-check": 24,
+  "alfa": 9,
+  "plain-language": 16,
+  "tech": 2,
+  "sustainability": 3,
+  "third-party": 5,
+  "security": 1,
+  "lighthouse": 3,
+  "deprecated-html": 1,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T00:28:22.472Z"
+}
