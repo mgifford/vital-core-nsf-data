@@ -1,0 +1,110 @@
+{
+ "runId": "2026-12-02T07-21-49-375Z-49ef54",
+ "week": "2026-W49",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T07:21:53.185Z",
+ "scanned": [
+  "8fd32d742a1d6804",
+  "0f52c8a0503f07ef",
+  "bb9f85739e43d4af",
+  "d6e9d9b6a6e6b838",
+  "4f9807267453fe2f",
+  "44f2b7ebdc11676b",
+  "e422f5581d05d508",
+  "755b08e891445e34",
+  "8489d44a8241cb46",
+  "663cbb1800081b19",
+  "0fe3f54d3e340654",
+  "756d4f2dd8f42335",
+  "f71161e167089dc7",
+  "cc73acf55eb6d25a",
+  "0b3d488a601582db",
+  "09dedf1a7a407138",
+  "0aba7922e3877748",
+  "ed9159310ed5cd8d",
+  "b84591829e52ba28",
+  "d89e7899039a0d33",
+  "a9968bf659a966ee",
+  "e9808ba2326d205f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 4306,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "http://uis.unesco.org/sites/default/files/documents/international-standard-classification-of-education-isced-2011-en.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20211/figure/K12-15",
+     "https://ncses.nsf.gov/pubs/nsb20211/figure/K12-18"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 13,
+  "plain-language": 9,
+  "resources": 22,
+  "images": 22,
+  "public-interest": 2,
+  "third-party": 5,
+  "link-check": 22,
+  "sustainability": 3,
+  "tech": 2,
+  "standards": 8,
+  "security": 1,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T07:26:37.063Z"
+}
