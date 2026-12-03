@@ -1,0 +1,101 @@
+{
+ "runId": "2026-12-03T08-56-52-616Z-863d83",
+ "week": "2026-W49",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T08:56:53.298Z",
+ "scanned": [
+  "8fd4bd653ecb7cd4",
+  "b39a999090f6305a",
+  "00024c6c18bda83f",
+  "8c03431e8c7cb0cd",
+  "5c9188054e0b411f",
+  "db14d4f7456b35a8",
+  "d140d48a0089596a",
+  "a7a94037ea011bdc",
+  "6384f75961f2bf26",
+  "383824bc124c0980",
+  "5255fec2ff2274f0",
+  "3188378bffcc6cf6",
+  "c911c10ccffef6ff",
+  "8a70bfa3608c4ee4",
+  "076f9b5524ddde4b",
+  "be5885783c1af044",
+  "54df3a0cc6ea7e0d",
+  "ad4e4c196031a968",
+  "e5433a5e3de8ac25",
+  "b61f2c5da9a2740d",
+  "87c6218e475a7ce2",
+  "67e8b84ca86b7d40",
+  "3ff5243535b877b2"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2276,
+  "checked": 500,
+  "brokenCount": 0,
+  "broken": []
+ },
+ "enginesRun": {
+  "axe": 23,
+  "alfa": 14,
+  "resources": 23,
+  "images": 23,
+  "link-check": 23,
+  "plain-language": 12,
+  "standards": 10,
+  "public-interest": 6,
+  "deprecated-html": 3,
+  "tech": 3,
+  "security": 3,
+  "third-party": 4,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T09:02:39.514Z"
+}
