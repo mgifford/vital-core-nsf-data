@@ -1,0 +1,100 @@
+{
+ "runId": "2026-12-03T12-04-17-586Z-5487a9",
+ "week": "2026-W49",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T12:04:18.344Z",
+ "scanned": [
+  "d292e45fde4c0e32",
+  "4a4a503634b941fe",
+  "706e4d787f7d85f9",
+  "eac85637c53b80ee",
+  "0a52cbb62932b0ad",
+  "593969cfbc0543a0",
+  "566d2a11727540d2",
+  "878d50e9f344e304"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 1409,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://ncsesdata.nsf.gov/us-workforce/2013/SES2013_TTB_1.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/u-s-s-e-workforce-definition-size-and-growth"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/us-workforce/2013/SES2013_TTB_2.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/u-s-s-e-workforce-definition-size-and-growth"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 8,
+  "alfa": 6,
+  "plain-language": 5,
+  "resources": 8,
+  "images": 8,
+  "link-check": 8,
+  "standards": 3,
+  "sustainability": 1,
+  "security": 1,
+  "third-party": 1
+ },
+ "tally": {
+  "ok": 8,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T12:07:01.942Z"
+}
