@@ -1,0 +1,334 @@
+{
+ "runId": "2026-12-03T02-01-25-334Z-384dd7",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T02:01:25.905Z",
+ "scanned": [
+  "a98432850ee00a03",
+  "524756e2ceb99d73",
+  "827b3938d1c8dec5",
+  "8d1865b55fd69e50",
+  "6bffe7d9b03348d7",
+  "bd00054b978b5284",
+  "6f44039aa8156b31",
+  "f0fbd93be13c4b57",
+  "208feef7a2a98edc",
+  "b8853edc8266183b",
+  "3daf523e8409d308",
+  "c8812e33d81c59d6",
+  "b1d0c5989977a205",
+  "a5192583250ba7ce",
+  "89b32ed8a4a9a568",
+  "5f756f3184b12401",
+  "c5659189de532acf",
+  "b45d49ec2790254e",
+  "d6a95be11924eab6",
+  "8cf77641834f9dda",
+  "a6f4208a8dd67049",
+  "a7201f0a6bdf78c6",
+  "f4b97bd77295046e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 371,
+  "checked": 371,
+  "brokenCount": 26,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-convergence-accelerator-phases-1-2-2022-cohort-tracks-h/506213/nsf22-583",
+     "https://www.nsf.gov/tip/updates/accelerating-disruptive-technologies-bolstering-us",
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf09-506",
+     "https://www.nsf.gov/funding/opportunities/ba-sr-biological-anthropology-program-senior-research-awards/nsf23-503/solicitation",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/james-p-schmiedeler",
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation",
+     "https://www.nsf.gov/funding/opportunities/irfp-international-research-fellowship-program/5179/nsf05-599",
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549",
+     "https://www.nsf.gov/funding/opportunities/eese-ethics-education-science-engineering/13338/nsf08-530",
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation",
+     "https://www.nsf.gov/about/contact-us",
+     "https://www.nsf.gov/events/2024-crises-program-webinar",
+     "https://www.nsf.gov/news/damaging-thunderstorm-winds-increasing-central-us",
+     "https://www.nsf.gov/funding/opportunities/sel-software-engineering-languages/5205/5417",
+     "https://www.nsf.gov/events/nsfnoaa-iucrc-dcl-university-oriented-office-hour-5",
+     "https://www.nsf.gov/events/national-science-board-awards-facilities-af-teleconference-11",
+     "https://www.nsf.gov/events/introduction-nsf-x-labs-funding-opportunity/2026-05-28",
+     "https://www.nsf.gov/research-security/training",
+     "https://www.nsf.gov/cise",
+     "https://www.nsf.gov/funding/opportunities/archaeology-archaeometry/11690/pd98-1391",
+     "https://www.nsf.gov/funding/opportunities/dli-ddri-dynamic-language-infrastructure-doctoral-dissertation/505710/nsf22-616",
+     "https://www.nsf.gov/events/section-antarctic-sciences-office-hour/2025-01-16",
+     "https://www.nsf.gov/news/discovery-could-lead-new-fungicides-protect-rice-crops"
+    ]
+   },
+   {
+    "url": "https://www.gida-global.org/care",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ba-sr-biological-anthropology-program-senior-research-awards/nsf23-503/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/applicants",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ba-sr-biological-anthropology-program-senior-research-awards/nsf23-503/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/bpc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation",
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation",
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/geo/plr/aawr.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549"
+    ]
+   },
+   {
+    "url": "http://linguistlist.org/forms/langs/find-a-language-or-family.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.neh.gov/grants/guidelines/referencematerials.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.neh.gov/grants/guidelines/researchdevelopment.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.neh.gov/grants/guidelines/pcahc.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.neh.gov/manage/ggps.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsdumtqj0vE3sbrTp4zBQkEY0GE6vc8Xs%20",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsfnoaa-iucrc-dcl-university-oriented-office-hour-5"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_UOZnoG6pQJqy0UnHsaQfYg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/introduction-nsf-x-labs-funding-opportunity/2026-05-28"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/geo-innovation/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsfnoaa-iucrc-dcl-university-oriented-office-hour-5"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_Mcc8FIOKRGySheb5ZpuowA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/introduction-nsf-x-labs-funding-opportunity/2026-05-28"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_QkYByJ7BTi29CzLJBmBDSQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/introduction-nsf-x-labs-funding-opportunity/2026-05-28"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_XAuPCi_lS8m5VXlev2zRWA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/introduction-nsf-x-labs-funding-opportunity/2026-05-28"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/good-bye?https://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/cise"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/bcs/arch/SAA_Data_Management_Plan_Guidance.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/archaeology-archaeometry/11690/pd98-1391"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItceGqrjIuG_llb3U2fNUZnBD87jrwPF4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/section-antarctic-sciences-office-hour/2025-01-16"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "alfa": 9,
+  "plain-language": 12,
+  "resources": 23,
+  "images": 23,
+  "link-check": 23,
+  "standards": 13,
+  "public-interest": 3,
+  "deprecated-html": 1,
+  "third-party": 6,
+  "sustainability": 3,
+  "tech": 1,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T02:05:01.381Z"
+}
