@@ -1,0 +1,120 @@
+{
+ "runId": "2026-12-03T08-56-47-719Z-ccdb3f",
+ "week": "2026-W49",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T08:56:48.553Z",
+ "scanned": [
+  "9fe9147d85524fb0",
+  "b31955a78a209788",
+  "e4c762a32273ef14",
+  "c59f094b097aa1d2",
+  "e1db6ca5ee0dbc9f",
+  "b554cb56944a9828",
+  "0dd272f20c020f4a",
+  "ee2d0c72d8dbc830",
+  "ef733765004f85d6",
+  "f3e808bdfae03e90",
+  "05fd0504e135d7e6",
+  "361cab69bbe3c350",
+  "c8dbb3c29430764c",
+  "775c5a22f8a8a849",
+  "6ad18212de5bc90b",
+  "f50a350e954ed5d9",
+  "fefa7a233c8d3343",
+  "6c919db6f50a490a",
+  "77acf5e798e8aa1f",
+  "a64bbf8f19c153f6",
+  "123b45d25ef869c9",
+  "980899713a5cb2c2",
+  "132492c2bdd539b9",
+  "206d852dc9864ba0",
+  "5bd9b2569358330f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 124,
+  "checked": 124,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.businesswire.com/news/home/20231105301024/en/Nexa3D-Announces-Intent-to-Acquire-Essentium-Adds-High-Speed-Extrusion-to-its-Product-Portfolio",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/essentium"
+    ]
+   },
+   {
+    "url": "https://www.nrel.gov/news/press/2024/more-awards-given-out-than-ever-before-at-2024-industry-growth-forum.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/LivingInkTechnologies"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "resources": 25,
+  "images": 25,
+  "standards": 13,
+  "link-check": 25,
+  "alfa": 11,
+  "public-interest": 2,
+  "third-party": 8,
+  "plain-language": 13,
+  "tech": 3,
+  "lighthouse": 1,
+  "security": 2,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T08:59:23.941Z"
+}
