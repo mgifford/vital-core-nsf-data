@@ -1,0 +1,398 @@
+{
+ "runId": "2026-12-03T08-57-01-755Z-aac029",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T08:57:02.284Z",
+ "scanned": [
+  "c06e43c1e9f3a9d5",
+  "78af42600441d097",
+  "dca507a09084085b",
+  "d573b05b2046d163",
+  "01138a60cf88e765",
+  "9bcbf5a32e035a0d",
+  "454eefc92578de41",
+  "198b1a40e1894f95",
+  "5f9dd22044ec93e4",
+  "8aeef6d65ac3bd76",
+  "16fc2e3d252fa85a",
+  "eee6d09fc0cf85ee",
+  "190422f29c4e32cd",
+  "2f6e61cd5123d87a",
+  "1a8f80fb5a405798",
+  "89b6c760d019a84e",
+  "e8615f270a499770",
+  "62efeea2aefc2eeb",
+  "eca02f08287f5ee8",
+  "ac503e266d652b08",
+  "5502d0540733aaf1",
+  "27ec26862f6edb22"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 309,
+  "checked": 309,
+  "brokenCount": 34,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/events/germination-program-webinar/2021-08-02",
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation",
+     "https://www.nsf.gov/funding/opportunities/rahss-research-assistantships-high-school-students",
+     "https://www.nsf.gov/nsb/updates/nsb-statement-resolution-extremely-large-telescope",
+     "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-super-intelligence-si",
+     "https://www.nsf.gov/funding/opportunities/dcl-nsfnsfc-joint-research-environmental-sustainability/nsf18-096",
+     "https://www.nsf.gov/funding/opportunities/rsi-isao-research-security-integrity-information-sharing-analysis/506033/nsf23-613",
+     "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504/solicitation",
+     "https://www.nsf.gov/events/eng-distinguished-lecture-semiconductor-retrospectives/2024-01-18",
+     "https://www.nsf.gov/funding/opportunities/cpa-foundations-computing-processes-artifacts/500027/nsf07-587/solicitation",
+     "https://www.nsf.gov/funding/opportunities/dcl-expanding-geographic-institutional-diversity-computer",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/zuzanna-s-siwy",
+     "https://www.nsf.gov/events/national-science-board-nsb-nsf-commission-merit-review-mrx-22/2024-01-18",
+     "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf12-530",
+     "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120",
+     "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf15-090",
+     "https://www.nsf.gov/funding/opportunities/dcl-opportunities-mathematical-physical-sciences-earth-system/nsf10-039",
+     "https://www.nsf.gov/funding/opportunities/accelnet-accelerating-research-through-international-network-network/505584/nsf23-619",
+     "https://www.nsf.gov/news/scientists-hone-long-range-forecasting-us-tornadoes-hail",
+     "https://www.nsf.gov/funding/opportunities/oe-operations-engineering/505202/pd19-006y",
+     "https://www.nsf.gov/notices/general/publications-national-science-foundation-nsf-9439",
+     "https://www.nsf.gov/events/funding-opportunities-international-collaborations"
+    ]
+   },
+   {
+    "url": "http://grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation",
+     "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf15-090"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2002/nsf022/bicexamples.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/div/index.jsp?div=oise",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cpa-foundations-computing-processes-artifacts/500027/nsf07-587/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2003/nsf03041/2.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2003/nsf03041/3.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/CustomerSupport",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cpa-foundations-computing-processes-artifacts/500027/nsf07-587/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2006/nsf06518/email:muses0405@nsf.gov",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=(title:42%20section:19237%20edition:prelim)%20OR%20(granuleid:USC-prelim-title42-section19037)&f=treesort&edition=prelim&num=0&jumpTo=true",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rsi-isao-research-security-integrity-information-sharing-analysis/506033/nsf23-613"
+    ]
+   },
+   {
+    "url": "https://www.gida-global.org/care",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/applicants",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_MprzZiObTHeaS-BwHj3fTA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/eng-distinguished-lecture-semiconductor-retrospectives/2024-01-18"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpa-foundations-computing-processes-artifacts/500027/nsf07-587/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpa-foundations-computing-processes-artifacts/500027/nsf07-587/solicitation"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section18901&num=0&edition=prelim",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-expanding-geographic-institutional-diversity-computer"
+    ]
+   },
+   {
+    "url": "http://mac.mellon.org/NSF-MellonWorkshop",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf12-530"
+    ]
+   },
+   {
+    "url": "http://conferences.udel.edu/materialsinart/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf12-530"
+    ]
+   },
+   {
+    "url": "http://www.sr2a.ua.ac.be/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf12-530"
+    ]
+   },
+   {
+    "url": "http://www.diggingintodata.org/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf12-530"
+    ]
+   },
+   {
+    "url": "http://www.mrs-mexico.org.mx/imrc2011/symposium8.php",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf12-530"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/oce/pubs/nsf-oce-sea-change-reply-may-11-2015.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/oce/pubs/Seismic_Workshop%20Report_final_2016.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2014/nsf14043/nsf14043.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/acgeo/geovision/nsf_ac-geo_vision_10_2009.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120"
+    ]
+   },
+   {
+    "url": "http://www.archeometrie2011.ulg.ac.be/Bienvenue.html",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf12-530"
+    ]
+   },
+   {
+    "url": "http://www.fis.unipr.it/raa2011/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf12-530"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/funding-opportunities-international-collaborations"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_rcG95iI9QOOed-VfarsHFQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/funding-opportunities-international-collaborations"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 1,
+  "axe": 22,
+  "plain-language": 9,
+  "resources": 22,
+  "images": 22,
+  "standards": 13,
+  "link-check": 22,
+  "third-party": 6,
+  "public-interest": 2,
+  "alfa": 7,
+  "security": 2,
+  "tech": 2,
+  "deprecated-html": 2,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T09:01:05.235Z"
+}
