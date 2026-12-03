@@ -1,0 +1,165 @@
+{
+ "runId": "2026-12-03T10-33-36-524Z-d8dcd3",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T10:33:39.132Z",
+ "scanned": [
+  "a5c383868bb6917d",
+  "cf328ffead6a1962",
+  "e6f551f3f0b8bfcf",
+  "9d23ed62276f5b23",
+  "a9f75ad459e34968",
+  "222f89bc2b700c54",
+  "a18bcc70c246ca25",
+  "4aa6941360d18a04",
+  "5d248549615e5891",
+  "24ba02a94f5b4fbe",
+  "ef03d8e2bc6a6cfa",
+  "b9999c920bb71e27",
+  "b07068a715c3a61c",
+  "6f91fcf9bdff039a",
+  "57bbeb8f2435c3d7",
+  "c1cecfe44a9da2e8",
+  "817479c3bdc2fad9",
+  "a3f5b29dcb71f01e",
+  "696b880f3ae87e29"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 361,
+  "checked": 361,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504",
+     "https://www.nsf.gov/od/opp/updates/update-nsf-south-pole-station-master-planning-process",
+     "https://www.nsf.gov/events/nsf-ios-virtual-office-hour/2025-06-18",
+     "https://www.nsf.gov/funding/opportunities/molecular-separations/505559/pd19-1417",
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/updates/95615",
+     "https://www.nsf.gov/funding/opportunities/s-stem-nsf-scholarships-science-technology-engineering-mathematics/nsf24-511",
+     "https://www.nsf.gov/funding/opportunities/transport-phenomena-cluster",
+     "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/richard-n-zare",
+     "https://www.nsf.gov/funding/opportunities/t-ap-trans-atlantic-platform/updates/96359",
+     "https://www.nsf.gov/news/nsf-doe-rubin-observatory-will-reveal-faint-light-sources",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/david-v-anderson",
+     "https://www.nsf.gov/news/female-yellowthroats-theres-more-one-way-spot-winning-mate",
+     "https://www.nsf.gov/news/scientists-characterize-sea-spray-particles-form-ice",
+     "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf15-608",
+     "https://www.nsf.gov/od/opp/updates/events-exploring-ethics-societal-interactions-climate",
+     "https://www.nsf.gov/virtual-backgrounds/cool-science",
+     "https://www.nsf.gov/oise/international-collaborations",
+     "https://www.nsf.gov/events/how-submit-ideas-nsf-convergence-accelerator",
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf07-600"
+    ]
+   },
+   {
+    "url": "https://beta.nsf.gov/funding/opportunities/mid-scale-research-infrastructure-2-mid-scale-ri-2/announcements/95539",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/updates/95615"
+    ]
+   },
+   {
+    "url": "https://www.transatlanticplatform.com/activities/democracy-governance-trust/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/t-ap-trans-atlantic-platform/updates/96359"
+    ]
+   },
+   {
+    "url": "https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Flink.mediaoutreach.meltwater.com%2Fls%2Fclick%3Fupn%3DCrMabAAFAEDreq9JfD30e0kHAYTxvSgaC-2FZrJVreHE-2FtrEtnX-2BQMvZ-2FncnUGHONNaR1GhOZ6NYdRTAjko9HC8A-3D-3D4M8O_muAeF1mJOiiWlGwNnWI-2BKsWbW4hjF9AwLS8HVXbrG2kIwGhPnko9VJ1eqri6SvDJ-2Fk76xRwIz2fIQiGG88eXet-2B-2BxZXs82QdTtbfcWQwiEZLFsIU4O0-2BrlFibG-2F-2BBpjfzS8sMzRvrJh0TRjZbpFzEszq-2Bdm-2BXNAs8Tj-2BbipqnFxOVdGY1C6YhUrCYWjo-2FEht0bOHVkw9fYC9raSJh5IUe-2BGY2nGcHO7lAn6j98wIk2371AKkcjZkd-2B3oH23RbDX5geNdFF0lxvCoWIMiBo-2FJSVCw-2FtnKQYRpkKVIOgv9XNXfMJVqzMSfp7FrtB6-2FPoICNCuVdgXmQNbdHX1Y-2Bd04OW2uNwdirBx6K3OMsZD7lX0Rq1ix-2BeiLOk-2B86G5h7V9yMh3ZG3HZzhfx11a-2B9PLDuUC-2FgLfnGKJxmuv10gktI2s-3D&data=05%7C01%7Ccassandra.genua%40stonybrookmedicine.edu%7Cd369a817ca47443c2cc008dabcff00de%7Ceafa1b31b194425db36656c215b7760c%7C0%7C0%7C638030100863051824%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=noO7doqFpfYTh5eECEhLt2Kc%2FtIKFJsRn52%2B7bOl1p8%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/news/scientists-characterize-sea-spray-particles-form-ice"
+    ]
+   },
+   {
+    "url": "https://apply.knowinnovation.com/climateintervention/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/od/opp/updates/events-exploring-ethics-societal-interactions-climate"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubsys/ods/getpub.cfm?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf07-600"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 2,
+  "axe": 19,
+  "alfa": 12,
+  "plain-language": 13,
+  "resources": 19,
+  "images": 19,
+  "link-check": 19,
+  "standards": 8,
+  "security": 5,
+  "lighthouse": 3,
+  "deprecated-html": 3,
+  "public-interest": 2,
+  "third-party": 2,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 19,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 5,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T10:37:12.722Z"
+}
