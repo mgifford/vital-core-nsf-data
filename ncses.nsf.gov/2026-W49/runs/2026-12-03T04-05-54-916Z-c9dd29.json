@@ -1,0 +1,108 @@
+{
+ "runId": "2026-12-03T04-05-54-916Z-c9dd29",
+ "week": "2026-W49",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T04:05:55.677Z",
+ "scanned": [
+  "c0786775893cf738",
+  "ae89624922c33954",
+  "3687704600fe761a",
+  "b93f4a6c18657c00",
+  "147f0c4768a58b71",
+  "c020df814e341a5c",
+  "478a973986cadeb5",
+  "5a2d125fcf93dad9",
+  "618c91562d8aa978",
+  "a9bab81a1de4ba33",
+  "b8292aea8ebfbcd6",
+  "bb84891d14dc1200",
+  "16950a896c1e3130",
+  "f22bf212369ea757",
+  "ae981e83cfa8f093",
+  "0905c155a74b1d97",
+  "9e4d9420e6f39335",
+  "b118b258ec28f490",
+  "067e75a1012c6d9c",
+  "5d4f13318e3d2f7a",
+  "c336faf15d96c165",
+  "a6e840ea3aa53e22"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3319,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "http://ncses.nsf.gov/indicators/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/business-enterprise-research-development/2021"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "plain-language": 13,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "alfa": 12,
+  "standards": 9,
+  "sustainability": 3,
+  "deprecated-html": 1,
+  "public-interest": 2,
+  "third-party": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T04:12:12.925Z"
+}
