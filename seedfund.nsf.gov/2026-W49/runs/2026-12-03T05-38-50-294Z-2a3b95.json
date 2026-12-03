@@ -1,0 +1,136 @@
+{
+ "runId": "2026-12-03T05-38-50-294Z-2a3b95",
+ "week": "2026-W49",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T05:38:52.819Z",
+ "scanned": [
+  "fa557eee9016c27a",
+  "ce06e7f79983892f",
+  "2f0a136245f478df",
+  "d65c49f0cef0554e",
+  "cbcc84ab265984d9",
+  "ee2624f91fe38b05",
+  "5ce82c1cfc1b296d",
+  "ec2fb566eba39618",
+  "3a0a4f4f33c10b14",
+  "34510d87c3002c77",
+  "9dc5120cf29879a9",
+  "7ea538f5cb5f84d6",
+  "93a72803a6bb6a67",
+  "d894da1ec86c3161",
+  "5dbd378d940acb93",
+  "cac2fa9b0ee4d09a",
+  "7d41e5964221228f",
+  "fb3fcb87ee13c49d",
+  "0d062ee67a13c2c6",
+  "9fd1a6f09a760a47",
+  "dc04a80f9874869c",
+  "3214b5e4b71ee062",
+  "96dd42a022a526ed",
+  "08e2bbf7fd1a178b",
+  "e4886f0e231a5ba3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 110,
+  "checked": 110,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://iperf.asee.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/supplement/additional"
+    ]
+   },
+   {
+    "url": "https://www.voguebusiness.com/sustainability/unspun-launches-3d-weaving-to-reduce-waste-in-fashion",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/unspun"
+    ]
+   },
+   {
+    "url": "http://www.yesse.tech/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=yesse-technologies-inc"
+    ]
+   },
+   {
+    "url": "http://www.ascendelements.com/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=battery-resourcers-llc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 12,
+  "plain-language": 12,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "standards": 13,
+  "tech": 4,
+  "sustainability": 2,
+  "security": 3,
+  "third-party": 4,
+  "lighthouse": 1,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T05:41:08.459Z"
+}
