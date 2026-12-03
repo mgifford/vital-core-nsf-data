@@ -1,6 +1,6 @@
 {
  "domain": "seedfund.nsf.gov",
- "updatedAt": "2026-12-02T11:17:19.014Z",
+ "updatedAt": "2026-12-03T15:17:34.108Z",
  "links": {
   "https://relavomedical.com/": {
    "status": 0,
@@ -100,13 +100,14 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W43",
     "2026-W46",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/topics/internet-of-things"
    ]
@@ -268,7 +269,8 @@
    ],
    "weeksBroken": 6,
    "foundOn": [
-    "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
+    "https://seedfund.nsf.gov/resources/awardees/supplement/overview",
+    "https://seedfund.nsf.gov/resources/awardees/supplement/additional"
    ]
   },
   "http://www.miradatechnologies.com/": {
@@ -289,12 +291,13 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/phase-1/details?company=radiation-detection-solutions-llc"
    ]
@@ -701,15 +704,16 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
-    "https://seedfund.nsf.gov/showcase/news"
+    "https://seedfund.nsf.gov/news/LivingInkTechnologies"
    ]
   },
   "https://medeciphersolutions.com/": {
@@ -807,17 +811,18 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
-    "https://seedfund.nsf.gov/what-we-fund"
+    "https://seedfund.nsf.gov/news/clearflame"
    ]
   },
   "http://www.imagenenergy.com/": {
@@ -881,13 +886,14 @@
    "status": 503,
    "reason": "HTTP 503",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W45",
     "2026-W46",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=yesse-technologies-inc"
    ]
@@ -896,12 +902,13 @@
    "status": 503,
    "reason": "HTTP 503",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
     "2026-W45",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/history/details?company=battery-resourcers-llc"
    ]
@@ -1051,11 +1058,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=simmbion-llc"
    ]
@@ -1264,11 +1272,12 @@
    "status": 0,
    "reason": "ERR_HTTP2_STREAM_ERROR",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W46",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W46"
+    "2026-W46",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/news/essentium"
    ]
@@ -1277,11 +1286,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W46",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W46"
+    "2026-W46",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/news/liminal"
    ]
@@ -1317,11 +1327,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W46",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W46"
+    "2026-W46",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/styleguide/components"
    ]
@@ -1357,11 +1368,12 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/news/valencell"
    ]
@@ -1504,11 +1516,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W48",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/news/unspun"
    ]
@@ -1556,11 +1569,12 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W48",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W49",
    "_weeks": [
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=ilans-inc"
    ]
