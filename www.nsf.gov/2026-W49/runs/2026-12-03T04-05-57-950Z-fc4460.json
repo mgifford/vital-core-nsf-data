@@ -1,0 +1,347 @@
+{
+ "runId": "2026-12-03T04-05-57-950Z-fc4460",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T04:05:58.554Z",
+ "scanned": [
+  "ed0bc2947e260653",
+  "97f8ecbd005e1ab0",
+  "ad8c35c6e2552dc4",
+  "cc3d9e23380d8014",
+  "767eef0a9167127b",
+  "113f8b502982481a",
+  "2002c969873211e9",
+  "67cf0495a839b8bb",
+  "ac185f6eba148901",
+  "9464985b431a2b34",
+  "79a1ff2efc9dc25b",
+  "a55ddaf56fa03b20",
+  "0c122c9cd6b44b57",
+  "f6efcee54ff704cc",
+  "3cc518518bf2836d",
+  "a967f5fac4284c18",
+  "3d9247191006c738",
+  "4702163c9b9acd16",
+  "0f76a276fea8d0d5",
+  "6ce3972092571634",
+  "3221a3f2d517a492",
+  "12b05ae1cb162267"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 329,
+  "checked": 329,
+  "brokenCount": 27,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation",
+     "https://www.nsf.gov/events/deb-virtual-office-hour-graduate-research-fellowship-program",
+     "https://www.nsf.gov/funding/opportunities/cri-childrens-research-initiative-integrative-approaches/5537/nsf01-85",
+     "https://www.nsf.gov/funding/opportunities/mrsec-materials-research-science-engineering-centers/nsf16-545/solicitation",
+     "https://www.nsf.gov/news/new-nsf-awards-foster-ethical-research-practices",
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ctgc-cultural-transformation-geoscience-community/506003/nsf22-562/solicitation",
+     "https://www.nsf.gov/news/new-data-infrastructure-initiative-will-accelerate",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/mayly-sanchez",
+     "https://www.nsf.gov/od/ori/evm-gold-card",
+     "https://www.nsf.gov/events/dms-virtual-office-hours-2",
+     "https://www.nsf.gov/science-matters/nsf-year-discovery-innovation",
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf07-543",
+     "https://www.nsf.gov/funding/opportunities/newspectrum-next-era-wireless-spectrum/506226/nsf24-549",
+     "https://www.nsf.gov/funding/initiatives/regional-innovation-engines/updates/seeking-reviewers-107-nsf-engines-proposals",
+     "https://www.nsf.gov/funding/opportunities/launching-early-career-academic-pathways-mathematical/505892/nsf25-535",
+     "https://www.nsf.gov/news/detecting-faint-traces-universes-explosive-birth-aim-nsf",
+     "https://www.nsf.gov/reports/statistics/foreign-rd-reported-it-related-industries-account-about-half",
+     "https://www.nsf.gov/science-matters/nsf-supports-efforts-emphasize-ability-disability",
+     "https://www.nsf.gov/funding/opportunities/dcl-innovative-uses-star-metrics-ncses-data-illuminate-science/nsf15-048",
+     "https://www.nsf.gov/od/oia/ceose/dr-barbara-endemano-walker",
+     "https://www.nsf.gov/events/big-nsf-chapter-honors-national-stem-day/2022-11-08"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/antarct/artist_writer/fy09awards.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/dir/index.jsp?org=OPP",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mrsec-materials-research-science-engineering-centers/nsf16-545/solicitation",
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ctgc-cultural-transformation-geoscience-community/506003/nsf22-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/aawr.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation",
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/ant/solicitation_resources/prop_prep_info.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mrsec-materials-research-science-engineering-centers/nsf16-545/solicitation",
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/staff/sub_div.jsp?org=ANT&orgId=287",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/dir/index.jsp?org=opp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mrsec-materials-research-science-engineering-centers/nsf16-545/solicitation",
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/2021/03/08/explore-our-blog/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-graduate-research-fellowship-program"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-graduate-research-fellowship-program"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-graduate-research-fellowship-program"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mrsec-materials-research-science-engineering-centers/nsf16-545/solicitation",
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mrsec-materials-research-science-engineering-centers/nsf16-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/news/bigdata.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ctgc-cultural-transformation-geoscience-community/506003/nsf22-562/solicitation"
+    ]
+   },
+   {
+    "url": "http://www07.grants.gov/applicants/app_help_reso.jsp",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.stemedcoalition.org/2018/12/04/white-house-unveils-5-year-stem-education-strategic-plan/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ctgc-cultural-transformation-geoscience-community/506003/nsf22-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ctgc-cultural-transformation-geoscience-community/506003/nsf22-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_KV4lI3dCQsyp-2D2K1a4mQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dms-virtual-office-hours-2"
+    ]
+   },
+   {
+    "url": "https://www.surveymonkey.com/r/EnginesReviewForm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/initiatives/regional-innovation-engines/updates/seeking-reviewers-107-nsf-engines-proposals"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/Webinar_Slides/LEAPS-MPS_FY24_Webinars.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/launching-early-career-academic-pathways-mathematical/505892/nsf25-535"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/mps_webpage_documents/LEAPS_NSF_22-604_FAQ.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/launching-early-career-academic-pathways-mathematical/505892/nsf25-535"
+    ]
+   },
+   {
+    "url": "https://www.starmetrics.nih.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-innovative-uses-star-metrics-ncses-data-illuminate-science/nsf15-048"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/NCSES/Datasets.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-innovative-uses-star-metrics-ncses-data-illuminate-science/nsf15-048"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "resources": 22,
+  "images": 22,
+  "lighthouse": 2,
+  "link-check": 22,
+  "standards": 10,
+  "tech": 4,
+  "sustainability": 3,
+  "security": 2,
+  "third-party": 5,
+  "plain-language": 9,
+  "alfa": 9,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T04:09:34.127Z"
+}
