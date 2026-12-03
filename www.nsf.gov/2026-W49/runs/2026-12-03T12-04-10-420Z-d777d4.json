@@ -1,0 +1,437 @@
+{
+ "runId": "2026-12-03T12-04-10-420Z-d777d4",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T12:04:11.006Z",
+ "scanned": [
+  "f29b3de460a6ea54",
+  "456afcaab0380d5d",
+  "14027996dc13f5ac",
+  "3d1b5169718931e6",
+  "6181b7e00d5f1645",
+  "151b34dbeb52a849",
+  "6aae9690bf83ca7a",
+  "fd0374978e6c86ee",
+  "b9e57b9aaa6ea2ce",
+  "f2db918400b472b4",
+  "ee411b1ecf93e3e3",
+  "fb649692d0d98a26",
+  "ec6ddee16380047c",
+  "f90acd881c2dfc42",
+  "f2e86a7d89d4eb4a",
+  "e34ff9788af2ee63",
+  "cbcd599a843ea260",
+  "814469e16914c172",
+  "c87013487759567a",
+  "51e5125c7813c6cb",
+  "a27505c1fe236c40",
+  "123b7853f215597a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 379,
+  "checked": 379,
+  "brokenCount": 39,
+  "broken": [
+   {
+    "url": "https://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience",
+     "https://www.nsf.gov/policies/document/financial-administrative-terms-conditions-cooperative/nsf99999fatc000",
+     "https://www.nsf.gov/tip/updates/upcoming-webinar-developing-evaluation-plans-nsf-engines",
+     "https://www.nsf.gov/funding/opportunities/fm-future-manufacturing/updates/112471",
+     "https://www.nsf.gov/notices/important/effect-long-term-continuing-resolution-nsf-programs/nsf07-20",
+     "https://www.nsf.gov/funding/opportunities/dises-dynamics-integrated-socio-environmental-systems/13681/nsf06-587",
+     "https://www.nsf.gov/events/amanda-randles-developing-deploying-scalableefficientand/2021-10-14",
+     "https://www.nsf.gov/funding/opportunities/behavioral-systems/501086/updates/94623",
+     "https://www.nsf.gov/funding/opportunities/iucrc-industry-university-cooperative-research-centers-program/5501/updates",
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation",
+     "https://www.nsf.gov/news/astronomers-observe-flyby-object-stellar-nursery",
+     "https://www.nsf.gov/funding/opportunities/efri-wbc-emerging-frontiers-research-innovation-efri-wave-based/nsf26-524/solicitation",
+     "https://www.nsf.gov/funding/learn/research-types/learn-about-convergence-research",
+     "https://www.nsf.gov/funding/opportunities/ebe-engineering-built-environment",
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cubesat-based-science-missions-geospace-atmospheric-research/503172/nsf18-553",
+     "https://www.nsf.gov/funding/opportunities/dcl-rules-life-rol-design-engineering-synthetic-cells-cell/nsf18-071",
+     "https://www.nsf.gov/funding/opportunities/innovation-innovative-infrastructure-biological-research/nsf21-502",
+     "https://www.nsf.gov/funding/opportunities/gc-global-centers",
+     "https://www.nsf.gov/events/nsf-bio-virtual-office-hour-webinar-updates-nsf-directorate/2027-02-18",
+     "https://www.nsf.gov/science-matters/measuring-progress-gaps-us-skilled-technical-workforce",
+     "https://www.nsf.gov/funding/information/dcl-2019-social-behavioral-economic-sbe-repositioning"
+    ]
+   },
+   {
+    "url": "http://neuroscienceblueprint.nih.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience"
+    ]
+   },
+   {
+    "url": "http://crcns2016.anr.fr/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience"
+    ]
+   },
+   {
+    "url": "http://crcns2017.brown.edu/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/news/crcns-us-israel-report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/iis/crcns-us-germany-report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf0960",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience"
+    ]
+   },
+   {
+    "url": "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Awards/AwardSearchExternal.aspx",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience"
+    ]
+   },
+   {
+    "url": "http://ilab.usc.edu/crcns08/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/topicshome.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sttr.jsp?SolicThTsyn",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/Webinar/SBIR-STTR.jsp?SBTR=solicBweb",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sttr/phase_I.jsp?SBTR=solicThT",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.sbir.gov/commercialization-benchmarks",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "http://sbir.gov/registration",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/definitions.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/documents/Phase_I_Proposal_Preparation_Booklet.pdf?SBTR=solicBflgui",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/CommercialHistoryTemplate.xls",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/Sample_Postdoc_Mentoring_Plan.doc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation",
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation",
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sttr/phase_IIa.jsp?SBTR=solicTIIT",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/oig/hotline_form.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation",
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.convergencerevolution.net/2016-report",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/learn/research-types/learn-about-convergence-research"
+    ]
+   },
+   {
+    "url": "https://www.aplu.org/projects-and-initiatives/research-science-and-technology/hibar/resources/MITwhitepaper.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/learn/research-types/learn-about-convergence-research"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=(title:42%20section:1861%20edition:prelim)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ebe-engineering-built-environment"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/omb/memoranda/2013/m-13-17.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/omb/memoranda/2012/m-12-14.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/omb/memoranda/2010/m10-32.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "http://sites.nationalacademies.org/dbasse/bose/dbasse_080106",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.grants.gov/web/grants/applicants.html",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2014/nsf14043/nsf14043.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/goodbye?http://www.cubesat.org/",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cubesat-based-science-missions-geospace-atmospheric-research/503172/nsf18-553"
+    ]
+   },
+   {
+    "url": "https://cbmm.mit.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/learn/research-types/learn-about-convergence-research"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/ags/uars/cubesat/cubesat_info.doc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cubesat-based-science-missions-geospace-atmospheric-research/503172/nsf18-553"
+    ]
+   },
+   {
+    "url": "http://archive.eval.org/Publications/GuidingPrinciples.asp",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 7,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "standards": 11,
+  "plain-language": 11,
+  "security": 4,
+  "third-party": 4,
+  "sustainability": 4,
+  "lighthouse": 2,
+  "public-interest": 1,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T12:07:59.925Z"
+}
