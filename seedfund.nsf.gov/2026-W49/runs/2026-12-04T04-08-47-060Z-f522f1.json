@@ -1,0 +1,145 @@
+{
+ "runId": "2026-12-04T04-08-47-060Z-f522f1",
+ "week": "2026-W49",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T04:08:50.612Z",
+ "scanned": [
+  "04b59fe106ca023f",
+  "0f9a115894550c07",
+  "63f7d870dd47bda0",
+  "59a4e51340ef5240",
+  "a0de8d51953ced36",
+  "b4510913ceb54221",
+  "ed632c157de4cfd0",
+  "3cace90051a2a2ff",
+  "49ce622d68e72c0c",
+  "182d7ce93181e5eb",
+  "6745a6d9bb1945de",
+  "9c3826b7c38ae2a7",
+  "7feefe090d5760f1",
+  "d5169d80eacbc4fd",
+  "5755d7f7c7a9a5bd",
+  "f7f915a75c0ba180",
+  "17af758c745993cc",
+  "186375bf9841176f",
+  "12e2a809d6ce4cfa",
+  "0fd9858e91e9abc5",
+  "036634aca4c24498",
+  "1bed6f893b684264",
+  "9e9149ba05457633",
+  "841614f28194033e",
+  "0663d2966281671c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 128,
+  "checked": 128,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://seedfund.nsf.gov/what-we-deliver/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/layouts"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/styleguide/project-cards/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/layouts"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/styleguide/blog-components/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/layouts"
+    ]
+   },
+   {
+    "url": "https://standards.usa.gov/components/typography/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/layouts"
+    ]
+   },
+   {
+    "url": "https://solaridipm.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/solarid-ar"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 11,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "alfa": 12,
+  "standards": 13,
+  "third-party": 8,
+  "tech": 5,
+  "lighthouse": 2,
+  "security": 2,
+  "deprecated-html": 5,
+  "sustainability": 3,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T04:11:21.704Z"
+}
