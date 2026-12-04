@@ -1,0 +1,117 @@
+{
+ "runId": "2026-12-04T05-28-22-596Z-7a47fb",
+ "week": "2026-W49",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T05:28:24.716Z",
+ "scanned": [
+  "ced96a8bbd326141",
+  "32d2d57341030653",
+  "371c8a57a4e1e0c2",
+  "28508f5854368f6d",
+  "229ca4a52766069d",
+  "5d94aab4044b78c4",
+  "4a26ca8adcb8d1d5",
+  "b31da671822b4d20",
+  "505ee0875284708d",
+  "5799cfa9efdc92ff",
+  "625a614f455a5ec1",
+  "97478b6ebd315411",
+  "9067f8882604e136",
+  "b019aba985af49d9",
+  "8d8322ad30e19efa",
+  "4f80fbb770cbfe54",
+  "4071bdc178759fd1",
+  "61a51fceba7e1ad4",
+  "1bbc5dc9b2a6635d",
+  "920810fb6562193c",
+  "6b0476c0d0dc86ec"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 136,
+  "checked": 136,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/paper-coating-enables-worlds-first-water-filter-for-pennies"
+    ]
+   },
+   {
+    "url": "https://medeciphersolutions.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/medecipher"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 10,
+  "resources": 21,
+  "images": 21,
+  "standards": 9,
+  "link-check": 21,
+  "plain-language": 11,
+  "public-interest": 2,
+  "third-party": 5,
+  "lighthouse": 2,
+  "deprecated-html": 1,
+  "tech": 3,
+  "security": 2,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T05:30:43.227Z"
+}
