@@ -1,0 +1,105 @@
+{
+ "runId": "2026-12-04T04-08-04-655Z-87d699",
+ "week": "2026-W49",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T04:08:05.123Z",
+ "scanned": [
+  "ecf314fe78cc2d55",
+  "20dc385e882edbbe",
+  "21db877757957065",
+  "d60710ce66c628af",
+  "cc9791673b1df9de",
+  "b8843cc23d097850",
+  "f2f7820173ace0b2",
+  "f3be77cb999df0ff",
+  "7fb9b86d124c74ff",
+  "bea2384dafa058b9"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 166,
+  "checked": 166,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22608/nsf22608.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/synthesis-center-molecular-cellular-sciences-scmcs-webinar"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/geo-embrace/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-geo-empowering-broader-academic-capacity-education-geo"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 10,
+  "alfa": 6,
+  "plain-language": 7,
+  "resources": 10,
+  "images": 10,
+  "link-check": 10,
+  "deprecated-html": 1,
+  "tech": 1,
+  "third-party": 3,
+  "public-interest": 1,
+  "lighthouse": 3,
+  "sustainability": 2,
+  "standards": 2
+ },
+ "tally": {
+  "ok": 10,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T04:10:14.501Z"
+}
