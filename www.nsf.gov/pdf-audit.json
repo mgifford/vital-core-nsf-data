@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-04T11:16:17.767Z",
+ "updatedAt": "2026-12-05T03:49:47.222Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -37146,6 +37146,789 @@
    },
    "errors": [
     "tagged, annotations-untagged, "
+   ]
+  },
+  "http://www.nsf.gov/pubs/2010/nsf10014/nsf10014.pdf": {
+   "checkedAt": "2026-12-05T03:48:46.504Z",
+   "week": "2026-W49",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/bfa/dga/policy/docs/45cfr690.pdf": {
+   "checkedAt": "2026-12-05T03:49:21.334Z",
+   "week": "2026-W49",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/crssprgm/nano/reports/ICA2_Workshop_Report_2018.pdf": {
+   "checkedAt": "2026-12-05T03:49:25.350Z",
+   "week": "2026-W49",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/ehr/Materials/AC_ReEnvisioning_Report_Sept_2014.pdf": {
+   "checkedAt": "2026-12-05T03:49:27.891Z",
+   "week": "2026-W49",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/geo/geo-ci/geoinformatics/Geoinformatics-program-webinar-NSF-23-594-Aug2023.pdf": {
+   "checkedAt": "2026-12-05T03:49:30.368Z",
+   "week": "2026-W49",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/mps/advisory/mpsac_other_reports/subcommittee_report_mi_final.pdf": {
+   "checkedAt": "2026-12-05T03:49:32.454Z",
+   "week": "2026-W49",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oci/taskforces/TaskForceReport_CampusBridging.pdf": {
+   "checkedAt": "2026-12-05T03:49:36.582Z",
+   "week": "2026-W49",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/pubs/2002/iin127/imptnot.pdf": {
+   "checkedAt": "2026-12-05T03:49:38.084Z",
+   "week": "2026-W49",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/305468/public/VOH_Sept15_SCMCS_Slides.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.201Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "6415455afe8e42fdd01cfba6d3cf4907",
+   "bytes": 469609,
+   "etag": "W/\"6415455afe8e42fdd01cfba6d3cf4907\"",
+   "lastModified": "Mon, 28 Jul 2025 14:32:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-09-26",
+    "title": "Conflicts of Interest",
+    "pages": 32,
+    "words": 1982,
+    "images": 36,
+    "category": "Slides",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=3), "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2018/nsf18536/nsf18536.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.202Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "62ab67708fb2cee99b25a3002f586dbb",
+   "bytes": 700289,
+   "etag": "W/\"62ab67708fb2cee99b25a3002f586dbb\"",
+   "lastModified": "Sat, 27 Jan 2024 02:03:57 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2018-09-13",
+    "title": "Formal Methods in the Field (FMitF) (nsf18536) | NSF – National Science Foundation",
+    "pages": 13,
+    "words": 8202,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2018/nsf18543/nsf18543.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.202Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "a12e1f9e91afc08019fa4e13be72a27b",
+   "bytes": 676570,
+   "etag": "W/\"a12e1f9e91afc08019fa4e13be72a27b\"",
+   "lastModified": "Sat, 27 Jan 2024 02:03:51 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-12-14",
+    "title": "Geospace Environment Modeling (GEM) (nsf18543)  | NSF – National Science Foundation",
+    "pages": 10,
+    "words": 5325,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2019/nsf19526/nsf19526.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.203Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "226c9cf25673c1fdcf2617d1aa05902f",
+   "bytes": 1468370,
+   "etag": "W/\"226c9cf25673c1fdcf2617d1aa05902f\"",
+   "lastModified": "Mon, 16 Dec 2024 17:51:03 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-12-16",
+    "title": "Materials Innovation Platforms (MIP) (nsf19526) | NSF – National Science Foundation",
+    "pages": 14,
+    "words": 9860,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, headings-none, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2019/nsf19557/nsf19557.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.203Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "4262d666e640f31949c7fb94ce97d363",
+   "bytes": 801207,
+   "etag": "W/\"4262d666e640f31949c7fb94ce97d363\"",
+   "lastModified": "Sat, 27 Jan 2024 02:01:56 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-06-06",
+    "title": "EHR Core Research: Production Engineering Education and Research (ECR: PEER) (nsf19557) | NSF - National Science Foundation",
+    "pages": 15,
+    "words": 9233,
+    "images": 10,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, figures missing alt text (count=1), lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2020/nsf20557/nsf20557.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.203Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "b035f2942935034a46dd2dc081f134f3",
+   "bytes": 2146519,
+   "etag": "W/\"b035f2942935034a46dd2dc081f134f3\"",
+   "lastModified": "Sat, 27 Jan 2024 01:59:51 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-02-01",
+    "title": "Spectrum Innovation Initiative: National Center for Wireless Spectrum Research (SII-Center) (nsf20557)  | NSF - National Science Foundation",
+    "pages": 17,
+    "words": 12822,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2021/nsf21505/nsf21505.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.204Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "8561d5519df717733e114b65d8c7f46d",
+   "bytes": 1500068,
+   "etag": "W/\"8561d5519df717733e114b65d8c7f46d\"",
+   "lastModified": "Sat, 27 Jan 2024 01:58:44 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-09-30",
+    "title": "Mid-scale Research Infrastructure-1 (Mid-scale RI-1) (nsf21505)  | NSF - National Science Foundation",
+    "pages": 17,
+    "words": 13979,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2021/nsf21562/nsf21562.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.204Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "90e9f5eb34a8f52cebb71b3cfa27e808",
+   "bytes": 915082,
+   "etag": "W/\"90e9f5eb34a8f52cebb71b3cfa27e808\"",
+   "lastModified": "Sat, 27 Jan 2024 01:57:46 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-12-01",
+    "title": "Small Business Innovation Research (SBIR) Program Phase I (nsf21562) | NSF - National Science Foundation",
+    "pages": 20,
+    "words": 17865,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2021/nsf21626/nsf21626.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.205Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "43281e9f9aeda7127e9cb926a0a82b62",
+   "bytes": 1538961,
+   "etag": "W/\"43281e9f9aeda7127e9cb926a0a82b62\"",
+   "lastModified": "Sat, 27 Jan 2024 01:56:40 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-05-05",
+    "title": "NSF-DFG Lead Agency Activity in Chemistry and Transport in Confined Spaces (NSF-DFG Confine) (nsf21626)  | NSF - National Science Foundation",
+    "pages": 12,
+    "words": 8863,
+    "images": 11,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22553/nsf22553.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.205Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "fb364d6b329995ce8a257f953af65e2b",
+   "bytes": 805792,
+   "etag": "W/\"fb364d6b329995ce8a257f953af65e2b\"",
+   "lastModified": "Sat, 27 Jan 2024 01:55:46 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-01-13",
+    "title": "Findable Accessible Interoperable Reusable Open Science Research Coordination Networks (FAIROS RCN) (nsf22553)  | NSF - National Science Foundation",
+    "pages": 12,
+    "words": 8360,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22562/nsf22562.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.206Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "abcfdad8d95d37f2c4a999f907538d6f",
+   "bytes": 890020,
+   "etag": "W/\"abcfdad8d95d37f2c4a999f907538d6f\"",
+   "lastModified": "Sat, 27 Jan 2024 01:55:32 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-12-30",
+    "title": "Cultural Transformation in the Geoscience Community (CTGC) (nsf22562) | NSF - National Science Foundation",
+    "pages": 14,
+    "words": 10276,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22579/nsf22579.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.206Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "a94ec4a4c682c087e723d7358c97b1a2",
+   "bytes": 1036321,
+   "etag": "W/\"a94ec4a4c682c087e723d7358c97b1a2\"",
+   "lastModified": "Sat, 27 Jan 2024 01:55:14 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-03-31",
+    "title": "Spectrum Innovation Initiative: National Radio Dynamic Zones (SII-NRDZ) (nsf22579) | NSF - National Science Foundation",
+    "pages": 17,
+    "words": 13358,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://www.nsf.gov/attachments/303070/public/GERMINATION-NSF21-594-Webinar-508.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.207Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "7532405c2fa8c1683dcc92b87a65531e",
+   "bytes": 491149,
+   "etag": "W/\"7532405c2fa8c1683dcc92b87a65531e\"",
+   "lastModified": "Mon, 28 Jul 2025 15:21:09 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/303070/public/GERMINATION-NSF21-594-Webinar-508.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-08-03",
+    "title": "Germination Informational Webinar, August 2nd 2021",
+    "pages": 37,
+    "words": 2913,
+    "images": 7,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "lists-warn, "
+   ]
+  },
+  "https://www.nsf.gov/attachments/309921/public/RED-webinar-2024.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.207Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "59799af55133994bade730e81ac1fae1",
+   "bytes": 1044842,
+   "etag": "W/\"59799af55133994bade730e81ac1fae1\"",
+   "lastModified": "Mon, 28 Jul 2025 14:29:13 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/309921/public/RED-webinar-2024.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-07-24",
+    "title": "NSF Vision Template",
+    "pages": 33,
+    "words": 2344,
+    "images": 89,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=21), alt-nested-fail, "
+   ]
+  },
+  "https://www.nsf.gov/attachments/310024/public/webinar-ERC-2024-08-05.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.207Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "b2a150d72614f85adfc918ea664df610",
+   "bytes": 643566,
+   "etag": "W/\"b2a150d72614f85adfc918ea664df610\"",
+   "lastModified": "Mon, 28 Jul 2025 14:29:04 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/310024/public/webinar-ERC-2024-08-05.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-08-23",
+    "title": "Engineering Research Centers Gen-4 ERC: Inclusive Partnerships in Convergent Research, Workforce Development and Innovation  NSF 19-503",
+    "pages": 7,
+    "words": 285,
+    "images": 38,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, "
+   ]
+  },
+  "https://www.nsf.gov/bfa/dias/policy/sbir/sbiri_720.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.208Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "d155e5bd7dc3c5f201c3cfdec14785c8",
+   "bytes": 173818,
+   "etag": "\"1796435824-gzip\"",
+   "lastModified": "Sat, 05 Dec 2026 01:57:04 GMT",
+   "finalUrl": "https://www.nsf.gov/awards/terms-conditions",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
+   ]
+  },
+  "https://www.nsf.gov/nsb/publications/2018/NSB-2018-40-Midscale-Research-Infrastructure-Report-to-Congress-Oct2018.pdf": {
+   "checkedAt": "2026-12-05T03:49:47.208Z",
+   "week": "2026-W49",
+   "httpStatus": 200,
+   "md5": "43167d141944f24616f62bd256361705",
+   "bytes": 521002,
+   "etag": "W/\"43167d141944f24616f62bd256361705\"",
+   "lastModified": "Mon, 14 Jul 2025 20:00:30 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/files/NSB-2018-40-Midscale-Research-Infrastructure-Report-to-Congress-Oct2018.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2018-10-16",
+    "title": "Bridging the Gap: Building a Sustained Approach to Mid-scale Research Infrastructure and Cyberinfrastructure at NSF",
+    "pages": 26,
+    "words": 9322,
+    "images": 30,
+    "category": "Report",
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tables-warn, "
    ]
   }
  }
