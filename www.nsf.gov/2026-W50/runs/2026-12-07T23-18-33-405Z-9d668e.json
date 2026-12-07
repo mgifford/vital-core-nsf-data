@@ -1,0 +1,201 @@
+{
+ "runId": "2026-12-07T23-18-33-405Z-9d668e",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T23:18:33.919Z",
+ "scanned": [
+  "d49d2f2109979f32",
+  "68fbe4ce325048f1",
+  "2b30c7009dd0cba1",
+  "96547436e39a71a1",
+  "123cf24091aab28e",
+  "6616ac005c6bbbe8",
+  "4b96378e36e5a7e2",
+  "4c159fdd6a553597",
+  "193252e1397b15fe",
+  "bf23ccdf86cd69a4",
+  "a1d05d58372b8543",
+  "5a6277263c67a036",
+  "1870934b1161252a",
+  "9b3e8112ac85781e",
+  "be322636a04fc83f",
+  "fca683fdf76b02d8",
+  "019fa6f6ed77205a",
+  "44a425dddce68c8f",
+  "1e8c05a36ee5c55e",
+  "c81e41d78152d462",
+  "09723986b3597295",
+  "eee7bc2a07e84bfe",
+  "f76d4bef96c049ab",
+  "c60b48b2d2962a54"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 272,
+  "checked": 272,
+  "brokenCount": 12,
+  "broken": [
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf17-513/solicitation",
+     "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf17-513/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf17-513/solicitation",
+     "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_BC25VChfTNWb3QgEc13aZw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mid-scale-research-infrastructure-town-hall"
+    ]
+   },
+   {
+    "url": "https://www.nifa.usda.gov/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/frr-foundational-research-robotics/505784/updates/105402"
+    ]
+   },
+   {
+    "url": "http://www07.grants.gov/applicants/app_help_reso.jsp",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/files/documents/ostp/press_release_files/Final%20Signed%20OMB-OSTP%20Memo%20-%20ST%20Priorities.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
+    ]
+   },
+   {
+    "url": "http://sites.nationalacademies.org/PGA/fdp/PGA_057189",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/definitions.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/wmpd",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mps-ascend-mathematical-physical-sciences-ascending-postdoctoral/505879/nsf23-501/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_4L6yA0MBQcO0QEaQUaqx7g",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dms-virtual-office-hours-18/2021-09-16"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "plain-language": 14,
+  "resources": 23,
+  "images": 23,
+  "link-check": 23,
+  "alfa": 13,
+  "deprecated-html": 1,
+  "third-party": 6,
+  "security": 2,
+  "public-interest": 5,
+  "standards": 10,
+  "tech": 1,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T23:22:42.910Z"
+}
