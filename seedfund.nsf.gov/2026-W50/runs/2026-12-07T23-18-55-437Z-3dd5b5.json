@@ -1,0 +1,128 @@
+{
+ "runId": "2026-12-07T23-18-55-437Z-3dd5b5",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T23:18:59.019Z",
+ "scanned": [
+  "90ca17e8df6c5e9a",
+  "eebd40b4dd27caea",
+  "d1533973442bd890",
+  "25704b3fcb1d3d09",
+  "9e9149ba05457633",
+  "eb809796cb9882bc",
+  "e4d0d35d8a326580",
+  "1109765eed1f0312",
+  "2d5d1b1df320c0d2",
+  "a920748aa0c2d46b",
+  "7e36fb33605bbf19",
+  "f55a4c22c365d0d2",
+  "a1f303edb1a74e51",
+  "04ec43ebad24b834",
+  "10cbec191f18db24",
+  "3476a66d5cecb10b",
+  "2b660c58439c5f36",
+  "271b2bb58e12f739",
+  "7208269133f1bcc1",
+  "130dcdfb780fd5ed",
+  "383cc6034a1576e7",
+  "79bfaca1b742145d",
+  "1be71dc3e7056cd2",
+  "b2c46cb896dc3584"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 130,
+  "checked": 130,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "http://www.precisionpolyolefins.com/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=precision-polyolefins-llc"
+    ]
+   },
+   {
+    "url": "http://www.sigray.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/"
+    ]
+   },
+   {
+    "url": "https://datachat.ai/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 9,
+  "resources": 24,
+  "images": 24,
+  "standards": 12,
+  "public-interest": 2,
+  "link-check": 24,
+  "tech": 1,
+  "plain-language": 6,
+  "security": 5,
+  "deprecated-html": 2,
+  "third-party": 3,
+  "sustainability": 3,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T23:21:36.907Z"
+}
