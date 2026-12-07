@@ -1,0 +1,186 @@
+{
+ "runId": "2026-12-07T22-04-32-005Z-83019b",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T22:04:34.819Z",
+ "scanned": [
+  "d0d64925e2adfec7",
+  "05013704f5a67e86",
+  "e23e1d3f01181158",
+  "4a60c0aea90cd8e6",
+  "a67c01c109843373",
+  "36ea3f7ac9f65ff9",
+  "5e35465d7cb47fa9",
+  "54254e809be7fc5e",
+  "2717f9295f49711a",
+  "4cedfbb528ec1238",
+  "ad1008ed5f6447cd",
+  "15d6364ad869162f",
+  "6f3119b51982a446",
+  "1feabba79f27bbbe",
+  "391b5a73cce8f2c0",
+  "dd3c548e0bfce73d",
+  "fc55dec0c5eecaa4",
+  "59cfad920b853406",
+  "1bafa9fa75a8d7cd",
+  "0af0f457891a8d4b",
+  "e4bd1f0f6345b434",
+  "daf559077dddd87f",
+  "0287caf96878a6e2",
+  "a86d758e365d7dfa",
+  "bf97657605e57386"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 315,
+  "checked": 315,
+  "brokenCount": 10,
+  "broken": [
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bcc-ehr-building-community-capacity-data-intensive-research/505161/nsf17-532/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf18-597/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bcc-ehr-building-community-capacity-data-intensive-research/505161/nsf17-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bcc-ehr-building-community-capacity-data-intensive-research/505161/nsf17-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2018/nsf18597/ttp://www.nsf.gov/bio/biodmp.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf18-597/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf18-597/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ph-geophysics/13682/nsf22-563/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/information/faq-frequently-asked-questions-faqs-noyce-program-2021/nsf21-087",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/nsf-101-high-school-students-undergraduate-post"
+    ]
+   },
+   {
+    "url": "http://www.sc.doe.gov/np/isotopes/he3_fact_sheet.shtml",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cmp-condensed-matter-physics/5666/pd03-1710"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/mps/dmr/highlights.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/epm-electronic-photonic-materials/5353/pd03-1775"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/www.gida-global.org/care",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ph-geophysics/13682/nsf22-563/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/programs/epscor/Eligibility_Tables/FY2023_Eligibility.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rii-track-1-epscor-research-infrastructure-improvement-program-track-1/503429/nsf22-599"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 11,
+  "plain-language": 12,
+  "resources": 25,
+  "images": 25,
+  "third-party": 7,
+  "lighthouse": 4,
+  "link-check": 25,
+  "sustainability": 3,
+  "standards": 14,
+  "security": 4,
+  "public-interest": 5,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T22:08:18.750Z"
+}
