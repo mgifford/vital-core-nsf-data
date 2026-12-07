@@ -1,0 +1,108 @@
+{
+ "runId": "2026-12-07T22-04-29-733Z-e9ee92",
+ "week": "2026-W50",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T22:04:30.557Z",
+ "scanned": [
+  "bf3b74ca3c6adca6",
+  "9a338ed2cd4eeaf6",
+  "1597f36b0e52f58b",
+  "07b985e825631eb5",
+  "f15f2f2a5063a599",
+  "563da354ff0b7722",
+  "f0a3fd1b9ebc0bb6",
+  "265f5285c24fa29f",
+  "48e4e4ccf40ea57e",
+  "c997fae871b2a8e1",
+  "5cadd50a58522185",
+  "67c12f5721898fe1",
+  "47dde750a8dfa3aa",
+  "102b1ab249b394a5",
+  "7778970b7c8bc9ae",
+  "c9c40b77818133e1",
+  "bc2bb66051982a0c",
+  "04a46c60bddca6ee",
+  "cc0568c70225e7dc",
+  "95c6f8676ffed341"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3126,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf23315/report",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-21"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "plain-language": 13,
+  "resources": 20,
+  "images": 20,
+  "third-party": 6,
+  "link-check": 20,
+  "alfa": 9,
+  "security": 1,
+  "standards": 5,
+  "tech": 2,
+  "public-interest": 2,
+  "lighthouse": 2,
+  "sustainability": 3,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 9,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T22:10:45.070Z"
+}
