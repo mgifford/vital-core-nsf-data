@@ -1,0 +1,264 @@
+{
+ "runId": "2026-12-07T13-06-24-077Z-ae7570",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T13:06:24.517Z",
+ "scanned": [
+  "a725a0c1d401b84a",
+  "754735e89a22ebe2",
+  "e6a4aacdb03a5ff0",
+  "97d92fdac1dc3f1f",
+  "190903a600a905aa",
+  "b5879a7134a37a39",
+  "e4e93e9567f1ea79",
+  "740900fdb6f0f7e5",
+  "f03980e6f168541c",
+  "d2180d0f655e4fae",
+  "6c2e2f8f4585c6d1",
+  "24aa3a511e8a0618",
+  "8ea296b5d872a86c",
+  "4250157ce4a8b1a0",
+  "1a9ba2b0d5d7ea16",
+  "0cac647afe954a04",
+  "d6cbc28845a66e4c",
+  "030d1407801d44bc",
+  "51b6807c67efdca1",
+  "ef8c523e77f73440",
+  "13f7e5cc92cd4f73",
+  "382bf061625e34bd",
+  "fe128748ada2a0db",
+  "2b08866c023d92b3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 309,
+  "checked": 309,
+  "brokenCount": 20,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hsi-program-improving-undergraduate-stem-education-hispanic-serving/505512/nsf20-599"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/ehr/HSIProgramPlan.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hsi-program-improving-undergraduate-stem-education-hispanic-serving/505512/nsf20-599"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/geo-ed/geopaths-awards-2015-17.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geopaths-pathways-earth-ocean-polar-atmospheric-geospace-sciences/505169/nsf17-574"
+    ]
+   },
+   {
+    "url": "http://conferences.theiet.org/grand-challenges/index.cfm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-united-states-united-kingdom-clean-water-collaboration/nsf13-082"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=504876",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-united-states-united-kingdom-clean-water-collaboration/nsf13-082"
+    ]
+   },
+   {
+    "url": "https://nsf2.webex.com/recordingservice/sites/nsf2/recording/playback/5e93db5743664369b4f723406000e36d",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/updates/94691"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/ehr/Pubs/PEERReviewerWebinar.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/updates/94691"
+    ]
+   },
+   {
+    "url": "http://www.engineeringchallenges.org/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-united-states-united-kingdom-clean-water-collaboration/nsf13-082"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_NyDVacS_QRG7EPhmXs47nA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/webinar-introduction-new-nsf-engines-funding-opportunity/2024-04-25"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_NO3GeKkiQlqVwjqzzttumg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-08-28"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_VlY1R9iBTOCtdA_Gt7huaA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-08-28"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItf-qvqT8qHWOJuL7vmnwghmDOTfRcSVY",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-08-28"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_UEH_-DWETTWPTDfoY3iD4g",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-08-28"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_r2vYauHnR-C3w3un0qCw4g",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-08-28"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIscumqrjkjE_2asneZ2Ho6sJO5XezH46U",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-08-28"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsf--sqDsrGQCqaMagYEN_jkbRlwjdifU",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-08-28"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2019/nsf19028/SBE-UKRI%20EoI%20template.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028"
+    ]
+   },
+   {
+    "url": "https://je-s.rcuk.ac.uk/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/RCUK/UK_Budget_Form.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028"
+    ]
+   },
+   {
+    "url": "https://www.ukri.org/files/legacy/international/additional-questions-on-the-use-of-rodents-overseas-october-2017-pdf/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 2,
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "standards": 16,
+  "security": 3,
+  "link-check": 24,
+  "plain-language": 11,
+  "third-party": 8,
+  "lighthouse": 5,
+  "alfa": 8,
+  "tech": 2,
+  "deprecated-html": 4,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T13:10:44.201Z"
+}
