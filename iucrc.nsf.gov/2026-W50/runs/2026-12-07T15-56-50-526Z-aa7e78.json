@@ -1,0 +1,153 @@
+{
+ "runId": "2026-12-07T15-56-50-526Z-aa7e78",
+ "week": "2026-W50",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T15:56:53.556Z",
+ "scanned": [
+  "b316c4fe06fe4692",
+  "9a7ea8a56b872626",
+  "6b847ee9fb73e203",
+  "b6a909f18c16548e",
+  "fecaa8c89d20c88c",
+  "9f78441fbe6658f8",
+  "800c5b013a22b8d3",
+  "7e141d1ef84cf0dc",
+  "7b58fe8616bcde64",
+  "52199e0571675d7a",
+  "bc62be6ded3adc18",
+  "87f6fde6afaa0750",
+  "08f8222fbe092ac3",
+  "38a755bc087a46e3",
+  "89aeca6c9b3a7051",
+  "e0923ae76e0412ad",
+  "e09249c1fb565a55",
+  "00f75ff96e970346",
+  "9de9dab646bde450",
+  "5bebca62896e5dd1",
+  "53afd17962d23421",
+  "9abd8d598ecf78ab",
+  "9a03c2a541822b26",
+  "d88ed4f900b785a7",
+  "aae5682a223b2c9a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 218,
+  "checked": 218,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "http://www.ces.asu.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-embedded-systems"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi/intel.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi/nec.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/sites/default/files/2020-04/annual-costs.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation/annual-costs-archive"
+    ]
+   },
+   {
+    "url": "http://www.sabic.com/en/products/specialties",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics"
+    ]
+   },
+   {
+    "url": "http://www.samsungsem.com/global/index.do",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 12,
+  "resources": 24,
+  "images": 24,
+  "lighthouse": 2,
+  "link-check": 24,
+  "plain-language": 13,
+  "standards": 12,
+  "security": 2,
+  "third-party": 5,
+  "public-interest": 2,
+  "sustainability": 5,
+  "tech": 1,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T15:59:48.373Z"
+}
