@@ -1,0 +1,161 @@
+{
+ "runId": "2026-12-07T17-37-37-450Z-95c43f",
+ "week": "2026-W50",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T17:37:41.158Z",
+ "scanned": [
+  "675bd0f705d85ad8",
+  "5c20e8c690445650",
+  "aa2bb65a27d91da0",
+  "e927e765c3c31cde",
+  "6482386a4c1660a4",
+  "8a2ac1988ac01f59",
+  "6f9247dd70d23d63",
+  "715b37bb5a97e96d",
+  "ec5a166cec524733",
+  "73c4d8fa77c40f86",
+  "b2f05717ce6432c1",
+  "7b8d424dc4fcb7b3",
+  "8da37a7b0875a26e",
+  "03c01f86d677fbd6",
+  "e7565176cdb66f56",
+  "c4c0f4f61b09a8b5",
+  "3e51345c637ceb65",
+  "f46db172fb9bdf9b",
+  "1d474bbbcc2f3e78",
+  "258566a29450b3b6",
+  "c24ed09982133b78",
+  "4b97ce9ca0a4913d",
+  "de364a3e0dd075e5",
+  "e794c9b4c2c550cf",
+  "cb34e906e333e380"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 245,
+  "checked": 245,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://www.fau.edu/engineering/eecs/research/cake/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-knowledge-enablement"
+    ]
+   },
+   {
+    "url": "https://www.raytheon.com/cyber",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
+    ]
+   },
+   {
+    "url": "https://www.keurigdrpepper.com/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites"
+    ]
+   },
+   {
+    "url": "https://mds-rely.org/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-soil-technologies-soiltech",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment"
+    ]
+   },
+   {
+    "url": "http://compositescici.statler.wvu.edu/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-the-integration-of-composites-into-infrastructure"
+    ]
+   },
+   {
+    "url": "http://www.analog.com/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 3,
+  "axe": 25,
+  "plain-language": 15,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "third-party": 5,
+  "alfa": 14,
+  "standards": 14,
+  "tech": 3,
+  "lighthouse": 2,
+  "deprecated-html": 1,
+  "public-interest": 2,
+  "security": 2
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T17:40:34.952Z"
+}
