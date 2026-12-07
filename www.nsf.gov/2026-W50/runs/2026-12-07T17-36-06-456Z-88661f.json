@@ -1,0 +1,136 @@
+{
+ "runId": "2026-12-07T17-36-06-456Z-88661f",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T17:36:09.777Z",
+ "scanned": [
+  "3cba99bfc2582d65",
+  "5d03b7dc50dbfd3d",
+  "fbcc51fea1154940",
+  "f14e45cbaabba0c8",
+  "f97a2ada768f978d",
+  "667811c0f0174e69",
+  "8cdf5a6310cfb43e",
+  "d3f22129abc400a4",
+  "e07f5e246409ae81",
+  "badc77d0c62ca977",
+  "a74dd8deb28c27e2",
+  "258112529faa0e0c",
+  "2d3656e13c7cddd6",
+  "f94e78a91584fde8",
+  "c6a80c1ee58d60d7",
+  "34973c8f1e81c134",
+  "c870a147499dda1c",
+  "c6083d02b3cdb34a",
+  "6582a6d11de9eaa0",
+  "c2277377ae847e70",
+  "9f122b7450ee05d3",
+  "4d85c00d332010cd",
+  "52d85b04e3c7893f",
+  "8593516252cb31ad"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 311,
+  "checked": 311,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "http://www.includesnetwork.org/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-includes-planning-grants/505679/updates/94707"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf21027",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pposs-principles-practice-scalable-systems/505751/nsf22-507"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_Z9_68QaETNODaRieGYX7Wg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/bocp-virtual-office-hours"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/node/95659",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/industry"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 2,
+  "axe": 23,
+  "resources": 23,
+  "images": 23,
+  "standards": 12,
+  "link-check": 23,
+  "alfa": 13,
+  "plain-language": 8,
+  "deprecated-html": 2,
+  "security": 1,
+  "third-party": 8,
+  "public-interest": 3,
+  "lighthouse": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T17:40:06.988Z"
+}
