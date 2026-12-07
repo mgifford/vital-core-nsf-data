@@ -1,0 +1,117 @@
+{
+ "runId": "2026-12-07T23-18-41-698Z-23640a",
+ "week": "2026-W50",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T23:18:42.488Z",
+ "scanned": [
+  "e37401f0f7ec131c",
+  "85704662230e7e68",
+  "37f3876b10180c48",
+  "24cbd90ae8a795d6",
+  "b3a499c48ca1e139",
+  "2019357215061b6b",
+  "b2c901890a011420",
+  "bf717cca78e76449",
+  "a6e41274860f2c12",
+  "0aba7922e3877748",
+  "382df09d35414c60",
+  "5313c5660d73481b",
+  "31f4d1cdc5250cc8",
+  "daece4535d11550b",
+  "df509e467a78fbe1",
+  "e5be5c6f7170379b",
+  "7767e3e3b428b811",
+  "80432b6a41aec49d",
+  "71ddd60896163f5e",
+  "8ac55de553473f83",
+  "a6cdd7d03ea37e77"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2452,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://extsharepoint.nsf.gov/sites/ncses/sei/_layouts/15/WopiFrame.aspx?sourcedoc=%7b7470A892-1954-4C81-87B8-032077D8A120%7d&file=Figure_LBR-7.xlsx&action=default",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-10"
+    ]
+   },
+   {
+    "url": "https://extsharepoint.nsf.gov/sites/ncses/sei/_layouts/15/WopiFrame.aspx?sourcedoc=%7b2AC88D1C-052C-4253-8E23-3448BE7E3FA9%7d&file=Table_LBR-2.xlsx&action=default",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-10"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "resources": 21,
+  "images": 21,
+  "link-check": 21,
+  "standards": 9,
+  "third-party": 7,
+  "public-interest": 1,
+  "plain-language": 8,
+  "security": 2,
+  "deprecated-html": 4,
+  "sustainability": 2,
+  "alfa": 7,
+  "tech": 3,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 7,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T23:25:06.645Z"
+}
