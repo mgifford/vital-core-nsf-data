@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-06T03:29:31.360Z",
+ "updatedAt": "2026-12-07T03:48:01.473Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -38684,6 +38684,945 @@
    },
    "errors": [
     "title, tagged-content-fail, lists-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://www.nsf.gov/bio/deb/DEB%20VOH%20Dec_2022_MCA_FINAL.pdf": {
+   "checkedAt": "2026-12-07T03:47:42.413Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/ere/ereweb/ac-ere/sustainable-urban-systems.pdf": {
+   "checkedAt": "2026-12-07T03:47:44.850Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2010/nsf10608/nsf10608.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.443Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "2404b07145de7e061efbc0f536de1118",
+   "bytes": 413836,
+   "etag": "W/\"2404b07145de7e061efbc0f536de1118\"",
+   "lastModified": "Sat, 27 Jan 2024 02:19:57 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-09-21",
+    "title": "Accelerating Innovation Research (AIR) (nsf10608)",
+    "pages": 13,
+    "words": 9393,
+    "images": 4,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lists-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2011/nsf11530/nsf11530.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.444Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "5deabf51f09b497bb47fac730c5a4ebb",
+   "bytes": 1477945,
+   "etag": "W/\"5deabf51f09b497bb47fac730c5a4ebb\"",
+   "lastModified": "Sat, 27 Jan 2024 02:19:12 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2013-04-15",
+    "title": "Domestic Nuclear Detection Office-National Science Foundation Academic Research Initiative (ARI) (nsf11530)",
+    "pages": 13,
+    "words": 8892,
+    "images": 10,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2011/nsf11554/nsf11554.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.444Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "6a2c0313844481e56d4580e14034a5cb",
+   "bytes": 695333,
+   "etag": "W/\"6a2c0313844481e56d4580e14034a5cb\"",
+   "lastModified": "Sat, 27 Jan 2024 02:18:45 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-07-22",
+    "title": "Documenting Endangered Languages (DEL) (nsf11554)",
+    "pages": 12,
+    "words": 8081,
+    "images": 5,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2012/nsf12553/nsf12553.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.444Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "dd16e2919375d98378d0aa4c8702348c",
+   "bytes": 355922,
+   "etag": "W/\"dd16e2919375d98378d0aa4c8702348c\"",
+   "lastModified": "Sat, 27 Jan 2024 02:17:11 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2013-05-22",
+    "title": "Arctic SEES (ArcSEES) (nsf12553)",
+    "pages": 19,
+    "words": 14639,
+    "images": 13,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2014/nsf14502/nsf14502.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.445Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "ad76a31da8965d1828e30faee2407023",
+   "bytes": 541553,
+   "etag": "W/\"ad76a31da8965d1828e30faee2407023\"",
+   "lastModified": "Sat, 27 Jan 2024 02:14:09 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-10-06",
+    "title": "Coastal SEES (Coastal SEES) (nsf14502) | NSF – National Science Foundation",
+    "pages": 11,
+    "words": 7757,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2014/nsf14603/nsf14603.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.445Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "3542af7aa40713d4b4912d0225ca7d32",
+   "bytes": 588617,
+   "etag": "W/\"3542af7aa40713d4b4912d0225ca7d32\"",
+   "lastModified": "Sat, 27 Jan 2024 02:10:25 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-12-20",
+    "title": "Small Business Innovation Research Program Phase I Solicitation (SBIR) (nsf14603)",
+    "pages": 15,
+    "words": 11737,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2015/nsf15589/nsf15589.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.446Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "5abba063b5b6d1b61817d39e272b00b7",
+   "bytes": 798349,
+   "etag": "W/\"5abba063b5b6d1b61817d39e272b00b7\"",
+   "lastModified": "Sat, 27 Jan 2024 02:08:42 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2018-10-15",
+    "title": "Gen-3 Engineering Research Centers (ERC) (nsf15589) | NSF - National Science Foundation",
+    "pages": 29,
+    "words": 23496,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2016/nsf16558/nsf16558.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.446Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "49ef23b921a8f3559930103397179300",
+   "bytes": 790949,
+   "etag": "W/\"49ef23b921a8f3559930103397179300\"",
+   "lastModified": "Sat, 27 Jan 2024 02:07:21 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-07-22",
+    "title": "Mathematical Sciences Postdoctoral Research Fellowships (MSPRF) (nsf16558)  | NSF – National Science Foundation",
+    "pages": 11,
+    "words": 7357,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2016/nsf16563/nsf16563.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.447Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "0cc04cf7adb79447597e03a63626b37a",
+   "bytes": 557360,
+   "etag": "W/\"0cc04cf7adb79447597e03a63626b37a\"",
+   "lastModified": "Sat, 27 Jan 2024 02:07:15 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2017-10-05",
+    "title": "Curatorial Stewardship of a National Collection of Geological Rock & Sediment Cores from Antarctica and the Southern Ocean (nsf16563) | NSF - National Science Foundation",
+    "pages": 10,
+    "words": 7218,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2016/nsf16585/nsf16585.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.447Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "94f111eb29fb63e342adab5db72f8f90",
+   "bytes": 640272,
+   "etag": "W/\"94f111eb29fb63e342adab5db72f8f90\"",
+   "lastModified": "Sat, 27 Jan 2024 02:06:53 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2016-10-25",
+    "title": "Platforms for Advanced Wireless Research (PAWR): Establishing the PAWR Project Office (PPO) (PAWR/PPO) (nsf16585) | NSF - National Science Foundation",
+    "pages": 13,
+    "words": 9982,
+    "images": 4,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2016/nsf16603/nsf16603.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.448Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "47aa8969e941a680c1c72d2fb5d7175c",
+   "bytes": 539628,
+   "etag": "W/\"47aa8969e941a680c1c72d2fb5d7175c\"",
+   "lastModified": "Sat, 27 Jan 2024 02:06:35 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2016-09-15",
+    "title": "Algorithms in the Field (AitF) (nsf16603) | NSF - National Science Foundation",
+    "pages": 10,
+    "words": 7478,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2017/nsf17554/nsf17554.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.448Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "f76ed1b81f0d6744e329a1a0d5085ba5",
+   "bytes": 1284385,
+   "etag": "W/\"f76ed1b81f0d6744e329a1a0d5085ba5\"",
+   "lastModified": "Sat, 27 Jan 2024 02:05:24 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-02-03",
+    "title": "Geophysics (PH) (nsf17554) | NSF – National Science Foundation",
+    "pages": 11,
+    "words": 6371,
+    "images": 5,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2017/nsf17555/nsf17555.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.448Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "8f11c7467020174c8e28787231f8d226",
+   "bytes": 1399092,
+   "etag": "W/\"8f11c7467020174c8e28787231f8d226\"",
+   "lastModified": "Sat, 27 Jan 2024 02:05:23 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-10-20",
+    "title": "Tectonics (nsf17555)  | NSF - National Science Foundation",
+    "pages": 11,
+    "words": 6527,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2020/nsf20500/nsf20500.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.449Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "e1f0658698f35f9e5f465563ee38194b",
+   "bytes": 772611,
+   "etag": "W/\"e1f0658698f35f9e5f465563ee38194b\"",
+   "lastModified": "Sat, 27 Jan 2024 02:00:53 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2020-10-26",
+    "title": "NSF/CASIS Collaboration on Tissue Engineering and Mechanobiology on the International Space Station (ISS) to Benefit Life on Earth (nsf20500) | NSF - National Science Foundation",
+    "pages": 12,
+    "words": 8372,
+    "images": 10,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22515/nsf22515.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.449Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "d59866ce8b3e4414303149e7d85420d8",
+   "bytes": 896018,
+   "etag": "W/\"d59866ce8b3e4414303149e7d85420d8\"",
+   "lastModified": "Fri, 24 Jan 2025 15:20:51 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-24",
+    "title": "NSF 22-515: Tectonics | NSF - U.S. National Science Foundation",
+    "pages": 14,
+    "words": 6565,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22634/nsf22634.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.450Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "2b8bd8042d9f0b8a9370c6ffdc3a09fe",
+   "bytes": 762985,
+   "etag": "W/\"2b8bd8042d9f0b8a9370c6ffdc3a09fe\"",
+   "lastModified": "Thu, 23 Jan 2025 20:16:48 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-23",
+    "title": "Racial Equity in STEM Education (EDU Racial Equity) (nsf22634) | NSF - National Science Foundation",
+    "pages": 15,
+    "words": 8613,
+    "images": 6,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23623/nsf23623.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.450Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "47981e07a0f12a9e924b01aae0a20789",
+   "bytes": 1114484,
+   "etag": "W/\"47981e07a0f12a9e924b01aae0a20789\"",
+   "lastModified": "Fri, 14 Jun 2024 22:19:06 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-06-14",
+    "title": "NSF 23-623: Competition for the Management of Operation and Maintenance of the National Geophysical Facility | NSF - National Science Foundation",
+    "pages": 31,
+    "words": 15778,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2024/nsf24523/nsf24523.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.450Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "987f4016c0472dcc496b445e84bb420b",
+   "bytes": 852802,
+   "etag": "W/\"987f4016c0472dcc496b445e84bb420b\"",
+   "lastModified": "Thu, 23 Jan 2025 21:43:49 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-23",
+    "title": "Expanding Capacity in Quantum Information Science and Engineering (ExpandQISE) (nsf24523) | NSF - National Science Foundation",
+    "pages": 18,
+    "words": 10858,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "fail",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, headings-skip, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf.gov/eng/general/ENG_DMP_Policy.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.450Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "5c7c9870ae14d7e7b638716893a36516",
+   "bytes": 85408,
+   "etag": "\"1796611990-gzip\"",
+   "lastModified": "Mon, 07 Dec 2026 02:53:10 GMT",
+   "finalUrl": "https://www.nsf.gov/eng/data-management-sharing-plans",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
+   ]
+  },
+  "https://www.nsf.gov/attachments/135552/public/Closing_the_Loop.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.451Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "419544fa424eb097f6c7439790f5ebc0",
+   "bytes": 3587775,
+   "etag": "W/\"419544fa424eb097f6c7439790f5ebc0\"",
+   "lastModified": "Mon, 28 Jul 2025 14:48:42 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/135552/public/Closing_the_Loop.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-04-24",
+    "title": null,
+    "pages": 44,
+    "words": 16352,
+    "images": 18,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "fail",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, no bookmarks and more than 20 pages, figures missing alt text (count=15), "
+   ]
+  },
+  "https://www.nsf.gov/attachments/303929/public/BPE-NSF-22-514-FINAL-webinar-slides.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.451Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "fc638636515c201a89f3e2b2f7d42003",
+   "bytes": 2977229,
+   "etag": "W/\"fc638636515c201a89f3e2b2f7d42003\"",
+   "lastModified": "Mon, 28 Jul 2025 15:24:12 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/303929/public/BPE-NSF-22-514-FINAL-webinar-slides.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-07-08",
+    "title": "Broadening Participation in Engineering Solicitation 21-",
+    "pages": 40,
+    "words": 3117,
+    "images": 118,
+    "category": "Slides",
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "figures missing alt text (count=69), lists-fail, "
+   ]
+  },
+  "https://www.nsf.gov/bfa/dias/policy/dmpdocs/ehr.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.452Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "1f90447261a1d68973e3cfde4ce14b15",
+   "bytes": 72370,
+   "etag": "\"1796608993-gzip\"",
+   "lastModified": "Mon, 07 Dec 2026 02:03:13 GMT",
+   "finalUrl": "https://www.nsf.gov/edu/data-management-plans",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
+   ]
+  },
+  "https://www.nsf.gov/geo/opp/documents/policy/polar_coc.pdf": {
+   "checkedAt": "2026-12-07T03:48:01.452Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "319e44ce971a17efc10c1386be602550",
+   "bytes": 413170,
+   "etag": "W/\"319e44ce971a17efc10c1386be602550\"",
+   "lastModified": "Fri, 21 Mar 2025 17:31:41 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/files/polar-coc-r.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-05-19",
+    "title": "NSF Polar Code of Conduct",
+    "pages": 5,
+    "words": 1142,
+    "images": 11,
+    "category": "Policy",
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": "fail",
+     "taggedForms": "fail",
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, forms-fail, forms-tagging-fail, headings-none, "
    ]
   }
  }
