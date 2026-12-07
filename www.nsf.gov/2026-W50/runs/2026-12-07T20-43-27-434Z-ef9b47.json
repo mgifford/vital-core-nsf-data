@@ -1,0 +1,263 @@
+{
+ "runId": "2026-12-07T20-43-27-434Z-ef9b47",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T20:43:28.065Z",
+ "scanned": [
+  "66273cc92bc89295",
+  "70bd4bcf0afdee85",
+  "3e6456232b2ef124",
+  "ce326f0a11b7a80b",
+  "3c994fd43fe98ddf",
+  "adcfdcf2cf0ff242",
+  "52b62a762bc92e14",
+  "10b940485f3c6d2a",
+  "c323c7f217b03ba3",
+  "8a53214de645bd22",
+  "01657e9990461404",
+  "3da18436b2ea950e",
+  "0b2f6adfc2e20fd2",
+  "c6530a7dd0b265ca",
+  "b58291b1811fd46a",
+  "10885cb913169554",
+  "9f0dc244e50347a0",
+  "5ba8ee59c2d07df1",
+  "9a80d7ea54f6e13f",
+  "a74bc0cefbea59bb",
+  "10e71f5febef7d3e",
+  "e73d6a0c4ff5b9ce",
+  "62c5d19f86b991b1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 291,
+  "checked": 291,
+  "brokenCount": 20,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_X5jTq5jeQC6jrNTiJqDEMQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-meity-dear-colleague-letter-webinar/2023-09-08"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_XolVNlqUTlOV8arKMrO6Tw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/civic-innovation-challenge-webinar-2024-solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_YvGRx_cvQqmjerkYI9eG3w",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-epscor-rii-track-4-virtual-office-hours-0/2021-03-31"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/eng/iip/sbir/06_2012_ea.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbir-small-business-innovation-research-program-phase-i/504762/nsf12-548"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/eng/iip/sbir/06_2012_bc.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbir-small-business-innovation-research-program-phase-i/504762/nsf12-548"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/eng/iip/sbir/06_2012_ei.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbir-small-business-innovation-research-program-phase-i/504762/nsf12-548"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250201025118/https://science.house.gov/hearings/a-review-of-the-national-science-foundation-fy-2020-budget-request",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/nsb/testimony"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_0kHsfuNYSLyFmf-500j8RA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/national-robotics-initiative-30-nri-30-office-hours/2022-02-15"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/eng/iip/sbir/06_2012_nm.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbir-small-business-innovation-research-program-phase-i/504762/nsf12-548"
+    ]
+   },
+   {
+    "url": "https://nsf-ca.vfairs.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/convergence-accelerator-expo-2021/2021-07-28"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/deb/URoL%20EN%20Webinar%202022_Recording.mp4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/urolen-understanding-rules-life-emergent-networks/505871/nsf22-532"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/deb/URoL%20EN%20Webinar%202022_Transcript.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/urolen-understanding-rules-life-emergent-networks/505871/nsf22-532"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/deb/URoL_Emerging_Networks_zoom.mp4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/urolen-understanding-rules-life-emergent-networks/505871/nsf22-532"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/deb/URoL_EN_Webinar_transcript.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/urolen-understanding-rules-life-emergent-networks/505871/nsf22-532"
+    ]
+   },
+   {
+    "url": "http://aten.igpp.ucla.edu/gemwiki/index.php/Main_Page",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation"
+    ]
+   },
+   {
+    "url": "http://aten.igpp.ucla.edu/gemwiki/index.php/GEM_Focus_Groups",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "plain-language": 15,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "standards": 14,
+  "third-party": 8,
+  "alfa": 12,
+  "public-interest": 1,
+  "sustainability": 4,
+  "lighthouse": 4,
+  "tech": 3,
+  "security": 4,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T20:47:41.977Z"
+}
