@@ -1,0 +1,125 @@
+{
+ "runId": "2026-12-07T17-35-56-492Z-c2af9a",
+ "week": "2026-W50",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T17:36:00.214Z",
+ "scanned": [
+  "a6b950cff95db274",
+  "73ce93e6d0d91fbd",
+  "b21c1e12b4b92334",
+  "3a34e181adfa8d6d",
+  "259a5b20992bdf57",
+  "f3dafc25b0a61480",
+  "e1fa912947120b6e",
+  "9469845434de9ba9",
+  "d588127afbbfdfc1",
+  "634e4e7d481dec99",
+  "9f03638be7a47621",
+  "b291a04711423ac3",
+  "4332528a220515a1",
+  "970dd6f9f4706603",
+  "42a09695ced4df2c",
+  "5202dfdf8bb1d6d2",
+  "a150d14f6c0e787d",
+  "3155208b9ad7a7de",
+  "8bc8b701401f0fc7",
+  "1d41e723bb594f57",
+  "50d1495a537ef756",
+  "213a8f7bb891946b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2770,
+  "checked": 500,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=osu1499284768818425&disposition=inline",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/ncses22202/table/7"
+    ]
+   },
+   {
+    "url": "https://www.oecd.org/unitedkingdom/2101026.pdf",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/ncses22202/table/7"
+    ]
+   },
+   {
+    "url": "https://ers.usda.gov/data-products/commuting-zones-and-labor-market-areas",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/ncses22202/table/7"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 10,
+  "plain-language": 16,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "standards": 15,
+  "sustainability": 3,
+  "tech": 3,
+  "third-party": 8,
+  "public-interest": 3,
+  "deprecated-html": 3,
+  "security": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T17:40:02.020Z"
+}
