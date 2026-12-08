@@ -1,0 +1,284 @@
+{
+ "runId": "2026-12-08T17-13-47-987Z-c5c6e1",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T17:13:48.683Z",
+ "scanned": [
+  "21f9ba1095a471c7",
+  "1a325665fd5b8791",
+  "72d08282a7164a1c",
+  "0af02f3a74961cd5",
+  "32717d5e4f2ab13f",
+  "59661850477b3213",
+  "30d64aa5b4848220",
+  "a58b42b99a5946be",
+  "e8f26c73e32aa156",
+  "25f7542a5368cbbe",
+  "0a2af1abb1d64f80",
+  "f2549df8d4d5a8e6",
+  "447aac9776a094c5",
+  "65546484891028b8",
+  "e9e24fa8f94995fb",
+  "0ac1e4ce8a8a813a",
+  "6af2777cd326c4e8",
+  "4f7b6e2ced6ca29e",
+  "f559fbf6cee84d54",
+  "55cd53f2edc06caf",
+  "b80098dba4b9f676",
+  "545cc558e29c8874",
+  "d5b7892d628b7fa6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 294,
+  "checked": 294,
+  "brokenCount": 22,
+  "broken": [
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2019/03/National-Space-Weather-Strategy-and-Action-Plan-2019.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/swqu-next-generation-software-data-driven-models-space-weather/505758/nsf20-519"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2019/11/National-Strategic-Computing-Initiative-Update-2019.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/swqu-next-generation-software-data-driven-models-space-weather/505758/nsf20-519"
+    ]
+   },
+   {
+    "url": "http://www.sc.doe.gov/henp/np/homeland/CombatTerrorismFinal110602.pdf",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ari-joint-domestic-nuclear-detection-office-national-science/503223/nsf09-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ari-joint-domestic-nuclear-detection-office-national-science/503223/nsf09-532/solicitation",
+     "https://www.nsf.gov/funding/opportunities/dibbs-data-infrastructure-building-blocks/504776/nsf17-500/solicitation",
+     "https://www.nsf.gov/funding/opportunities/crisp-20-critical-resilient-interdependent-infrastructure-systems/505277/nsf18-523/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/cmmi/ari.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ari-joint-domestic-nuclear-detection-office-national-science/503223/nsf09-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_go4UQev5RGmtUqTBvaOwbw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/follow-data-responsible-ai-starts-responsible-data/2025-05-01"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ari-joint-domestic-nuclear-detection-office-national-science/503223/nsf09-532/solicitation",
+     "https://www.nsf.gov/funding/opportunities/dibbs-data-infrastructure-building-blocks/504776/nsf17-500/solicitation",
+     "https://www.nsf.gov/funding/opportunities/crisp-20-critical-resilient-interdependent-infrastructure-systems/505277/nsf18-523/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf11082",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bread-basic-research-enable-agricultural-development/503285/nsf15-538"
+    ]
+   },
+   {
+    "url": "http://econ.worldbank.org/WBSITE/EXTERNAL/EXTDEC/EXTRESEARCH/EXTWDRS/EXTWDR2008/0,,menuPK:2795178~pagePK:64167702~piPK:64167676~theSitePK:2795143,00.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bread-basic-research-enable-agricultural-development/503285/nsf15-538"
+    ]
+   },
+   {
+    "url": "http://www.interacademycouncil.net/CMS/Reports.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bread-basic-research-enable-agricultural-development/503285/nsf15-538"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/ods/pr09053",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bread-basic-research-enable-agricultural-development/503285/nsf15-538"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cif21",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dibbs-data-infrastructure-building-blocks/504776/nsf17-500/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/sbe_2020/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dibbs-data-infrastructure-building-blocks/504776/nsf17-500/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/collab/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dibbs-data-infrastructure-building-blocks/504776/nsf17-500/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dibbs-data-infrastructure-building-blocks/504776/nsf17-500/solicitation",
+     "https://www.nsf.gov/funding/opportunities/crisp-20-critical-resilient-interdependent-infrastructure-systems/505277/nsf18-523/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dibbs-data-infrastructure-building-blocks/504776/nsf17-500/solicitation",
+     "https://www.nsf.gov/funding/opportunities/crisp-20-critical-resilient-interdependent-infrastructure-systems/505277/nsf18-523/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_sqKmrjyXT-W_R2oLUrRzyg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-granted-intergovernmental-personnel-act-ipa-assignment/2023-09-06"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_zaaelXFFRGSEL43pscsLDQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/odest-chadwicke-jenkins-semantic-robot-programming/2022-03-03"
+    ]
+   },
+   {
+    "url": "https://lnks.gd/l/eyJhbGciOiJIUzI1NiJ9.eyJidWxsZXRpbl9saW5rX2lkIjoxMDAsInVyaSI6ImJwMjpjbGljayIsInVybCI6Imh0dHBzOi8vbmV3Lm5zZi5nb3YvY2FyZWVycy9vcGVuaW5ncy9vZC9vaWEvb2lhLTIwMjMtOTYyMDI_dXRtX21lZGl1bT1lbWFpbCZ1dG1fc291cmNlPWdvdmRlbGl2ZXJ5IiwiYnVsbGV0aW5faWQiOiIyMDIzMDgzMC44MTg4MjcwMSJ9.bfJ7mj7dTG1poQX-rLN27PjHqUfNLdo7tl1LbQY854I/s/1308888588/br/225036116197-l",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-granted-intergovernmental-personnel-act-ipa-assignment/2023-09-06"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_cp3-QBxWTA--MDGUeX5bKg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/computing-undergraduate-education-cue-program-webinar"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_yu5jE4EWQl2FyUZ1x2LEAw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-ocean-sciences-office-hours/2025-09-30"
+    ]
+   },
+   {
+    "url": "https://new.nsf.gov/epublish/GRANTED",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/granted-office-hours-1"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 4,
+  "axe": 22,
+  "plain-language": 13,
+  "deprecated-html": 5,
+  "resources": 22,
+  "images": 22,
+  "standards": 12,
+  "third-party": 6,
+  "link-check": 22,
+  "alfa": 13,
+  "tech": 5,
+  "security": 3,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T17:17:20.050Z"
+}
