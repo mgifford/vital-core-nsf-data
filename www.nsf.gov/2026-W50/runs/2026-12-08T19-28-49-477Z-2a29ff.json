@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-08T19-28-49-477Z-2a29ff",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T19:28:49.972Z",
+ "scanned": [
+  "2ff9ab233bd633d3",
+  "6f2a533702fe88cb",
+  "cb1e48a7b1421be0",
+  "e9fbef14179d3e8e",
+  "c55e5104bd4fda79",
+  "22bd489537ce7257",
+  "3ba4d6b33707a8e4",
+  "0140a79982f2222d",
+  "6f3977bb9f55a4d1",
+  "e218f2c8930f5184",
+  "6305785ab6ff6595",
+  "52358a3d22a3cbc3",
+  "cd0f48f3499255fc",
+  "e7e7580e9995b051",
+  "331749f85fae38a4",
+  "05bcfe9b2d5b44ac",
+  "4f314fb22b7754e6",
+  "31b8281bf6978155",
+  "cd6940082d595b0f",
+  "72e54ae615ba6abe",
+  "08a3a263eed4a640",
+  "1cbabebc85dbb35e",
+  "248c06efd5b00232"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 275,
+  "checked": 275,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "http://www.nsf.gov/mps/che/nuggets/nuggets_crc.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crc-collaborative-research-chemistry/5115/nsf07-581"
+    ]
+   },
+   {
+    "url": "https://www.teamusa.org/usa-luge",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/nsf-grantees-try-turn-silver-gold"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/fxQrnEh4T42XFWgiquhVYQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/engineering-education-info-session-nsf-revolutionizing/2025-08-26"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earif-earth-sciences-instrumentation-facilities/6186/nsf10-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nabgg.com/",
+    "status": 444,
+    "reason": "HTTP 444",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earif-earth-sciences-instrumentation-facilities/6186/nsf10-561/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earif-earth-sciences-instrumentation-facilities/6186/nsf10-561/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "plain-language": 12,
+  "resources": 22,
+  "images": 22,
+  "standards": 9,
+  "lighthouse": 4,
+  "link-check": 22,
+  "alfa": 11,
+  "public-interest": 2,
+  "third-party": 6,
+  "sustainability": 3,
+  "security": 1,
+  "tech": 2,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T19:32:35.516Z"
+}
