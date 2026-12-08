@@ -1,0 +1,161 @@
+{
+ "runId": "2026-12-08T17-13-13-823Z-5c68e5",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T17:13:15.353Z",
+ "scanned": [
+  "f08614e02184dacc",
+  "7b009c7ab289e7fd",
+  "ebdc43fdc3ee247a",
+  "7ed11d4da38a0d98",
+  "1bf918a61ad13e02",
+  "c1cdbdb7ea42e899",
+  "f1655b7e1fd5f362",
+  "c0ff6b6a9e5ea434",
+  "0424e1b5a00b2e1d",
+  "480ed412fcdd1de3",
+  "fe6c91ac43dd3e0c",
+  "9c3826b7c38ae2a7",
+  "fefa7a233c8d3343",
+  "4f0fb657b2b306d5",
+  "11b83b3337b2d25f",
+  "bff090a37c4d4b66",
+  "5d94aab4044b78c4",
+  "9dafd823b1ca9984",
+  "a0de8d51953ced36",
+  "78a9f5c3fd314828",
+  "1607311a112f2a56",
+  "372acaad3e1eb414",
+  "40f1c0d3ca8fe66f",
+  "8f98bf5573b6fdf1",
+  "859dab840f52c789"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 232,
+  "checked": 232,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://www.susteoninc.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/a-novel-low-cost-sustainable-process-to-produce-silicon-carbide"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/a-novel-low-cost-sustainable-process-to-produce-silicon-carbide"
+    ]
+   },
+   {
+    "url": "http://www.ntact.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=fas-holdings-group"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/what-we-deliver/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/layouts"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/styleguide/project-cards/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/layouts"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/styleguide/blog-components/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/layouts"
+    ]
+   },
+   {
+    "url": "https://standards.usa.gov/components/typography/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/layouts"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 14,
+  "plain-language": 15,
+  "resources": 25,
+  "images": 25,
+  "standards": 14,
+  "third-party": 6,
+  "link-check": 25,
+  "deprecated-html": 2,
+  "public-interest": 3,
+  "lighthouse": 2,
+  "security": 4,
+  "tech": 1,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T17:16:13.187Z"
+}
