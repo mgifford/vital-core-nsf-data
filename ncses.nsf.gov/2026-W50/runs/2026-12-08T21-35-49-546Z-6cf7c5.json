@@ -1,0 +1,117 @@
+{
+ "runId": "2026-12-08T21-35-49-546Z-6cf7c5",
+ "week": "2026-W50",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T21:35:50.220Z",
+ "scanned": [
+  "05800fcdf2fe3804",
+  "f8399b602fc976a2",
+  "84fa46a2408dc123",
+  "90dd8c0dbcd4b6ad",
+  "1392c31a3c67375c",
+  "e61316a66bab2a92",
+  "400e168094c43c46",
+  "aef340e3a43ec7dd",
+  "eb7b4af795b483e8",
+  "3465d84892e9f214",
+  "277e5a333526f996",
+  "75d1fa7cd7138ff5",
+  "eda94a7c049db83b",
+  "eacc56754a9b7124",
+  "8cbf79a44f2cf768",
+  "a16dd853a9210edb",
+  "9be9cfaaa21b7f16",
+  "f95c4cb39d8124ff",
+  "436113b31bef4374",
+  "bc2963db165de503",
+  "589345cecae9467e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2141,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.aau.edu/sites/default/files/Costs-of-Research-Infographic.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20213/figure/URD-7"
+    ]
+   },
+   {
+    "url": "https://research.collegeboard.org/programs/ap/data/participation/ap-2019",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20211/figure/K12-23"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 2,
+  "axe": 21,
+  "plain-language": 13,
+  "resources": 21,
+  "images": 21,
+  "standards": 12,
+  "link-check": 21,
+  "public-interest": 4,
+  "alfa": 12,
+  "security": 7,
+  "third-party": 7,
+  "deprecated-html": 3,
+  "lighthouse": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 7,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T21:40:51.642Z"
+}
