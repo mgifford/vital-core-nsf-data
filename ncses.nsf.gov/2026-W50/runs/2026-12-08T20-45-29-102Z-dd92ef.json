@@ -1,0 +1,140 @@
+{
+ "runId": "2026-12-08T20-45-29-102Z-dd92ef",
+ "week": "2026-W50",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T20:45:32.827Z",
+ "scanned": [
+  "53e9ee707d396b82",
+  "04e20a4354b12cc7",
+  "68252f4a33839c71",
+  "04cfd6b83e4fece8",
+  "352639452b8fa17b",
+  "82803a596b73eaa5",
+  "1f320304d61a1afa",
+  "984cba01f57818f8",
+  "ace39dfaa146c4fd",
+  "c9d3b24b0bff3750",
+  "db6b9456ba2030a6",
+  "d9da2b40678203c4",
+  "2748e36f40d19070",
+  "5b90585715210ea2",
+  "1336eed90709c149",
+  "31ff4e82e167ef65",
+  "e6a9f2640820ad71",
+  "821247aaeb3ade02",
+  "3adac76cc7b17914",
+  "4405b115690ed618",
+  "feea2700d8edf47f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2689,
+  "checked": 500,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.washingtonpost.com/business/economy/new-wave-of-chinese-start-up-investments-comes-with-complications/2016/08/05/2051db0e-505d-11e6-aa14-e0c1087f7583_story.html?utm_term=.09464966f12f",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20204/references"
+    ]
+   },
+   {
+    "url": "https://www.uspto.gov/about-us/news-updates/us-patent-system-celebrates-212-years",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20204/references"
+    ]
+   },
+   {
+    "url": "https://www.oecd.org/china/G20-innovation-report-2016.pdf",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20204/references"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/about/about-sbir",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20204/references"
+    ]
+   },
+   {
+    "url": "https://www.nber.org/papers/w13248",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20204/references"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "plain-language": 13,
+  "resources": 21,
+  "images": 21,
+  "third-party": 4,
+  "link-check": 21,
+  "alfa": 12,
+  "standards": 11,
+  "deprecated-html": 1,
+  "sustainability": 1,
+  "security": 4,
+  "lighthouse": 3,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 9,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T20:50:46.107Z"
+}
