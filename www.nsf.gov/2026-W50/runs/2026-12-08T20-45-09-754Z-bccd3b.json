@@ -1,0 +1,182 @@
+{
+ "runId": "2026-12-08T20-45-09-754Z-bccd3b",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T20:45:11.944Z",
+ "scanned": [
+  "8d0dfa1d74e90f13",
+  "eed139359d797d8b",
+  "7979ba5ec3d883d3",
+  "c2ddc821293b565e",
+  "53d5d89f3ec67256",
+  "30302306cd300aeb",
+  "b39a85796ce825d8",
+  "9ec388db69a0513c",
+  "bb0539690737cb1a",
+  "817479c3bdc2fad9",
+  "3176f413bc7c5c8a",
+  "7e98887948c14d92",
+  "fa31746b565362b7",
+  "838bbabda61ea025",
+  "223cac9af1d35b70",
+  "6ca5b9a96cca6d76",
+  "db9a95a0a8ed12d1",
+  "1d0cd00375330893",
+  "5a0b5a6dd2e2e5d0",
+  "7191b08e20cd3331",
+  "d494fc67e32bb4f9",
+  "fc58e352aea33646"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 405,
+  "checked": 405,
+  "brokenCount": 10,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsfuyvrDMqHVeqFzKCscb8URObFxv3SRc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/macromolecular-supramolecular-nanochemistry-msn-office-hour/2024-08-16"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubsys/ods/getpub.cfm?nsf98137",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crifcrf-chemistry-research-instrumentation-facilities/12769/nsf05-555"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/opportunities/ps-political-science",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ps-political-science/5418/updates"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/edu/Videos/2023STEMEdIPRFWebinars.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/stem-ed-iprf-webinars-virtual-office-hours-september-29/2023-11-01"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_siMXp3GCR3COV0-mhwKSEQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/cise-iis-office-hours-meet-your-information-integration/2022-03-17"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/programs/mid-scale/index.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mid-scale-research-infrastructure-1-program-webinar-0/2020-11-04"
+    ]
+   },
+   {
+    "url": "https://www.manufacturing.gov/nnmi-institutes/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mme-manufacturing-machines-equipment/13346/pd17-1468"
+    ]
+   },
+   {
+    "url": "https://petsprizechallenges.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/summit-democracy-united-states-united-kingdom-announce"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/che-drp-division-chemistry-disciplinary-research-programs/505537/nsf21-589/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/che-drp-division-chemistry-disciplinary-research-programs/505537/nsf21-589/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 10,
+  "plain-language": 12,
+  "resources": 22,
+  "images": 22,
+  "standards": 11,
+  "link-check": 22,
+  "sustainability": 2,
+  "third-party": 5,
+  "tech": 2,
+  "security": 4,
+  "deprecated-html": 2,
+  "lighthouse": 4,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T20:50:13.402Z"
+}
