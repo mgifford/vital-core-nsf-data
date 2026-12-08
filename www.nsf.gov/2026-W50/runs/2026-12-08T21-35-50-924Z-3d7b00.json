@@ -1,0 +1,205 @@
+{
+ "runId": "2026-12-08T21-35-50-924Z-3d7b00",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T21:35:51.465Z",
+ "scanned": [
+  "4889ad7f93a1c420",
+  "46fa3bfa11bc7dc1",
+  "393234ae3467fa01",
+  "7ffd5b2081e6286d",
+  "e94444faccff28da",
+  "d66afa25bfb9db40",
+  "75ead85aa3e53c13",
+  "e6984b2a1aaea615",
+  "dc4309ba460398a3",
+  "5a370573d4d5ca1e",
+  "5d7c6036815e898e",
+  "83b623b515d41190",
+  "09aaa40ea4cea2e0",
+  "faeb6e9e3f3569e0",
+  "fe0df5b5897d7a4a",
+  "2d499fa5dfa5b8a6",
+  "d683b677912915e2",
+  "ff5ac44c659e5f65",
+  "ab2dc13bf5302d33",
+  "9c6ea267859d4703",
+  "18865b45117fb45c",
+  "1df6f3cebe6ef48f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 274,
+  "checked": 274,
+  "brokenCount": 13,
+  "broken": [
+   {
+    "url": "https://www.zoomgov.com/meeting/register/vJIsfuipqTMqEwMRgxt940ETW5HsiAE4J-8",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-mathematical-sciences-graduate-internship-msgi-summer/2022-08-25"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nsf/ere",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/longest-drought-redefined"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItf-yoqj0iGYv9hETOvCpRj-jy6KZRM9I",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/information-session-privacy-preserving-data-sharing-practice"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsduitqjosE60nLAO0PsIO9rIK3kfhUW0",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/information-session-privacy-preserving-data-sharing-practice"
+    ]
+   },
+   {
+    "url": "http://www.skio.peachnet.edu/coop",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/study-benthic-boundary-layer-processes-through-development/13470/nsf05-556/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/study-benthic-boundary-layer-processes-through-development/13470/nsf05-556/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/study-benthic-boundary-layer-processes-through-development/13470/nsf05-556/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/study-benthic-boundary-layer-processes-through-development/13470/nsf05-556/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/study-benthic-boundary-layer-processes-through-development/13470/nsf05-556/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/study-benthic-boundary-layer-processes-through-development/13470/nsf05-556/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/study-benthic-boundary-layer-processes-through-development/13470/nsf05-556/solicitation"
+    ]
+   },
+   {
+    "url": "https://uscodeweb1.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section7442&edition=prelim",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cyberai-sfs-cyberaicorps-scholarship-service"
+    ]
+   },
+   {
+    "url": "https://uscodeweb1.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section18993&edition=prelim",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cyberai-sfs-cyberaicorps-scholarship-service"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "resources": 21,
+  "images": 21,
+  "standards": 11,
+  "security": 1,
+  "link-check": 21,
+  "alfa": 12,
+  "plain-language": 12,
+  "third-party": 7,
+  "public-interest": 2,
+  "deprecated-html": 1,
+  "lighthouse": 1,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T21:39:21.998Z"
+}
