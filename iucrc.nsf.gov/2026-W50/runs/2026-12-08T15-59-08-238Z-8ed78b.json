@@ -1,0 +1,136 @@
+{
+ "runId": "2026-12-08T15-59-08-238Z-8ed78b",
+ "week": "2026-W50",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T15:59:10.109Z",
+ "scanned": [
+  "497a931523aca590",
+  "102f751138d824f0",
+  "3e94b76db756a7e4",
+  "a8c2bba5974cfa78",
+  "c907094144528796",
+  "b7edaba4fd0950e5",
+  "fa11ba5205f573c7",
+  "176258857eaa3b63",
+  "af0a446423d7aaa7",
+  "1eccc4e47ef6db61",
+  "01ff38c2a829ed27",
+  "51be754c54945aeb",
+  "7f03914e5c868060",
+  "d7b1500ed1920743",
+  "e660082b7b357ab8",
+  "25e1eab0b5fe277b",
+  "5f203d98fb8735bf",
+  "1e875ad20189815f",
+  "203d82ff99d62ae4",
+  "ed854310377f66f4",
+  "308e0488f8896ccc",
+  "c2e9b029eab7892c",
+  "c3a5f1571abf2b19",
+  "381a2a3c45b50df8",
+  "8567f6dd7035b14f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 208,
+  "checked": 208,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.goodyear.co/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-tire-research"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies"
+    ]
+   },
+   {
+    "url": "http://www.janssen.com/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/advanced-mammalian-biomanufacturing-innovation-center"
+    ]
+   },
+   {
+    "url": "https://ac.ccdc.army.mil/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/atomically-thin-multifunctional-coatings"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "plain-language": 15,
+  "resources": 21,
+  "images": 21,
+  "link-check": 21,
+  "standards": 14,
+  "third-party": 6,
+  "sustainability": 2,
+  "alfa": 11,
+  "security": 4,
+  "tech": 2,
+  "public-interest": 1,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 4,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T16:01:24.015Z"
+}
