@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-04T21:10:08.019Z",
+ "updatedAt": "2026-12-08T02:32:41.888Z",
  "findings": {
   "VS-179ad9b3": {
    "engine": "Siteimprove Alfa",
@@ -9,7 +9,7 @@
    "wcag": "2.5.8",
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -17,26 +17,20 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 15,
+   "weeksSeen": 8,
+   "lastPagesAffected": 8,
    "lastAffectedPages": [
-    "https://www.nsf.gov/news/reintroducing-bison-grasslands-increases-plant-diversity",
-    "https://www.nsf.gov/funding/opportunities/dises-dynamics-integrated-socio-environmental-systems/13681/nsf06-587",
-    "https://www.nsf.gov/od/oia/ceose/dr-barbara-endemano-walker",
-    "https://www.nsf.gov/funding/opportunities/drrg-disaster-resilience-research-grants/505790/updates/105882",
-    "https://www.nsf.gov/events/geohazards-webinar/2024-01-09",
-    "https://www.nsf.gov/od/oise/updates",
-    "https://www.nsf.gov/funding/opportunities/recode-reproducible-cells-organoids-directed-differentiation/505776/updates/94762",
-    "https://www.nsf.gov/author-tools/components/tabs",
-    "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504",
-    "https://www.nsf.gov/events/section-antarctic-sciences-office-hour/2025-01-16",
-    "https://www.nsf.gov/funding/opportunities/dcl-nsfnoaa-sees-fellows/nsf13-011",
-    "https://www.nsf.gov/funding/opportunities/dcl-research-experience-teachers-ret-funding-opportunity/nsf18-089",
-    "https://www.nsf.gov/funding/opportunities/pacsp-partnership-advance-conservation-science-practice/506082/updates/112296",
-    "https://www.nsf.gov/funding/opportunities/s-stem-nsf-scholarships-science-technology-engineering-mathematics/updates",
-    "https://www.nsf.gov/funding/opportunities/newspectrum-next-era-wireless-spectrum/506226/nsf24-549"
+    "https://www.nsf.gov/news/machine-learning-identifies-mammal-species-potential-spread",
+    "https://www.nsf.gov/funding/opportunities/cybersees-cyber-innovation-sustainability-science-engineering/504829/nsf13-500",
+    "https://www.nsf.gov/policies/intellectual-property",
+    "https://www.nsf.gov/funding/opportunities/frr-foundational-research-robotics/505784/updates/105402",
+    "https://www.nsf.gov/funding/opportunities/cedar-coupling-energetics-dynamics-atmospheric-regions/5503/nsf05-554",
+    "https://www.nsf.gov/focus-areas/energy",
+    "https://www.nsf.gov/funding/opportunities/ncs-integrative-strategies-understanding-neural-cognitive/505132/nsf16-508",
+    "https://www.nsf.gov/events/dms-virtual-office-hours-18/2021-09-16"
    ]
   },
   "VS-a0bdbdf6": {
@@ -46,7 +40,7 @@
    "wcag": "1.3.1",
    "severity": "Serious",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -54,36 +48,19 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 29,
+   "weeksSeen": 8,
+   "lastPagesAffected": 7,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
-    "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
-    "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation",
-    "https://www.nsf.gov/funding/information/dcl-2019-social-behavioral-economic-sbe-repositioning",
-    "https://www.nsf.gov/funding/opportunities/international-opportunities-scientists-engineers/5245/nsf03-559/solicitation",
-    "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504/solicitation",
-    "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation",
-    "https://www.nsf.gov/funding/opportunities/ctgc-cultural-transformation-geoscience-community/506003/nsf22-562/solicitation",
-    "https://www.nsf.gov/funding/opportunities/mip-materials-innovation-platforms/505133/nsf19-526/solicitation",
-    "https://www.nsf.gov/funding/opportunities/nsf-dfg-lead-agency-opportunity-chemistry-chemical-process/nsf21-626/solicitation",
-    "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation",
-    "https://www.nsf.gov/funding/opportunities/hegs-ddri-human-environment-geographical-sciences-program-doctoral/503621/nsf12-570/solicitation",
-    "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
-    "https://www.nsf.gov/funding/opportunities/muses-materials-use-science-engineering-society/13654/nsf06-518/solicitation",
-    "https://www.nsf.gov/events/dms-virtual-office-hours-2",
-    "https://www.nsf.gov/funding/opportunities/cpa-foundations-computing-processes-artifacts/500027/nsf07-587/solicitation",
-    "https://www.nsf.gov/funding/opportunities/ba-sr-biological-anthropology-program-senior-research-awards/nsf23-503/solicitation",
-    "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/nsf21-505/solicitation",
-    "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation",
-    "https://www.nsf.gov/funding/opportunities/extreems-qed-expeditions-training-research-education-mathematics/504765/nsf12-606/solicitation",
-    "https://www.nsf.gov/funding/opportunities/mrsec-materials-research-science-engineering-centers/nsf16-545/solicitation",
-    "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation",
-    "https://www.nsf.gov/funding/opportunities/dcl-research-experience-teachers-ret-funding-opportunity/nsf18-089",
-    "https://www.nsf.gov/funding/opportunities/nrdz-spectrum-innovation-initiative-national-radio-dynamic-zones/505788/nsf20-557/solicitation",
-    "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf15-118"
+    "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028",
+    "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf14-094",
+    "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation",
+    "https://www.nsf.gov/funding/opportunities/earthscope/501035/nsf17-577/solicitation",
+    "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf18-597/solicitation",
+    "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf17-513/solicitation",
+    "https://www.nsf.gov/funding/opportunities/dcf-discovery-corps-fellowships/6676/nsf04-591/solicitation"
    ]
   },
   "VS-6175596b": {
@@ -93,7 +70,7 @@
    "wcag": "1.3.1",
    "severity": "Serious",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -101,19 +78,14 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 8,
+   "weeksSeen": 8,
+   "lastPagesAffected": 2,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
-    "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation",
-    "https://www.nsf.gov/funding/opportunities/cpa-foundations-computing-processes-artifacts/500027/nsf07-587/solicitation",
-    "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation",
-    "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation",
-    "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf15-118",
-    "https://www.nsf.gov/funding/opportunities/aaw-antarctic-artists-writers-program/503518/nsf11-549/solicitation",
-    "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-phase-i/504962/nsf13-598/solicitation"
+    "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf14-094",
+    "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
    ]
   },
   "VS-d6097011": {
@@ -145,7 +117,8 @@
     "https://www.nsf.gov/funding/opportunities/ba-sr-biological-anthropology-program-senior-research-awards/nsf23-503/solicitation",
     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf09-512/solicitation",
     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf15-540/solicitation"
-   ]
+   ],
+   "_coverageLost": true
   },
   "VS-e9fe47ac": {
    "engine": "axe-core",
@@ -154,7 +127,7 @@
    "wcag": "2.4.4",
    "severity": "Serious",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -162,16 +135,14 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 5,
+   "weeksSeen": 8,
+   "lastPagesAffected": 2,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/initiatives/ige/updates/pioneering-future-cultivating-stem-leaders-environmental",
-    "https://www.nsf.gov/funding/opportunities/ca-ddrig-cultural-anthropology-program-doctoral-dissertation-research/505057/updates",
-    "https://www.nsf.gov/geo/opp/arctic/iarpc/arc_res_pol_act.jsp",
-    "https://www.nsf.gov/funding/opportunities/iucrc-industry-university-cooperative-research-centers-program/5501/updates",
-    "https://www.nsf.gov/funding/opportunities/national-artificial-intelligence-research-institutes"
+    "https://www.nsf.gov/events/webinar-introduction-new-nsf-engines-funding-opportunity/2024-04-25",
+    "https://www.nsf.gov/events/dms-virtual-office-hours-18/2021-09-16"
    ]
   },
   "VS-646b1e0b": {
@@ -181,7 +152,7 @@
    "wcag": "1.4.6",
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -189,36 +160,37 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 188,
+   "weeksSeen": 8,
+   "lastPagesAffected": 65,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/initiatives/tech-accelerators/entrepreneurial-services",
-    "https://www.nsf.gov/funding/opportunities/dcl-doe-water-power-technologies-office-nsf-engineering-research/nsf23-119",
-    "https://www.nsf.gov/funding/opportunities/dcl-mps-lsamp-bridge-doctorate-bd-phase-iii-lsamp-alliances/nsf04-038",
-    "https://www.nsf.gov/funding/opportunities/civic-civic-innovation-challenge/505728/nsf20-562",
-    "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
-    "https://www.nsf.gov/events/mcb-virtual-office-hour-mid-career-advancement",
-    "https://www.nsf.gov/funding/opportunities/itest-innovative-technology-experiences-students-teachers",
-    "https://www.nsf.gov/events/introduction-nsf-regional-innovation-engines-program/2022-05-17",
-    "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf07-543",
-    "https://www.nsf.gov/events/national-science-board-awards-facilities-af-teleconference-18/2024-02-22",
-    "https://www.nsf.gov/funding/opportunities/dcl-incorporating-human-behavior-epidemiological-models-ihbem/nsf22-054",
-    "https://www.nsf.gov/reports/inventory/national-science-foundation-fy-2010-service-contract",
-    "https://www.nsf.gov/events/boosting-research-ideas-transformative-equitable-advances-0",
-    "https://www.nsf.gov/news/reintroducing-bison-grasslands-increases-plant-diversity",
-    "https://www.nsf.gov/geo/opp/updates/funding-opportunity-facilitator-polar-science-technology",
-    "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
-    "https://www.nsf.gov/events/big-nsf-chapter-honors-national-stem-day/2022-11-08",
-    "https://www.nsf.gov/funding/opportunities/international-opportunities-scientists-engineers/5245/nsf03-559/solicitation",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/jionghua-judy-jin",
-    "https://www.nsf.gov/funding/opportunities/dises-dynamics-integrated-socio-environmental-systems/13681/nsf06-587",
-    "https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs/nsf12-589",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/bert-w-omalley",
-    "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504/solicitation",
-    "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120",
-    "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation"
+    "https://www.nsf.gov/funding/opportunities/sbir-small-business-innovation-research-program-phase-i/504762/nsf12-548",
+    "https://www.nsf.gov/events/crest-prp-informational-webinar-march-10-2023/2023-03-10",
+    "https://www.nsf.gov/funding/opportunities/sttr-phase-ii-small-business-technology-transfer-program-phase-ii/505775/nsf20-546",
+    "https://www.nsf.gov/events/convergence-accelerator-expo-2021/2021-07-28",
+    "https://www.nsf.gov/reports/performance/semiannual-report-congress-september-1995",
+    "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation",
+    "https://www.nsf.gov/news/milestone-novel-atomic-clock",
+    "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf10-534",
+    "https://www.nsf.gov/news/machine-learning-identifies-mammal-species-potential-spread",
+    "https://www.nsf.gov/funding/opportunities/mps-ascend-mathematical-physical-sciences-ascending-postdoctoral/505879/nsf23-501/solicitation",
+    "https://www.nsf.gov/funding/opportunities/tcup-tribal-colleges-universities-program/nsf14-572",
+    "https://www.nsf.gov/funding/opportunities/dcl-national-artificial-intelligence-research-resource-nairr/nsf24-093",
+    "https://www.nsf.gov/funding/opportunities/cybersees-cyber-innovation-sustainability-science-engineering/504829/nsf13-500",
+    "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028",
+    "https://www.nsf.gov/funding/opportunities/dcl-information-gulf-oil-spill-mri-rapid-submission/nsf10-064",
+    "https://www.nsf.gov/reports/statistics/national-survey-college-graduates-2021",
+    "https://www.nsf.gov/funding/opportunities/cmp-condensed-matter-physics/5666/pd03-1710",
+    "https://www.nsf.gov/events/national-science-board-nsb-nsf-commission-merit-review-mrx-0",
+    "https://www.nsf.gov/policies/pappg/23-1/ch-2-exhibit-3",
+    "https://www.nsf.gov/events/national-robotics-initiative-30-nri-30-office-hours/2022-02-15",
+    "https://www.nsf.gov/funding/opportunities/mathematical-sciences-innovations-interface-computer/9673/nsf07-534",
+    "https://www.nsf.gov/awards/terms-conditions",
+    "https://www.nsf.gov/events/crest-prp-webinar-potential-pis",
+    "https://www.nsf.gov/funding/initiatives/i-corps/ecovia-renewables",
+    "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
    ]
   },
   "VS-2208081b": {
@@ -228,7 +200,7 @@
    "wcag": "1.4.8",
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -236,36 +208,37 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 188,
+   "weeksSeen": 8,
+   "lastPagesAffected": 65,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/initiatives/tech-accelerators/entrepreneurial-services",
-    "https://www.nsf.gov/funding/opportunities/dcl-doe-water-power-technologies-office-nsf-engineering-research/nsf23-119",
-    "https://www.nsf.gov/funding/opportunities/dcl-mps-lsamp-bridge-doctorate-bd-phase-iii-lsamp-alliances/nsf04-038",
-    "https://www.nsf.gov/funding/opportunities/civic-civic-innovation-challenge/505728/nsf20-562",
-    "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
-    "https://www.nsf.gov/events/mcb-virtual-office-hour-mid-career-advancement",
-    "https://www.nsf.gov/funding/opportunities/itest-innovative-technology-experiences-students-teachers",
-    "https://www.nsf.gov/events/introduction-nsf-regional-innovation-engines-program/2022-05-17",
-    "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf07-543",
-    "https://www.nsf.gov/events/national-science-board-awards-facilities-af-teleconference-18/2024-02-22",
-    "https://www.nsf.gov/funding/opportunities/dcl-incorporating-human-behavior-epidemiological-models-ihbem/nsf22-054",
-    "https://www.nsf.gov/reports/inventory/national-science-foundation-fy-2010-service-contract",
-    "https://www.nsf.gov/events/boosting-research-ideas-transformative-equitable-advances-0",
-    "https://www.nsf.gov/news/reintroducing-bison-grasslands-increases-plant-diversity",
-    "https://www.nsf.gov/geo/opp/updates/funding-opportunity-facilitator-polar-science-technology",
-    "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
-    "https://www.nsf.gov/events/big-nsf-chapter-honors-national-stem-day/2022-11-08",
-    "https://www.nsf.gov/funding/opportunities/international-opportunities-scientists-engineers/5245/nsf03-559/solicitation",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/jionghua-judy-jin",
-    "https://www.nsf.gov/funding/opportunities/dises-dynamics-integrated-socio-environmental-systems/13681/nsf06-587",
-    "https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs/nsf12-589",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/bert-w-omalley",
-    "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504/solicitation",
-    "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120",
-    "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation"
+    "https://www.nsf.gov/funding/opportunities/sbir-small-business-innovation-research-program-phase-i/504762/nsf12-548",
+    "https://www.nsf.gov/events/crest-prp-informational-webinar-march-10-2023/2023-03-10",
+    "https://www.nsf.gov/funding/opportunities/sttr-phase-ii-small-business-technology-transfer-program-phase-ii/505775/nsf20-546",
+    "https://www.nsf.gov/events/convergence-accelerator-expo-2021/2021-07-28",
+    "https://www.nsf.gov/reports/performance/semiannual-report-congress-september-1995",
+    "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation",
+    "https://www.nsf.gov/news/milestone-novel-atomic-clock",
+    "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf10-534",
+    "https://www.nsf.gov/news/machine-learning-identifies-mammal-species-potential-spread",
+    "https://www.nsf.gov/funding/opportunities/mps-ascend-mathematical-physical-sciences-ascending-postdoctoral/505879/nsf23-501/solicitation",
+    "https://www.nsf.gov/funding/opportunities/tcup-tribal-colleges-universities-program/nsf14-572",
+    "https://www.nsf.gov/funding/opportunities/dcl-national-artificial-intelligence-research-resource-nairr/nsf24-093",
+    "https://www.nsf.gov/funding/opportunities/cybersees-cyber-innovation-sustainability-science-engineering/504829/nsf13-500",
+    "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028",
+    "https://www.nsf.gov/funding/opportunities/dcl-information-gulf-oil-spill-mri-rapid-submission/nsf10-064",
+    "https://www.nsf.gov/reports/statistics/national-survey-college-graduates-2021",
+    "https://www.nsf.gov/funding/opportunities/cmp-condensed-matter-physics/5666/pd03-1710",
+    "https://www.nsf.gov/events/national-science-board-nsb-nsf-commission-merit-review-mrx-0",
+    "https://www.nsf.gov/policies/pappg/23-1/ch-2-exhibit-3",
+    "https://www.nsf.gov/events/national-robotics-initiative-30-nri-30-office-hours/2022-02-15",
+    "https://www.nsf.gov/funding/opportunities/mathematical-sciences-innovations-interface-computer/9673/nsf07-534",
+    "https://www.nsf.gov/awards/terms-conditions",
+    "https://www.nsf.gov/events/crest-prp-webinar-potential-pis",
+    "https://www.nsf.gov/funding/initiatives/i-corps/ecovia-renewables",
+    "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
    ]
   },
   "VS-cb53cc4d": {
@@ -275,7 +248,7 @@
    "wcag": "2.5.5",
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -283,36 +256,37 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 188,
+   "weeksSeen": 8,
+   "lastPagesAffected": 65,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/initiatives/tech-accelerators/entrepreneurial-services",
-    "https://www.nsf.gov/funding/opportunities/dcl-doe-water-power-technologies-office-nsf-engineering-research/nsf23-119",
-    "https://www.nsf.gov/funding/opportunities/dcl-mps-lsamp-bridge-doctorate-bd-phase-iii-lsamp-alliances/nsf04-038",
-    "https://www.nsf.gov/funding/opportunities/civic-civic-innovation-challenge/505728/nsf20-562",
-    "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
-    "https://www.nsf.gov/events/mcb-virtual-office-hour-mid-career-advancement",
-    "https://www.nsf.gov/funding/opportunities/itest-innovative-technology-experiences-students-teachers",
-    "https://www.nsf.gov/events/introduction-nsf-regional-innovation-engines-program/2022-05-17",
-    "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf07-543",
-    "https://www.nsf.gov/events/national-science-board-awards-facilities-af-teleconference-18/2024-02-22",
-    "https://www.nsf.gov/funding/opportunities/dcl-incorporating-human-behavior-epidemiological-models-ihbem/nsf22-054",
-    "https://www.nsf.gov/reports/inventory/national-science-foundation-fy-2010-service-contract",
-    "https://www.nsf.gov/events/boosting-research-ideas-transformative-equitable-advances-0",
-    "https://www.nsf.gov/news/reintroducing-bison-grasslands-increases-plant-diversity",
-    "https://www.nsf.gov/geo/opp/updates/funding-opportunity-facilitator-polar-science-technology",
-    "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
-    "https://www.nsf.gov/events/big-nsf-chapter-honors-national-stem-day/2022-11-08",
-    "https://www.nsf.gov/funding/opportunities/international-opportunities-scientists-engineers/5245/nsf03-559/solicitation",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/jionghua-judy-jin",
-    "https://www.nsf.gov/funding/opportunities/dises-dynamics-integrated-socio-environmental-systems/13681/nsf06-587",
-    "https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs/nsf12-589",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/bert-w-omalley",
-    "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504/solicitation",
-    "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120",
-    "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation"
+    "https://www.nsf.gov/funding/opportunities/sbir-small-business-innovation-research-program-phase-i/504762/nsf12-548",
+    "https://www.nsf.gov/events/crest-prp-informational-webinar-march-10-2023/2023-03-10",
+    "https://www.nsf.gov/funding/opportunities/sttr-phase-ii-small-business-technology-transfer-program-phase-ii/505775/nsf20-546",
+    "https://www.nsf.gov/events/convergence-accelerator-expo-2021/2021-07-28",
+    "https://www.nsf.gov/reports/performance/semiannual-report-congress-september-1995",
+    "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation",
+    "https://www.nsf.gov/news/milestone-novel-atomic-clock",
+    "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf10-534",
+    "https://www.nsf.gov/news/machine-learning-identifies-mammal-species-potential-spread",
+    "https://www.nsf.gov/funding/opportunities/mps-ascend-mathematical-physical-sciences-ascending-postdoctoral/505879/nsf23-501/solicitation",
+    "https://www.nsf.gov/funding/opportunities/tcup-tribal-colleges-universities-program/nsf14-572",
+    "https://www.nsf.gov/funding/opportunities/dcl-national-artificial-intelligence-research-resource-nairr/nsf24-093",
+    "https://www.nsf.gov/funding/opportunities/cybersees-cyber-innovation-sustainability-science-engineering/504829/nsf13-500",
+    "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028",
+    "https://www.nsf.gov/funding/opportunities/dcl-information-gulf-oil-spill-mri-rapid-submission/nsf10-064",
+    "https://www.nsf.gov/reports/statistics/national-survey-college-graduates-2021",
+    "https://www.nsf.gov/funding/opportunities/cmp-condensed-matter-physics/5666/pd03-1710",
+    "https://www.nsf.gov/events/national-science-board-nsb-nsf-commission-merit-review-mrx-0",
+    "https://www.nsf.gov/policies/pappg/23-1/ch-2-exhibit-3",
+    "https://www.nsf.gov/events/national-robotics-initiative-30-nri-30-office-hours/2022-02-15",
+    "https://www.nsf.gov/funding/opportunities/mathematical-sciences-innovations-interface-computer/9673/nsf07-534",
+    "https://www.nsf.gov/awards/terms-conditions",
+    "https://www.nsf.gov/events/crest-prp-webinar-potential-pis",
+    "https://www.nsf.gov/funding/initiatives/i-corps/ecovia-renewables",
+    "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
    ]
   },
   "VS-f18df681": {
@@ -322,7 +296,7 @@
    "wcag": null,
    "severity": "Serious",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -330,36 +304,37 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 409,
+   "weeksSeen": 8,
+   "lastPagesAffected": 137,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-super-intelligence-si",
-    "https://www.nsf.gov/funding/initiatives/tech-accelerators/entrepreneurial-services",
-    "https://www.nsf.gov/funding/opportunities/dcl-doe-water-power-technologies-office-nsf-engineering-research/nsf23-119",
-    "https://www.nsf.gov/funding/opportunities/dcl-mps-lsamp-bridge-doctorate-bd-phase-iii-lsamp-alliances/nsf04-038",
-    "https://www.nsf.gov/funding/opportunities/civic-civic-innovation-challenge/505728/nsf20-562",
-    "https://www.nsf.gov/events/nsf-eddie-bernice-johnson-includes-initiative-office-hours",
-    "https://www.nsf.gov/events/towards-national-secure-data-service-nsds/2024-11-14",
-    "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
-    "https://www.nsf.gov/events/mcb-virtual-office-hour-mid-career-advancement",
-    "https://www.nsf.gov/funding/opportunities/itest-innovative-technology-experiences-students-teachers",
-    "https://www.nsf.gov/funding/opportunities/dcl-ocean-sciences/nsf03-056",
-    "https://www.nsf.gov/events/introduction-nsf-regional-innovation-engines-program/2022-05-17",
-    "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf07-543",
-    "https://www.nsf.gov/events/national-science-board-awards-facilities-af-teleconference-18/2024-02-22",
-    "https://www.nsf.gov/funding/opportunities/dcl-incorporating-human-behavior-epidemiological-models-ihbem/nsf22-054",
-    "https://www.nsf.gov/reports/statistics/doctorate-recipients-us-universities-2019",
-    "https://www.nsf.gov/reports/inventory/national-science-foundation-fy-2010-service-contract",
-    "https://www.nsf.gov/events/boosting-research-ideas-transformative-equitable-advances-0",
-    "https://www.nsf.gov/news/reintroducing-bison-grasslands-increases-plant-diversity",
-    "https://www.nsf.gov/geo/opp/updates/funding-opportunity-facilitator-polar-science-technology",
-    "https://www.nsf.gov/science-matters/nsf-supports-efforts-emphasize-ability-disability",
-    "https://www.nsf.gov/funding/opportunities/nm-nanomanufacturing/13347/pd17-1788",
-    "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
-    "https://www.nsf.gov/funding/opportunities/fmf-formal-mathematical-foundations/10182/nsf04-520/solicitation",
-    "https://www.nsf.gov/funding/information/dcl-2019-social-behavioral-economic-sbe-repositioning"
+    "https://www.nsf.gov/funding/opportunities/sbir-small-business-innovation-research-program-phase-i/504762/nsf12-548",
+    "https://www.nsf.gov/policies/document/small-business-innovation-research-sbir-phase-ii-grant-0",
+    "https://www.nsf.gov/events/crest-prp-informational-webinar-march-10-2023/2023-03-10",
+    "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf07-500",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/malcolm-a-maciver",
+    "https://www.nsf.gov/od/opp/updates/new-acting-head-antarctic-sciences-section",
+    "https://www.nsf.gov/policies/document/nsf-privacy-impact-assessment-financial-accounting-system/piafas0209",
+    "https://www.nsf.gov/funding/opportunities/rii-track-1-epscor-research-infrastructure-improvement-program-track-1/503429/nsf22-599",
+    "https://www.nsf.gov/funding/opportunities/sttr-phase-ii-small-business-technology-transfer-program-phase-ii/505775/nsf20-546",
+    "https://www.nsf.gov/events/growing-convergence-research-office-hours/2024-03-19",
+    "https://www.nsf.gov/events/convergence-accelerator-expo-2021/2021-07-28",
+    "https://www.nsf.gov/reports/performance/semiannual-report-congress-september-1995",
+    "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation",
+    "https://www.nsf.gov/funding/opportunities/igert-integrative-graduate-education-research-traineeship-program/12759/nsf05-517",
+    "https://www.nsf.gov/news/milestone-novel-atomic-clock",
+    "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf10-534",
+    "https://www.nsf.gov/news/machine-learning-identifies-mammal-species-potential-spread",
+    "https://www.nsf.gov/funding/opportunities/hsi-program-improving-undergraduate-stem-education-hispanic-serving/505512/nsf20-599",
+    "https://www.nsf.gov/funding/opportunities/mps-ascend-mathematical-physical-sciences-ascending-postdoctoral/505879/nsf23-501/solicitation",
+    "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience/nsf04-514",
+    "https://www.nsf.gov/reports/performance/annual-report-1969",
+    "https://www.nsf.gov/events/geo-distinguished-lecture-ariel-waldman/2020-10-16",
+    "https://www.nsf.gov/funding/opportunities/tcup-tribal-colleges-universities-program/nsf14-572",
+    "https://www.nsf.gov/funding/opportunities/dcl-national-artificial-intelligence-research-resource-nairr/nsf24-093",
+    "https://www.nsf.gov/science-matters/nsf-101-high-school-students-undergraduate-post"
    ]
   },
   "VS-c18be945": {
@@ -369,7 +344,7 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -377,36 +352,37 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 188,
+   "weeksSeen": 8,
+   "lastPagesAffected": 65,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/initiatives/tech-accelerators/entrepreneurial-services",
-    "https://www.nsf.gov/funding/opportunities/dcl-doe-water-power-technologies-office-nsf-engineering-research/nsf23-119",
-    "https://www.nsf.gov/funding/opportunities/dcl-mps-lsamp-bridge-doctorate-bd-phase-iii-lsamp-alliances/nsf04-038",
-    "https://www.nsf.gov/funding/opportunities/civic-civic-innovation-challenge/505728/nsf20-562",
-    "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
-    "https://www.nsf.gov/events/mcb-virtual-office-hour-mid-career-advancement",
-    "https://www.nsf.gov/funding/opportunities/itest-innovative-technology-experiences-students-teachers",
-    "https://www.nsf.gov/events/introduction-nsf-regional-innovation-engines-program/2022-05-17",
-    "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf07-543",
-    "https://www.nsf.gov/events/national-science-board-awards-facilities-af-teleconference-18/2024-02-22",
-    "https://www.nsf.gov/funding/opportunities/dcl-incorporating-human-behavior-epidemiological-models-ihbem/nsf22-054",
-    "https://www.nsf.gov/reports/inventory/national-science-foundation-fy-2010-service-contract",
-    "https://www.nsf.gov/events/boosting-research-ideas-transformative-equitable-advances-0",
-    "https://www.nsf.gov/news/reintroducing-bison-grasslands-increases-plant-diversity",
-    "https://www.nsf.gov/geo/opp/updates/funding-opportunity-facilitator-polar-science-technology",
-    "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
-    "https://www.nsf.gov/events/big-nsf-chapter-honors-national-stem-day/2022-11-08",
-    "https://www.nsf.gov/funding/opportunities/international-opportunities-scientists-engineers/5245/nsf03-559/solicitation",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/jionghua-judy-jin",
-    "https://www.nsf.gov/funding/opportunities/dises-dynamics-integrated-socio-environmental-systems/13681/nsf06-587",
-    "https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs/nsf12-589",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/bert-w-omalley",
-    "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504/solicitation",
-    "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120",
-    "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation"
+    "https://www.nsf.gov/funding/opportunities/sbir-small-business-innovation-research-program-phase-i/504762/nsf12-548",
+    "https://www.nsf.gov/events/crest-prp-informational-webinar-march-10-2023/2023-03-10",
+    "https://www.nsf.gov/funding/opportunities/sttr-phase-ii-small-business-technology-transfer-program-phase-ii/505775/nsf20-546",
+    "https://www.nsf.gov/events/convergence-accelerator-expo-2021/2021-07-28",
+    "https://www.nsf.gov/reports/performance/semiannual-report-congress-september-1995",
+    "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation",
+    "https://www.nsf.gov/news/milestone-novel-atomic-clock",
+    "https://www.nsf.gov/funding/opportunities/chs-chemistry-materials-research-cultural-heritage-science/503478/nsf10-534",
+    "https://www.nsf.gov/news/machine-learning-identifies-mammal-species-potential-spread",
+    "https://www.nsf.gov/funding/opportunities/mps-ascend-mathematical-physical-sciences-ascending-postdoctoral/505879/nsf23-501/solicitation",
+    "https://www.nsf.gov/funding/opportunities/tcup-tribal-colleges-universities-program/nsf14-572",
+    "https://www.nsf.gov/funding/opportunities/dcl-national-artificial-intelligence-research-resource-nairr/nsf24-093",
+    "https://www.nsf.gov/funding/opportunities/cybersees-cyber-innovation-sustainability-science-engineering/504829/nsf13-500",
+    "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028",
+    "https://www.nsf.gov/funding/opportunities/dcl-information-gulf-oil-spill-mri-rapid-submission/nsf10-064",
+    "https://www.nsf.gov/reports/statistics/national-survey-college-graduates-2021",
+    "https://www.nsf.gov/funding/opportunities/cmp-condensed-matter-physics/5666/pd03-1710",
+    "https://www.nsf.gov/events/national-science-board-nsb-nsf-commission-merit-review-mrx-0",
+    "https://www.nsf.gov/policies/pappg/23-1/ch-2-exhibit-3",
+    "https://www.nsf.gov/events/national-robotics-initiative-30-nri-30-office-hours/2022-02-15",
+    "https://www.nsf.gov/funding/opportunities/mathematical-sciences-innovations-interface-computer/9673/nsf07-534",
+    "https://www.nsf.gov/awards/terms-conditions",
+    "https://www.nsf.gov/events/crest-prp-webinar-potential-pis",
+    "https://www.nsf.gov/funding/initiatives/i-corps/ecovia-renewables",
+    "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation"
    ]
   },
   "VS-7118fead": {
@@ -416,7 +392,7 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -424,36 +400,32 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 58,
+   "weeksSeen": 8,
+   "lastPagesAffected": 20,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/opportunities/dcl-doe-water-power-technologies-office-nsf-engineering-research/nsf23-119",
-    "https://www.nsf.gov/funding/opportunities/dcl-mps-lsamp-bridge-doctorate-bd-phase-iii-lsamp-alliances/nsf04-038",
-    "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
-    "https://www.nsf.gov/funding/opportunities/dcl-incorporating-human-behavior-epidemiological-models-ihbem/nsf22-054",
-    "https://www.nsf.gov/news/reintroducing-bison-grasslands-increases-plant-diversity",
-    "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
-    "https://www.nsf.gov/funding/opportunities/international-opportunities-scientists-engineers/5245/nsf03-559/solicitation",
-    "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504/solicitation",
-    "https://www.nsf.gov/funding/opportunities/dcl-provision-marine-seismic-capabilities-us-research-community/nsf16-120",
-    "https://www.nsf.gov/funding/opportunities/petaapps-accelerating-discovery-science-engineering-through-petascale/501015/nsf08-592/solicitation",
-    "https://www.nsf.gov/news/nsf-joins-uspto-council-inclusive-innovation",
-    "https://www.nsf.gov/funding/opportunities/dcl-geo-empowering-broader-academic-capacity-education-geo",
-    "https://www.nsf.gov/news/historic-records-provide-new-insight",
-    "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf18-543/solicitation",
-    "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-program-phase-i/505233/nsf21-562/solicitation",
-    "https://www.nsf.gov/funding/opportunities/ehr-core-research-production-engineering-education-research/505647/nsf19-557/solicitation",
-    "https://www.nsf.gov/news/when-lightning-strikes-check-wind-turbines",
-    "https://www.nsf.gov/funding/opportunities/drrg-disaster-resilience-research-grants/505790/updates/105882",
-    "https://www.nsf.gov/funding/opportunities/hegs-ddri-human-environment-geographical-sciences-program-doctoral/503621/nsf12-570/solicitation",
-    "https://www.nsf.gov/news/recent-changes-antarctic-sea-ice-are-unique-early-20th",
-    "https://www.nsf.gov/funding/opportunities/recode-reproducible-cells-organoids-directed-differentiation/505776/updates/94762",
-    "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
-    "https://www.nsf.gov/funding/information/dcl-request-information-mid-scale-research-infrastructure/nsf18-013",
-    "https://www.nsf.gov/funding/opportunities/t-ap-trans-atlantic-platform/updates/96359",
-    "https://www.nsf.gov/funding/opportunities/msprf-mathematical-sciences-postdoctoral-research-fellowships/updates/115702"
+    "https://www.nsf.gov/funding/opportunities/gem-geospace-environment-modeling/5506/nsf10-510/solicitation",
+    "https://www.nsf.gov/news/milestone-novel-atomic-clock",
+    "https://www.nsf.gov/news/machine-learning-identifies-mammal-species-potential-spread",
+    "https://www.nsf.gov/funding/opportunities/mps-ascend-mathematical-physical-sciences-ascending-postdoctoral/505879/nsf23-501/solicitation",
+    "https://www.nsf.gov/funding/opportunities/dcl-national-artificial-intelligence-research-resource-nairr/nsf24-093",
+    "https://www.nsf.gov/funding/opportunities/dcl-nsf-special-guidelines-submitting-collaborative-proposals/nsf19-028",
+    "https://www.nsf.gov/funding/opportunities/dcl-information-gulf-oil-spill-mri-rapid-submission/nsf10-064",
+    "https://www.nsf.gov/awards/terms-conditions",
+    "https://www.nsf.gov/funding/opportunities/pfibic-partnerships-innovation-building-innovation-capacity/504708/nsf12-578/solicitation",
+    "https://www.nsf.gov/funding/opportunities/mmc-wou-multi-messenger-coordination-windows-universe/506254/nsf24-542/solicitation",
+    "https://www.nsf.gov/funding/opportunities/national-stem-teacher-corps-pilot-program/506304/nsf24-577/solicitation",
+    "https://www.nsf.gov/news/extreme-weather-research-shows-household-income-impacts",
+    "https://www.nsf.gov/funding/opportunities/dcl-united-states-united-kingdom-clean-water-collaboration/nsf13-082",
+    "https://www.nsf.gov/funding/opportunities/frr-foundational-research-robotics/505784/updates/105402",
+    "https://www.nsf.gov/funding/opportunities/earthscope/501035/nsf17-577/solicitation",
+    "https://www.nsf.gov/news/physics-disaster-how-mudslides-move",
+    "https://www.nsf.gov/funding/opportunities/bcc-ehr-building-community-capacity-data-intensive-research/505161/nsf17-532/solicitation",
+    "https://www.nsf.gov/news/dna-repair-scheme-gets-closer-look-cancer-therapy",
+    "https://www.nsf.gov/funding/opportunities/ecrcore-edu-core-research/updates/94844",
+    "https://www.nsf.gov/funding/opportunities/nsf-includes-planning-grants/505679/updates/94707"
    ]
   },
   "VS-d25f622d": {
@@ -463,7 +435,7 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -471,36 +443,24 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 36,
+   "weeksSeen": 8,
+   "lastPagesAffected": 12,
    "lastAffectedPages": [
-    "https://www.nsf.gov/science-matters/nsf-supports-efforts-emphasize-ability-disability",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/jionghua-judy-jin",
-    "https://www.nsf.gov/tip/updates/upcoming-webinar-developing-evaluation-plans-nsf-engines",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/bert-w-omalley",
-    "https://www.nsf.gov/about/contact-us",
-    "https://www.nsf.gov/funding/initiatives/ige/updates/pioneering-future-cultivating-stem-leaders-environmental",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/richard-n-zare",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/rahul-mangharam",
-    "https://www.nsf.gov/tip/updates/accelerating-disruptive-technologies-bolstering-us",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/chun-n-lau",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/daniel-r-gamelin",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/fay-ajzenberg-selove",
-    "https://www.nsf.gov/news/nsf-announces-new-initiative-launch-scale-new-generation",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/james-p-schmiedeler",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/john-b-goodenough",
-    "https://www.nsf.gov/science-matters/nsfstories-what-magic-school-bus-can-teach-us-about-science",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/melanie-m-wood",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/gary-s-becker",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/allen-j-bard",
-    "https://www.nsf.gov/policies/research-performance-progress-reports",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/david-allan-bromley",
-    "https://www.nsf.gov/science-matters/measuring-progress-gaps-us-skilled-technical-workforce",
-    "https://www.nsf.gov/science-matters/why-are-supercomputers-so-important-covid-19-research",
-    "https://www.nsf.gov/science-matters/nsf-year-discovery-innovation",
-    "https://www.nsf.gov/geo/opp/arctic/iarpc/arc_res_pol_act.jsp"
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/malcolm-a-maciver",
+    "https://www.nsf.gov/science-matters/nsf-101-high-school-students-undergraduate-post",
+    "https://www.nsf.gov/tip/updates/nsf-sbirsttr-teams-connect-investors-founders-technologists",
+    "https://www.nsf.gov/science-matters/moving-needle-lisa-d-cook-maximizing-us-innovation-through",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/sonia-altizer",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/wei-li",
+    "https://www.nsf.gov/tip/updates/nsf-announces-investment-roadmap-technology",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/benjamin-a-garcia",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/richard-b-gillespie",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/brenda-l-dingus",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/jimmy-de-la-torre",
+    "https://www.nsf.gov/science-matters/4-ways-science-helping-kids-lead-healthier-happier-lives"
    ]
   },
   "VS-f054f4a4": {
@@ -510,7 +470,7 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -518,27 +478,18 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 16,
+   "weeksSeen": 8,
+   "lastPagesAffected": 6,
    "lastAffectedPages": [
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/jionghua-judy-jin",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/bert-w-omalley",
-    "https://www.nsf.gov/about/contact-us",
-    "https://www.nsf.gov/funding/initiatives/ige/updates/pioneering-future-cultivating-stem-leaders-environmental",
-    "https://www.nsf.gov/news/nsf-announces-new-initiative-launch-scale-new-generation",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/james-p-schmiedeler",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/john-b-goodenough",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/melanie-m-wood",
-    "https://www.nsf.gov/policies/research-performance-progress-reports",
-    "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/david-allan-bromley",
-    "https://www.nsf.gov/science-matters/nsf-year-discovery-innovation",
-    "https://www.nsf.gov/science-matters/digital-twins-beginning-deliver-real-world-benefits",
-    "https://www.nsf.gov/news/nsf-brite-fellows-explore-diverse-bold-engineering-research",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/eric-i-altman",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/yoky-matsuoka",
-    "https://www.nsf.gov/honorary-awards/pecase/recipients/antonius-dieker"
+    "https://www.nsf.gov/science-matters/moving-needle-lisa-d-cook-maximizing-us-innovation-through",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/sonia-altizer",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/wei-li",
+    "https://www.nsf.gov/tip/updates/nsf-announces-investment-roadmap-technology",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/brenda-l-dingus",
+    "https://www.nsf.gov/honorary-awards/pecase/recipients/jimmy-de-la-torre"
    ]
   },
   "VS-2cd767ca": {
@@ -548,7 +499,7 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -556,36 +507,15 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 27,
+   "weeksSeen": 8,
+   "lastPagesAffected": 3,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/opportunities/civic-civic-innovation-challenge/505728/nsf20-562",
-    "https://www.nsf.gov/funding/opportunities/cci-i-centers-chemical-innovation-phase-i/9186/nsf09-503/solicitation",
-    "https://www.nsf.gov/funding/opportunities/itest-innovative-technology-experiences-students-teachers",
-    "https://www.nsf.gov/funding/opportunities/international-opportunities-scientists-engineers/5245/nsf03-559/solicitation",
-    "https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs/nsf12-589",
-    "https://www.nsf.gov/funding/opportunities/s-stem-nsf-scholarships-science-technology-engineering-mathematics/nsf24-511",
-    "https://www.nsf.gov/funding/opportunities/art-accelerating-research-translation/nsf23-558",
-    "https://www.nsf.gov/funding/opportunities/ear-pf-earth-sciences-postdoctoral-fellowships/503144/nsf13-548",
-    "https://www.nsf.gov/funding/opportunities/ear-pf-earth-sciences-postdoctoral-fellowships/503144/nsf22-625",
-    "https://www.nsf.gov/funding/opportunities/research-science-technology-enterprise-indicators-statistics/nsf02-165",
-    "https://www.nsf.gov/funding/information/faq-gen-4-engineering-research-centers-erc-solicitation-nsf",
-    "https://www.nsf.gov/events/nsf-growing-convergence-research-lecture-knowledge-systems/2026-10-29",
-    "https://www.nsf.gov/funding/opportunities/wcr-water-cycle-research/5536/nsf02-101",
-    "https://www.nsf.gov/funding/opportunities/nri-30-national-robotics-initiative-30-innovations-integration/503641/nsf17-518",
-    "https://www.nsf.gov/funding/opportunities/irfp-international-research-fellowship-program/5179/nsf02-149",
-    "https://www.nsf.gov/funding/opportunities/innovation-innovative-infrastructure-biological-research/nsf21-502",
-    "https://www.nsf.gov/funding/opportunities/environmental-engineering/505692/pd20-1440",
-    "https://www.nsf.gov/funding/opportunities/centers-innovation-community-engagement-solid-earth",
-    "https://www.nsf.gov/funding/opportunities/nsf-iss-transport-phenomena-research-international-space-station/505258/nsf24-501",
-    "https://www.nsf.gov/funding/opportunities/ba-ddrig-biological-anthropology-program-doctoral-dissertation/505067/nsf23-504",
-    "https://www.nsf.gov/funding/opportunities/pgrp-plant-genome-research-program/5338/nsf18-579",
-    "https://www.nsf.gov/funding/opportunities/oe-operations-engineering/505202/pd19-006y",
-    "https://www.nsf.gov/funding/opportunities/iusepfe-red-iuseprofessional-formation-engineers-revolutionizing/nsf15-607",
-    "https://www.nsf.gov/funding/opportunities/arctic-research-opportunities/5521/5766",
-    "https://www.nsf.gov/events/webinar-nsf-swiss-nsf-lead-agency-opportunity/2023-06-27"
+    "https://www.nsf.gov/funding/opportunities/eri-engineering-research-initiation/505888/nsf21-574",
+    "https://www.nsf.gov/funding/opportunities/research-survey-statistical-methodology/5325/5539",
+    "https://www.nsf.gov/funding/opportunities/ms-frg-mathematical-sciences-focused-research-groups/5671/nsf23-621"
    ]
   },
   "VS-d69fc059": {
@@ -616,21 +546,20 @@
    "wcag": "1.1.1",
    "severity": "Critical",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 6,
-   "lastPagesAffected": 3,
+   "weeksSeen": 7,
+   "lastPagesAffected": 1,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/opportunities/nsf-dfg-lead-agency-opportunity-chemistry-chemical-process/nsf21-626/solicitation",
-    "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
-    "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
+    "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf14-094"
    ]
   },
   "VS-3f067795": {
@@ -678,20 +607,20 @@
    "wcag": "2.4.4",
    "severity": "Moderate",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 5,
-   "lastPagesAffected": 3,
+   "weeksSeen": 6,
+   "lastPagesAffected": 2,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/initiatives/ige/updates/pioneering-future-cultivating-stem-leaders-environmental",
-    "https://www.nsf.gov/funding/opportunities/ca-ddrig-cultural-anthropology-program-doctoral-dissertation-research/505057/updates",
-    "https://www.nsf.gov/funding/opportunities/national-artificial-intelligence-research-institutes"
+    "https://www.nsf.gov/events/webinar-introduction-new-nsf-engines-funding-opportunity/2024-04-25",
+    "https://www.nsf.gov/events/dms-virtual-office-hours-18/2021-09-16"
    ]
   },
   "VS-be8d563e": {
@@ -701,19 +630,21 @@
    "wcag": "1.4.3",
    "severity": "Serious",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksSeen": 6,
-   "lastPagesAffected": 1,
+   "weeksSeen": 7,
+   "lastPagesAffected": 2,
    "lastAffectedPages": [
-    "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation"
+    "https://www.nsf.gov/funding/industry",
+    "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf17-513/solicitation"
    ]
   },
   "VS-8806389c": {
@@ -723,19 +654,19 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W50"
    ],
-   "weeksSeen": 4,
+   "weeksSeen": 5,
    "lastPagesAffected": 1,
    "lastAffectedPages": [
-    "https://www.nsf.gov/od/oia/ceose"
-   ],
-   "_coverageLost": true
+    "https://www.nsf.gov/funding/opportunities/edu-core-research-building-capacity-stem-education-research/505645/updates/96808"
+   ]
   },
   "VS-30db094d": {
    "engine": "axe-core",
@@ -839,7 +770,8 @@
     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf14-543/solicitation",
     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/nsf21-505/solicitation"
-   ]
+   ],
+   "_coverageLost": true
   },
   "VS-a24eaa8c": {
    "engine": "Siteimprove Alfa",
@@ -861,7 +793,8 @@
    "lastAffectedPages": [
     "https://www.nsf.gov/funding/opportunities/wsc-water-sustainability-climate/503452/nsf13-535/solicitation",
     "https://www.nsf.gov/funding/opportunities/del-documenting-endangered-languages/12816/nsf06-577/solicitation"
-   ]
+   ],
+   "_coverageLost": true
   },
   "VS-3c632d31": {
    "engine": "Siteimprove Alfa",
@@ -1166,7 +1099,8 @@
    "lastPagesAffected": 1,
    "lastAffectedPages": [
     "https://www.nsf.gov/author-tools/components/tabs"
-   ]
+   ],
+   "_coverageLost": true
   },
   "VS-3d3b2245": {
    "engine": "Siteimprove Alfa",
@@ -1321,7 +1255,8 @@
    "lastPagesAffected": 1,
    "lastAffectedPages": [
     "https://www.nsf.gov/geo/opp/arctic/iarpc/arc_res_pol_act.jsp"
-   ]
+   ],
+   "_coverageLost": true
   },
   "VS-424cced9": {
    "engine": "axe-core",
@@ -1396,7 +1331,8 @@
    "lastAffectedPages": [
     "https://www.nsf.gov/funding/opportunities/international-opportunities-scientists-engineers/5245/nsf03-559/solicitation"
    ],
-   "_coverageNew": true
+   "_coverageNew": true,
+   "_coverageLost": true
   },
   "VS-6c86a43a": {
    "engine": "axe-core",
@@ -1414,7 +1350,8 @@
    "lastAffectedPages": [
     "https://www.nsf.gov/geo/opp/arctic/iarpc/arc_res_pol_act.jsp"
    ],
-   "_coverageNew": true
+   "_coverageNew": true,
+   "_coverageLost": true
   },
   "VS-f2542d87": {
    "engine": "Siteimprove Alfa",
@@ -1432,7 +1369,8 @@
    "lastAffectedPages": [
     "https://www.nsf.gov/funding/opportunities/international-opportunities-scientists-engineers/5245/nsf03-559/solicitation"
    ],
-   "_coverageNew": true
+   "_coverageNew": true,
+   "_coverageLost": true
   }
  }
 }
