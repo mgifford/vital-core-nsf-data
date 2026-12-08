@@ -1,0 +1,533 @@
+{
+ "runId": "2026-12-08T15-47-03-513Z-6e543a",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T15:47:03.995Z",
+ "scanned": [
+  "d4a0f77a583681db",
+  "9cf18fd548f628e4",
+  "bd2e504bf8f558e3",
+  "b37fbe8dc66f456e",
+  "689868e203ea1d27",
+  "45754472386bac9d",
+  "484251eddff1d7c6",
+  "f51a72ed4a95c996",
+  "b07d174890a68a4b",
+  "9d23ed62276f5b23",
+  "9f6b79b96f8ebec6",
+  "94d68ad4d4fcf930",
+  "6d6e67f8d2365563",
+  "ebfded8a6a165936",
+  "fb12e91068931fe7",
+  "538a0a8fba72f8ad",
+  "ee77ac83b3e08ca4",
+  "84e76f72f8060fc3",
+  "217c21317c220757",
+  "06bb3201a7c5e530",
+  "cf48dd12eb195900"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 359,
+  "checked": 359,
+  "brokenCount": 53,
+  "broken": [
+   {
+    "url": "http://www.ofcm.gov/homepage/text/pubs.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nswp-research-support-national-space-weather-program/5575/nsf05-508/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/gepub?gpg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nswp-research-support-national-space-weather-program/5575/nsf05-508/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nswp-research-support-national-space-weather-program/5575/nsf05-508/solicitation",
+     "https://www.nsf.gov/funding/opportunities/swqu-next-generation-software-data-driven-models-space-weather/505758/nsf20-519/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nswp-research-support-national-space-weather-program/5575/nsf05-508/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation",
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf06-602/solicitation",
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?ods_key=nsf02190",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation",
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation",
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ehr.nsf.gov/esie/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ehr.nsf.gov/esr/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/servlet/A6QueryPgm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation",
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation",
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation",
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ehr.nsf.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?ods_key=nsf03522",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?ods_key=nsf02145",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/9853.html",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/10019.html",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://shop.ascd.org/ProductDisplay.cfm?ProductID=198199",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/10250.html",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/6005.html",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/9596.html",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.erc-assoc.org/nsf/engrg_paths/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/4962.html",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/9833.html",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/eec/Program_Areas/Education_Programs/education_programs.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/briefing-room/presidential-actions/2022/09/12/executive-order-on-advancing-biotechnology-and-biomanufacturing-innovation-for-a-sustainable-safe-and-secure-american-bioeconomy/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-funding-opportunities-engineering-research-biotechnology/nsf24-040"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/eec/coalitions.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/eec/intern.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-funding-opportunities-engineering-research-biotechnology/nsf24-040"
+    ]
+   },
+   {
+    "url": "https://petsprizechallenges.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/news/us-uk-launch-innovation-prize-challenges-privacy-enhancing"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf06-602/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/div/index.jsp?div=OISE",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf06-602/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2023/05/National-Artificial-Intelligence-Research-and-Development-Strategic-Plan-2023-Update.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/national-artificial-intelligence-research-institutes/nsf23-610/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nscai.gov/2021-final-report/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/national-artificial-intelligence-research-institutes/nsf23-610/solicitation"
+    ]
+   },
+   {
+    "url": "https://science.osti.gov/-/media/_/pdf/about/pcast/202006/PCAST_June_2020_Report.pdf?la=en&hash=019A4F17C79FDEE5005C51D3D6CAC81FB31E3ABC",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/national-artificial-intelligence-research-institutes/nsf23-610/solicitation"
+    ]
+   },
+   {
+    "url": "https://science.osti.gov/-/media/_/pdf/about/pcast/202012/PCAST---IOTFI-FINAL-Report.pdf?la=en&hash=0196EF02F8D3D49E1ACF221DA8E6B41F0D193F17",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/national-artificial-intelligence-research-institutes/nsf23-610/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.simonsfoundation.org/mathematics-physical-sciences/funding/request-for-applications/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/national-artificial-intelligence-research-institutes/nsf23-610/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2019/03/National-Space-Weather-Strategy-and-Action-Plan-2019.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/swqu-next-generation-software-data-driven-models-space-weather/505758/nsf20-519/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2019/11/National-Strategic-Computing-Initiative-Update-2019.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/swqu-next-generation-software-data-driven-models-space-weather/505758/nsf20-519/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nasa.gov/open/researchaccess/public-access-results",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/swqu-next-generation-software-data-driven-models-space-weather/505758/nsf20-519/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/swqu-next-generation-software-data-driven-models-space-weather/505758/nsf20-519/solicitation"
+    ]
+   },
+   {
+    "url": "http://cyrano.ece.wisc.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ari.vt.edu/workshop",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/profiles/site?method=rankingBySource&ds=herd",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-rise-centers-research-excellence-science-technology-research/nsf24-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2022/08/09/fact-",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-rise-centers-research-excellence-science-technology-research/nsf24-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/ostp/news-updates/2022/04/30/the-final-industries-of-the-future-report-to-congress/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-rise-centers-research-excellence-science-technology-research/nsf24-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.energy.gov/policy/energy-earthshots-initiative",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-rise-centers-research-excellence-science-technology-research/nsf24-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/edu/CREST.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-rise-centers-research-excellence-science-technology-research/nsf24-562/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ldeo.columbia.edu/CHRR/Roundtable",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/multidisciplinary-research-critical-infrastructure-related/5639/nsf03-518/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 13,
+  "plain-language": 11,
+  "resources": 21,
+  "images": 21,
+  "link-check": 21,
+  "standards": 11,
+  "third-party": 6,
+  "tech": 1,
+  "security": 3,
+  "lighthouse": 2,
+  "deprecated-html": 2,
+  "public-interest": 2,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T15:50:57.907Z"
+}
