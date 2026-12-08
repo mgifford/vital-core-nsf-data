@@ -1,0 +1,121 @@
+{
+ "runId": "2026-12-08T21-36-14-767Z-f66f6e",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T21:36:17.063Z",
+ "scanned": [
+  "97c83261c135c5ce",
+  "89e36f25cb83a970",
+  "b7c980f411081953",
+  "4612ab71a0d5063f",
+  "d65c49f0cef0554e",
+  "4071bdc178759fd1",
+  "79d7f2f6895f3691",
+  "daaa3a151c317116",
+  "e6a41ca7108e033a",
+  "74972000bbff3d69",
+  "9aa3526f57e0ab6e",
+  "5d03f3cdc89979a1",
+  "ce7214491da8285f",
+  "1aa5ae96adb7fbef",
+  "e6851a8b4124e5bb",
+  "c1fa5d27fe10fcdd",
+  "139a8bac799800d9",
+  "30a0bd1ab5b8186f",
+  "64b8f53d5d20fb29",
+  "2891b837f0c965c3",
+  "7516be285ca2c8ea",
+  "26905d461a71efd5",
+  "c528677d930d877c",
+  "2b3e18622e7c42d2",
+  "b0825ec71db2dbd5"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 128,
+  "checked": 128,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://medeciphersolutions.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/medecipher"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf22053",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/applicants"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 15,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "alfa": 11,
+  "third-party": 4,
+  "standards": 11,
+  "security": 3,
+  "tech": 3,
+  "deprecated-html": 3,
+  "public-interest": 3,
+  "lighthouse": 1,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T21:38:36.826Z"
+}
