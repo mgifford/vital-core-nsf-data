@@ -1,0 +1,92 @@
+{
+ "runId": "2026-12-08T19-28-59-598Z-94ea18",
+ "week": "2026-W50",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T19:29:00.618Z",
+ "scanned": [
+  "662f6d4953cd1c8a",
+  "ba7a25a80f4487a4"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 46,
+  "checked": 46,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.usaa.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms"
+    ]
+   },
+   {
+    "url": "https://bwac.arizona.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/broadband-wireless-access-and-applications-center"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 2,
+  "plain-language": 1,
+  "resources": 2,
+  "images": 2,
+  "standards": 2,
+  "link-check": 2,
+  "alfa": 1,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 2,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T19:29:31.830Z"
+}
