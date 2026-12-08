@@ -1,0 +1,120 @@
+{
+ "runId": "2026-12-08T14-17-56-913Z-bb9d20",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T14:17:59.461Z",
+ "scanned": [
+  "fac768d53130f8d4",
+  "364d7c36a6680cd5",
+  "6f34c1d2cc5dfe08",
+  "65538b78715222d9",
+  "a7c7793e4d649457",
+  "6ddee9d1a88cef78",
+  "cd4015458a64e550",
+  "314b179376e848a0",
+  "536dbb3d9d936691",
+  "5d0027ef1723f757",
+  "59a4e51340ef5240",
+  "8f52a7811ae87f7d",
+  "d8651b69c99af8d8",
+  "5fd755f78abcf866",
+  "dda9d6672c0cd349",
+  "6994a2e1239509b4",
+  "2dd3e5a7b0953896",
+  "ed72a9e53f6b4825",
+  "7667f841404c7f0b",
+  "03c4a9b66845895b",
+  "7c6add6a8d38893e",
+  "d8086b73b9583ced",
+  "49ce622d68e72c0c",
+  "a78b36bfe9317695",
+  "99f6588fd0d42626"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 102,
+  "checked": 102,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.businesswire.com/news/home/20230612899704/en/AgTech-Plant-Health-Startup-Croptix-Announces-Milestone-Investment-Led-by-Advancing-Eco-Agriculture-AEA",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/croptix"
+    ]
+   },
+   {
+    "url": "https://www.clearflame.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/clearflame-engines"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 14,
+  "resources": 25,
+  "images": 25,
+  "standards": 14,
+  "link-check": 25,
+  "plain-language": 13,
+  "security": 3,
+  "public-interest": 3,
+  "third-party": 4,
+  "lighthouse": 5,
+  "deprecated-html": 1,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T14:21:06.942Z"
+}
