@@ -1,0 +1,145 @@
+{
+ "runId": "2026-12-09T18-12-42-433Z-6c0adb",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T18:12:45.214Z",
+ "scanned": [
+  "8c4e724a399298eb",
+  "fab52196044986a4",
+  "7b33784f155fc4b7",
+  "50c707c7d670d9fd",
+  "fdf4547e3c3b07b3",
+  "dabfa4584878931c",
+  "8f145eef75ceae8a",
+  "ce780ff2b4b29a99",
+  "7e6b9cd0cc2139f1",
+  "1ee5548d2fb80d39",
+  "39edecacd72ea00e",
+  "d846dee851eba860",
+  "63acd5cf071dff36",
+  "d894da1ec86c3161",
+  "206d852dc9864ba0",
+  "1dc9ae04ca97d9ac",
+  "f524d8429d1552ce",
+  "472cd37e0568ed5f",
+  "abff14a9648d6349",
+  "db698cb69c75dac5",
+  "ed91e9c6dbbdae17",
+  "1cc1c3856b0d4c2f",
+  "66779219a40cc997",
+  "96c056da43189648",
+  "ca397f3f7c4e27ae"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 250,
+  "checked": 250,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1126099&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase"
+    ]
+   },
+   {
+    "url": "http://betahatch.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase"
+    ]
+   },
+   {
+    "url": "https://captionhealth.com/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase",
+     "https://seedfund.nsf.gov/news/caption-health"
+    ]
+   },
+   {
+    "url": "https://iperf.asee.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/supplement/additional"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1556103",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/caption-health"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 12,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "lighthouse": 5,
+  "security": 3,
+  "sustainability": 4,
+  "deprecated-html": 5,
+  "third-party": 6,
+  "alfa": 10,
+  "standards": 9,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T18:16:01.972Z"
+}
