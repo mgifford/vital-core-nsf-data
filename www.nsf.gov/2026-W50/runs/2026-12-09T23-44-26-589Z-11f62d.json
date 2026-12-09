@@ -1,0 +1,253 @@
+{
+ "runId": "2026-12-09T23-44-26-589Z-11f62d",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T23:44:27.084Z",
+ "scanned": [
+  "060e37d052ceb1af",
+  "7668abcc5048426f",
+  "af995b5a026f4742",
+  "f31706316ff364bc",
+  "f174b7f1294b96aa",
+  "e4d9b33be3cf7b4d",
+  "9c49a7f37071c88e",
+  "e3667a9c39f699b6",
+  "561e36404feebc12",
+  "a8f89a6a8e748f81",
+  "474ca66fb38dbd0e",
+  "b16d68a54fdef846",
+  "acde71c4a321e60e",
+  "d6a95be11924eab6",
+  "2380b9165fb441c4",
+  "0a655a2003d0652d",
+  "9bf640f3f0b2599a",
+  "667d0e5fded7cefc",
+  "5b868f2f652a8781",
+  "db539421e31e3d74"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 266,
+  "checked": 266,
+  "brokenCount": 17,
+  "broken": [
+   {
+    "url": "https://nsf.gov/rss",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/events/national-science-board-committee-strategy-cs-teleconference",
+     "https://www.nsf.gov/funding/opportunities/ds-developmental-sciences",
+     "https://www.nsf.gov/events/bio-cise-distinguished-lecture-tanya-berger-wolf/2024-06-06",
+     "https://www.nsf.gov/events/nsf-cise-career-proposal-writing-workshop",
+     "https://www.nsf.gov/science-matters/strong-se-ecosystem-depends-partnerships-maintaining-us",
+     "https://www.nsf.gov/geo/updates/space-weather-impacts-linked-aurora-brightness",
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf05-605",
+     "https://www.nsf.gov/events/archived-public-discussionhow-move-quality-research-findings",
+     "https://www.nsf.gov/about/nsf-by-the-numbers/about-data",
+     "https://www.nsf.gov/news/atomic-dance-gives-rise-magnet",
+     "https://www.nsf.gov/funding/opportunities/iuse-edu-improving-undergraduate-stem-education-directorate-stem/nsf19-601",
+     "https://www.nsf.gov/funding/opportunities/dcl-strategic-technology-cyberinfrastructure-stci/nsf12-086",
+     "https://www.nsf.gov/events/national-science-board-nsb-nsf-commission-merit-review-mrx-28",
+     "https://www.nsf.gov/cise",
+     "https://www.nsf.gov/funding/opportunities/geo-ose-geosciences-open-science-ecosystem",
+     "https://www.nsf.gov/reports/performance/nsf-public-access-plan-20-ensuring-open-immediate-equitable",
+     "https://www.nsf.gov/funding/opportunities/lrac-leadership-class-computing-resource-allocations/503224/nsf17-542",
+     "https://www.nsf.gov/geo/opp/updates/nsf-launches-outreach-effort-help-shape-usap-sexual",
+     "https://www.nsf.gov/news/nsf-renews-cybersecurity-workforce-development-projects",
+     "https://www.nsf.gov/funding/opportunities/juno-japan-us-network-opportunity/504949/nsf21-624"
+    ]
+   },
+   {
+    "url": "https://www.surveymonkey.com/r/bcsdsreviewer",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ds-developmental-sciences"
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/accentureai/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/strong-se-ecosystem-depends-partnerships-maintaining-us"
+    ]
+   },
+   {
+    "url": "https://www.census.gov/data/tables/time-series/demo/popest/2010s-state-total.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/about/nsf-by-the-numbers/about-data"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2240106&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/atomic-dance-gives-rise-magnet"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2005096",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/atomic-dance-gives-rise-magnet"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/advancedSearchResult?ProgOrganization=05000000",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/cise"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/good-bye?https://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/cise"
+    ]
+   },
+   {
+    "url": "https://www.fcg.gov/home",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/geo/opp/updates/nsf-launches-outreach-effort-help-shape-usap-sexual"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2234868",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-renews-cybersecurity-workforce-development-projects"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2234922",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-renews-cybersecurity-workforce-development-projects"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2234945",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-renews-cybersecurity-workforce-development-projects"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2234911",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-renews-cybersecurity-workforce-development-projects"
+    ]
+   },
+   {
+    "url": "http://whitehouse.gov/cyberworkforce",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-renews-cybersecurity-workforce-development-projects"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2234910",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-renews-cybersecurity-workforce-development-projects"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2234718",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-renews-cybersecurity-workforce-development-projects"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2234515",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-renews-cybersecurity-workforce-development-projects"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "plain-language": 12,
+  "resources": 20,
+  "images": 20,
+  "standards": 10,
+  "third-party": 8,
+  "link-check": 20,
+  "alfa": 11,
+  "security": 4,
+  "public-interest": 3,
+  "lighthouse": 1,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T23:47:12.748Z"
+}
