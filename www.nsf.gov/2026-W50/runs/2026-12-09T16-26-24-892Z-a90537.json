@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-09T16-26-24-892Z-a90537",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T16:26:25.406Z",
+ "scanned": [
+  "d56e9b5d16ce67a9",
+  "ce98e83c8c6d3c05",
+  "81325cd2a0348202",
+  "08da431c7f958e4b",
+  "dbba26a428d18d43",
+  "63e607cf9c3d6a21",
+  "d275b199165a396b",
+  "617fba102531f5d9",
+  "4851065fe0897e68",
+  "16f0020c5a125e60",
+  "4a1f27ed54e3e505",
+  "9623ab257d989a8f",
+  "26006a0e22c4acec",
+  "3f4023b0fdf2e774",
+  "3aaac4605e066ac9",
+  "0550a66c2326cf08",
+  "a4d267546fc07e0b",
+  "7dec892a6b21ffd3",
+  "9c779401db5f4db5",
+  "58ecf89621fca30e",
+  "8ae914be0a1d496a",
+  "ca63baf5f5ab1a19",
+  "ad061dc7bd590359"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 221,
+  "checked": 221,
+  "brokenCount": 9,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_g1ROIMkGRV6vtZQht2oYdg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/pete-beckman-artificial-intelligence-digital-continuum"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubs/2014/nsf14004/nsf14004.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-science-engineering-education-sustainability-fellows/504673/nsf13-595"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_ctCzc3alRQyXZAX0rS1Fww",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-nih-smart-health-solicitation-webinar"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2023/nsf23614/nsf23614.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-nih-smart-health-solicitation-webinar"
+    ]
+   },
+   {
+    "url": "http://www.ehr.nsf.gov/EHR/DUE/programs/ate/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sfs-cybercorps-scholarship-service/5228/nsf12-585"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_CAHxlDfVQ5q0A5R9Vnhp-A",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mri-town-hall-webinars-october-3rd-4th/2024-10-04"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItf-6rqjwvHiNTYHMEjjgLOYnQmXzQL9c",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/macromolecular-supramolecular-nanochemistry-msn-che-office/2023-08-25"
+    ]
+   },
+   {
+    "url": "http://cleaner.ce.berkeley.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cleaner-cleaner-collaborative-large-scale-engineering-analysis/6179/nsf03-607"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubs/2012/nsf12029/nsf12029.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/easm-decadal-regional-climate-prediction-using-earth-system/503399/nsf13-607"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 12,
+  "plain-language": 10,
+  "resources": 22,
+  "images": 22,
+  "standards": 11,
+  "link-check": 22,
+  "sustainability": 2,
+  "third-party": 5,
+  "lighthouse": 2,
+  "public-interest": 2,
+  "deprecated-html": 2,
+  "security": 1,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T16:29:48.570Z"
+}
