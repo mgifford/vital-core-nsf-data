@@ -1,0 +1,120 @@
+{
+ "runId": "2026-12-09T16-26-20-709Z-525f16",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T16:26:23.913Z",
+ "scanned": [
+  "17af758c745993cc",
+  "2795fb6dc6f0a283",
+  "55ed9d5cab16190c",
+  "3273c19d244314f9",
+  "76bf1b5518a681c2",
+  "cbc8af442a0629b3",
+  "c797a8b006ce16e0",
+  "e17b3906a348bf2b",
+  "7910355651b36478",
+  "7d0640910a8df70a",
+  "3745bf46fb15a18c",
+  "b3c24a2fc830124d",
+  "3af92f08719fb6aa",
+  "77f90900ae8a0a88",
+  "51774833c922ff71",
+  "a95e6faa835cc912",
+  "a29edeb339554937",
+  "e1db6ca5ee0dbc9f",
+  "1b94b899699dfe76",
+  "2f4cb01e4040a13f",
+  "69b98ed530f6037b",
+  "26a2b515744048ae",
+  "ec2fb566eba39618",
+  "b554cb56944a9828",
+  "7a5f0dedb9dc1617"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 122,
+  "checked": 122,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://jaguarswire.usatoday.com/2023/08/11/jaguars-urinals-hydration-test/",
+    "status": 402,
+    "reason": "HTTP 402",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/intake-health"
+    ]
+   },
+   {
+    "url": "http://www.pcka.com/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=pc-krause-and-associates-inc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 17,
+  "plain-language": 18,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "standards": 16,
+  "third-party": 2,
+  "security": 2,
+  "deprecated-html": 2,
+  "lighthouse": 4,
+  "sustainability": 2,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T16:29:29.090Z"
+}
