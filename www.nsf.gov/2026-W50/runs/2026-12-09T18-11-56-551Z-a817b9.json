@@ -1,0 +1,256 @@
+{
+ "runId": "2026-12-09T18-11-56-551Z-a817b9",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T18:11:57.016Z",
+ "scanned": [
+  "d2f071ad3b04a894",
+  "51a180cb6f4a0a0e",
+  "9dc80438bd4381a8",
+  "cdce5d8601a8a05f",
+  "8921c1ee794f31d0",
+  "2d0812d88a8c38d9",
+  "dd30d687a7d73b27",
+  "3dc1cab4f625fb49",
+  "8523d87fbd95588d",
+  "1593bc1cc5e44db6",
+  "9a2f9cc1457ca76f",
+  "0a0ee33450df32bc",
+  "7763a4fdb276d61b",
+  "c17b6256a78ae474",
+  "66dcfcbd3640a005",
+  "5ae4a58bee4afceb",
+  "2e9ffebed58c85c5",
+  "0fbf3397e238c0e9",
+  "2baf72ce2d1ad281",
+  "fa6fc06e01ce076d",
+  "5085951d3ab16bd7"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 273,
+  "checked": 273,
+  "brokenCount": 17,
+  "broken": [
+   {
+    "url": "https://debblog.nsfbio.com/2021/03/08/explore-our-blog/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hours-international-collaboration"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hours-international-collaboration"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_xLmrYjP7RRyCkX2yGuzymg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hours-international-collaboration"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/rss",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hours-international-collaboration",
+     "https://www.nsf.gov/funding/opportunities/igms-interdisciplinary-grants-mathematical-sciences/5299/nsf01-115",
+     "https://www.nsf.gov/events/rommie-amaro-computational-microscopy-sars-cov-2/2021-03-04",
+     "https://www.nsf.gov/funding/opportunities/amisr-mo-management-operation-advanced-modular-incoherent-scatter/505345/nsf17-539",
+     "https://www.nsf.gov/events/nsf-research-traineeship-program-nrt-track-2-planning-grants",
+     "https://www.nsf.gov/funding/opportunities/dcl-optics-photonics/nsf14-091",
+     "https://www.nsf.gov/events/national-science-board-committee-oversight-co-teleconference-28/2023-10-18",
+     "https://www.nsf.gov/events/i-corps-teams-webinar/2020-08-20",
+     "https://www.nsf.gov/reports/statistics/update-us-business-innovation-findings-2011-survey/nsf16-308",
+     "https://www.nsf.gov/events/mcb-virtual-office-hours-opportunities-primarily/2023-02-08",
+     "https://www.nsf.gov/tip/roadmap-rfi-responses",
+     "https://www.nsf.gov/funding/opportunities/computing-communication-foundations-core-programs/503220/nsf10-572",
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf21-528/solicitation",
+     "https://www.nsf.gov/bio/updates/transitioning-funding-macrosystems-biology-neon-enabled",
+     "https://www.nsf.gov/funding/opportunities/dmr-tmrp-cer-epm-ssmc-division-materials-research-topical-materials-research/505823/nsf20-588/solicitation",
+     "https://www.nsf.gov/events/dms-virtual-office-hours-25/2023-02-13",
+     "https://www.nsf.gov/news/week-nsf-director-panchanathan-55",
+     "https://www.nsf.gov/funding/opportunities/firp-facility-instrumentation-request-process/505855/updates",
+     "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf23-113",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/cara-stepp"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_q8Zwa_nmTyy_iNc6AIT_7g",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/rommie-amaro-computational-microscopy-sars-cov-2/2021-03-04"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/edu/Videos/2024NRTInformationalWebinar.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-research-traineeship-program-nrt-track-2-planning-grants"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/microsites/ostp/NSTC/ftac-op_pssc_20140417.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-optics-photonics/nsf14-091"
+    ]
+   },
+   {
+    "url": "https://nsf2.webex.com/nsf2/onstage/g.php?MTID=e79268754ee60161ac49d0ca5a47014d7",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/i-corps-teams-webinar/2020-08-20"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hours-opportunities-primarily/2023-02-08"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_rcG95iI9QOOed-VfarsHFQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hours-opportunities-primarily/2023-02-08"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/category/blog/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hours-opportunities-primarily/2023-02-08"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/oac/vision/blueprint-2019/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf21-528/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf21-528/solicitation",
+     "https://www.nsf.gov/funding/opportunities/dmr-tmrp-cer-epm-ssmc-division-materials-research-topical-materials-research/505823/nsf20-588/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf21-528/solicitation",
+     "https://www.nsf.gov/funding/opportunities/dmr-tmrp-cer-epm-ssmc-division-materials-research-topical-materials-research/505823/nsf20-588/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/oac/taskforces/TaskForceReport_CampusBridging.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf21-528/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_KV4lI3dCQsyp-2D2K1a4mQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dms-virtual-office-hours-25/2023-02-13"
+    ]
+   },
+   {
+    "url": "https://elan.dfg.de/my.policy",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf23-113"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "alfa": 7,
+  "resources": 20,
+  "images": 20,
+  "standards": 13,
+  "third-party": 6,
+  "link-check": 20,
+  "plain-language": 12,
+  "lighthouse": 3,
+  "security": 2,
+  "tech": 4,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T18:15:24.131Z"
+}
