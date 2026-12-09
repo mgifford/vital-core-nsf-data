@@ -1,0 +1,170 @@
+{
+ "runId": "2026-12-09T22-21-10-410Z-590641",
+ "week": "2026-W50",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T22:21:12.355Z",
+ "scanned": [
+  "1d817b5fa2a7f7c1",
+  "755ad0d34c255e75",
+  "46d9019c1461adef",
+  "e09c06034a7d26f0",
+  "bd48b715062db709",
+  "e3517aa14949d73f",
+  "cbaaea6b07d0f408",
+  "492efe02b9576da7",
+  "59be427c22b91f6e",
+  "03ea9d47b84eba9c",
+  "83094e10ec537870",
+  "38f2d567aa9fac1f",
+  "c769786096b6349f",
+  "8506085c773fbfdb",
+  "dee105465ee86c76",
+  "ce29e9cb6afd4002",
+  "b889a7cedd15f12a",
+  "08baab3b731d6b26",
+  "ce40ba42ff302c29",
+  "7a566cb86840d67a",
+  "0380c26661eafee6",
+  "8f68f2ad7975569a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2171,
+  "checked": 500,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/statistics/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf19304/additional-resources/504c8aa8-e381-46cc-ae92-deddc9e8cc4c"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/2018/nsb20181/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf19304/additional-resources/504c8aa8-e381-46cc-ae92-deddc9e8cc4c"
+    ]
+   },
+   {
+    "url": "https://datacatalog.worldbank.org/dataset/gender-statistics",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf19304/additional-resources/504c8aa8-e381-46cc-ae92-deddc9e8cc4c"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/nsb/sei/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20246/table/RD-12",
+     "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-8",
+     "https://ncses.nsf.gov/pubs/nsb20198/demographic-trends-of-the-s-e-workforce",
+     "https://ncses.nsf.gov/pubs/nsb20247/table/KTI-A",
+     "https://ncses.nsf.gov/pubs/nsb20196/contact-us",
+     "https://ncses.nsf.gov/pubs/nsb20223/executive-summary",
+     "https://ncses.nsf.gov/pubs/nsb20225/figure/RD-13",
+     "https://ncses.nsf.gov/pubs/nsb20224/sidebar/sidebar-citizen-science-in-federal-agencies-and-departments",
+     "https://ncses.nsf.gov/pubs/nsb20243/figure/27",
+     "https://ncses.nsf.gov/pubs/nsb20212/table/LBR-5",
+     "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-17",
+     "https://ncses.nsf.gov/pubs/nsb20212/table/SLBR-11",
+     "https://ncses.nsf.gov/pubs/nsb20212/data/table/SLBR-5",
+     "https://ncses.nsf.gov/pubs/nsb20221/notes",
+     "https://ncses.nsf.gov/pubs/nsb20212/table/SLBR-10",
+     "https://ncses.nsf.gov/pubs/nsb202333/table/SPBS-52",
+     "https://ncses.nsf.gov/pubs/nsb202326/notes"
+    ]
+   },
+   {
+    "url": "https://www.src.isr.umich.edu/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-8"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/stw/skilled-technical-workforce.cfm",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/demographic-trends-of-the-s-e-workforce",
+     "https://ncses.nsf.gov/pubs/nsb20212/table/LBR-5",
+     "https://ncses.nsf.gov/pubs/nsb20212/table/SLBR-11",
+     "https://ncses.nsf.gov/pubs/nsb20212/data/table/SLBR-5",
+     "https://ncses.nsf.gov/pubs/nsb20212/table/SLBR-10"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 8,
+  "resources": 22,
+  "images": 22,
+  "security": 3,
+  "third-party": 1,
+  "link-check": 22,
+  "deprecated-html": 2,
+  "standards": 14,
+  "tech": 4,
+  "plain-language": 11,
+  "public-interest": 2,
+  "lighthouse": 3,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T22:28:10.458Z"
+}
