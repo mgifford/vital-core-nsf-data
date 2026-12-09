@@ -1,0 +1,194 @@
+{
+ "runId": "2026-12-09T16-26-34-556Z-04e5f8",
+ "week": "2026-W50",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T16:26:37.840Z",
+ "scanned": [
+  "fd4b344aaea49f52",
+  "90a6e2b05a1857d8",
+  "b173339ea7783e4c",
+  "7d3b7d850963be8d",
+  "f5915ce491bf10d5",
+  "b0938b912d21c616",
+  "455bd312ce2f4e3f",
+  "1debf191de05322b",
+  "81ac6f7f9a0cc6fa",
+  "bf62943a72fdae05",
+  "a25e8fde0f66557a",
+  "1e405b995b77df86",
+  "7f36d2836196677d",
+  "b15fbb5c5ca19e59",
+  "d5d6ea3a1020497f",
+  "7fe708132c39c79b",
+  "e2f7c7e6053190bd",
+  "91fc5f7027379148",
+  "a65c9ca55a9e9bc2",
+  "e76f5cc0aff45f15",
+  "4de7aa75de960ada",
+  "46cbd1b9fc682d69"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3003,
+  "checked": 500,
+  "brokenCount": 11,
+  "broken": [
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab003-5.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/notes"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab004-5.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/notes"
+    ]
+   },
+   {
+    "url": "https://nces.ed.gov/programs/coe/indicator_tta.asp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/notes"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20197/GSS%202017",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/notes"
+    ]
+   },
+   {
+    "url": "https://www.aplu.org/about-us/history-of-aplu/what-is-a-land-grant-university/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/notes"
+    ]
+   },
+   {
+    "url": "https://www.teqsa.gov.au/latest-news/publications/statistics-report-teqsa-registered-higher-education-providers-2018",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/notes"
+    ]
+   },
+   {
+    "url": "http://uis.unesco.org/sites/default/files/documents/education-statistics-faqs-2018-en.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/notes"
+    ]
+   },
+   {
+    "url": "https://cbie.ca/international-students-surpass-2022-goal/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/notes"
+    ]
+   },
+   {
+    "url": "https://bulkdata.uspto.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-6",
+     "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-M"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/sbirsearch/award/all",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-6",
+     "https://ncses.nsf.gov/pubs/nsb20224/data",
+     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-44",
+     "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-M",
+     "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-90"
+    ]
+   },
+   {
+    "url": "https://usa.ipums.org/usa-action/variables/METRO",
+    "status": 0,
+    "reason": "EHOSTUNREACH",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20261/acknowledgments-and-citation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 13,
+  "resources": 22,
+  "images": 22,
+  "security": 4,
+  "third-party": 6,
+  "link-check": 22,
+  "public-interest": 4,
+  "standards": 10,
+  "plain-language": 8,
+  "lighthouse": 1,
+  "deprecated-html": 1,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T16:31:25.408Z"
+}
