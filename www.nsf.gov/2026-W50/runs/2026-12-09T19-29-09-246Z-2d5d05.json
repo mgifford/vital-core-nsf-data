@@ -1,0 +1,343 @@
+{
+ "runId": "2026-12-09T19-29-09-246Z-2d5d05",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T19:29:12.592Z",
+ "scanned": [
+  "7afdc08838b8e47d",
+  "cc483ff512dd3b93",
+  "f524513454315d9d",
+  "6ea8da571d625431",
+  "96d4e39e3d38b544",
+  "1e7e6c490433baa9",
+  "0ab36acf74b459fc",
+  "2a236678ef8d5e9d",
+  "86e08642287a85f5",
+  "239fd9f34e8e0b16",
+  "fa63c10f8d27c37c",
+  "a50619016e12cbef",
+  "f1184997a70b495f",
+  "05db5b7df38ebc77",
+  "c919f4a22d555d06",
+  "ed20ff77171f058a",
+  "e073ce37e96df1bb",
+  "55ee41446b94e507",
+  "82ac36644cfeb49c",
+  "f88da5e311921d92",
+  "fb20a41c25dc0900",
+  "b21c1765334873d9",
+  "6062a64d27b9ef1b",
+  "9f14792a16056ed2"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 348,
+  "checked": 348,
+  "brokenCount": 27,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/awardsearch/advancedSearchResult?PIId=&PIFirstName=&PILastName=&PIOrganization=&PIState=&PIZip=&PICountry=&ProgOrganization=08000000&ProgEleCode=&BooleanElement=All&ProgRefCode=&BooleanRef=All&Program=&ProgOfficer=&Keyword=BII&AwardTitleOnly=true&AwardNumberOperator=&AwardAmount=&AwardInstrument=&ActiveAwards=true&ExpiredAwards=true&OriginalAwardDateOperator=&StartDateOperator=&ExpDateOperator=",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bii-biology-integration-institutes/505684/nsf23-511"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/rss",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bii-biology-integration-institutes/505684/nsf23-511",
+     "https://www.nsf.gov/events/national-science-board-nsb-nsf-commission-merit-review-mrx-10",
+     "https://www.nsf.gov/funding/opportunities/ease-excellence-awards-science-engineering-program/5473/updates/94701",
+     "https://www.nsf.gov/events/ios-virtual-office-hour-interpreting-panel-summaries-reviews/2024-12-19",
+     "https://www.nsf.gov/funding/opportunities/ps-political-science/5418/pd98-1371",
+     "https://www.nsf.gov/funding/opportunities/bee-bridges-engineering-education/5461/nsf03-561",
+     "https://www.nsf.gov/events/stem-k12-program-webinar-focus-wide-reaching-projects",
+     "https://www.nsf.gov/funding/opportunities/dcl-cultural-anthropology-research-experience-graduates/nsf08-019",
+     "https://www.nsf.gov/reports/nsb/board/us-science-engineering-changing-world-1996",
+     "https://www.nsf.gov/cise/turing-awardees",
+     "https://www.nsf.gov/funding/opportunities/peet-partnerships-enhancing-expertise-taxonomy/5451/nsf07-519",
+     "https://www.nsf.gov/news/more-bird-species-tropics-previously-thought",
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf06-605",
+     "https://www.nsf.gov/funding/opportunities/dcl-fundamental-research-supplement-opportunity-iucrcs/nsf08-068",
+     "https://www.nsf.gov/funding/initiatives/i-corps/sensatek-propulsion-technology",
+     "https://www.nsf.gov/funding/opportunities/understanding-rules-life-building-synthetic-cell/505600/nsf18-599",
+     "https://www.nsf.gov/events/physics-aware-full-stack-software-accelerate-practical/2025-04-17",
+     "https://www.nsf.gov/funding/opportunities/physical-oceanography/12729/updates/94754",
+     "https://www.nsf.gov/news/new-class-light-powered-polymer-catalysts-could-improve",
+     "https://www.nsf.gov/news/genetic-environmental-factors-contribute-how-socioeconomic",
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology",
+     "https://www.nsf.gov/funding/opportunities/dcl-mps-agep-grs/nsf20-083",
+     "https://www.nsf.gov/funding/opportunities/am-advanced-manufacturing/505572/pd19-088y",
+     "https://www.nsf.gov/tip/updates/nsf-announces-400m-investment-new-national-network-ai"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/BII_webinar.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bii-biology-integration-institutes/505684/nsf23-511"
+    ]
+   },
+   {
+    "url": "https://paesmem.net/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ease-excellence-awards-science-engineering-program/5473/updates/94701"
+    ]
+   },
+   {
+    "url": "https://iosblog.nsfbio.com/2022/03/08/i3-suggesting-reviewers-or-non-reviewers-for-your-proposal/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/ios-virtual-office-hour-interpreting-panel-summaries-reviews/2024-12-19"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/programs/epscor/EPSCoR_2017Brochure.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ease-excellence-awards-science-engineering-program/5473/updates/94701"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/sTw8kzEwR7K_1cIgkkNLTw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/stem-k12-program-webinar-focus-wide-reaching-projects"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-cultural-anthropology-research-experience-graduates/nsf08-019"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/advancedSearchResult?ProgOrganization=05000000",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/cise/turing-awardees"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/awardsearch/advancedSearchResult?PIId=&PIFirstName=&PILastName=&PIOrganization=&PIState=&PIZip=&PICountry=&ProgOrganization=08010000&ProgEleCode=&BooleanElement=All&ProgRefCode=&BooleanRef=All&Program=&ProgOfficer=&Keyword=PEET&AwardTitleOnly=true&AwardNumberOperator=&AwardAmount=&AwardInstrument=&ActiveAwards=true&OriginalAwardDateOperator=&StartDateOperator=&ExpDateOperator=",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/peet-partnerships-enhancing-expertise-taxonomy/5451/nsf07-519"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nsf/ere",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/more-bird-species-tropics-previously-thought"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1700786&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/more-bird-species-tropics-previously-thought"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_aKXgbFDYTWmurPCnaltRCw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/physics-aware-full-stack-software-accelerate-practical/2025-04-17"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1809740&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/new-class-light-powered-polymer-catalysts-could-improve"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1942917&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/news/genetic-environmental-factors-contribute-how-socioeconomic"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2054824&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2149964&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1750006&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1934288&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1707408&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1743442&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2031660",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2223103&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2143856&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2033320&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2027654&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   },
+   {
+    "url": "https://noblereachfoundation.org/bringing-emergingtechnologies-to-life/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-noblereach-emerge-select-11-projects-speed-biotechnology"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "link-check": 24,
+  "alfa": 13,
+  "third-party": 5,
+  "sustainability": 2,
+  "plain-language": 16,
+  "standards": 11,
+  "lighthouse": 2,
+  "deprecated-html": 2,
+  "tech": 3,
+  "public-interest": 2,
+  "security": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T19:32:51.029Z"
+}
