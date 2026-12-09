@@ -1,0 +1,205 @@
+{
+ "runId": "2026-12-09T22-20-38-191Z-e2feec",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T22:20:38.785Z",
+ "scanned": [
+  "d0c3ff1e0e8611df",
+  "80316387643cdde1",
+  "7f7388fc0b45f1ee",
+  "4ec3e913334fbce7",
+  "21ff87a6724f1ce3",
+  "3a435f73ace0604b",
+  "a1cc7f97c58c4f56",
+  "846e5b453ec09a4e",
+  "23abb6f7731b17f2",
+  "2b8c688a541dcee8",
+  "e55ceecc015b52bd",
+  "25110700a6a78d44",
+  "fb1d13484162ca56",
+  "f0a2e65c8f16b846",
+  "18b509209cb73a71",
+  "c79ad97dd51d3fda",
+  "1e08268d452fc531",
+  "269bbca0d06cf108",
+  "0e1299aacd1c1a09",
+  "0bf2b639741106ac",
+  "af609c1fc9e3fef8",
+  "df6f805d79c72413",
+  "195d7896618a9497",
+  "17c9fcafab4783ee"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 551,
+  "checked": 500,
+  "brokenCount": 10,
+  "broken": [
+   {
+    "url": "http://nvac.pnl.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fodava-foundations-data-visual-analytics/501081/nsf09-525/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fodava-foundations-data-visual-analytics/501081/nsf09-525/solicitation"
+    ]
+   },
+   {
+    "url": "http://fodava.gatech.edu/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fodava-foundations-data-visual-analytics/501081/nsf09-525/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fodava-foundations-data-visual-analytics/501081/nsf09-525/solicitation",
+     "https://www.nsf.gov/funding/opportunities/sdci-software-development-cyberinfrastructure/5174/nsf11-504/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/rss",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fodava-foundations-data-visual-analytics/501081/nsf09-525/solicitation",
+     "https://www.nsf.gov/funding/opportunities/dcl-developing-supporting-national-ecological-observatory/nsf20-033",
+     "https://www.nsf.gov/funding/opportunities/s-stem-nsf-scholarships-science-technology-engineering-mathematics/nsf12-529",
+     "https://www.nsf.gov/funding/information/dcl-envisioning-future-nsf-epscor/nsf21-088",
+     "https://www.nsf.gov/news/millimobile-tiny-self-driving-robot-powered-only-light-radio",
+     "https://www.nsf.gov/focus-areas/manufacturing",
+     "https://www.nsf.gov/news/radio-astronomers-satellite-internet-provider-develop-new",
+     "https://www.nsf.gov/funding/opportunities/urm-undergraduate-research-mentoring-biological-sciences/500036/nsf10-531",
+     "https://www.nsf.gov/funding/opportunities/earth-sciences-program",
+     "https://www.nsf.gov/funding/opportunities/cloud-access-enabling-access-cloud-computing-resources-cise-research/505591/nsf19-510",
+     "https://www.nsf.gov/funding/opportunities/tpc-teacher-professional-continuum/12785/nsf05-580",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/katherine-okikiolu",
+     "https://www.nsf.gov/funding/opportunities/sdci-software-development-cyberinfrastructure/5174/nsf11-504/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ncs-integrative-strategies-understanding-neural-cognitive/505132/nsf21-517",
+     "https://www.nsf.gov/about/budget/fy2006/tables",
+     "https://www.nsf.gov/news/nsf-announces-pilot-phase-anticipated-opening-date-of-arecibo",
+     "https://www.nsf.gov/funding/opportunities/scc-smart-connected-communities/505364/nsf25-527",
+     "https://www.nsf.gov/policies/document/faq-proposal-evaluation-system-pes-panelists",
+     "https://www.nsf.gov/events/exploring-ethics-societal-interactions-climate-intervention",
+     "https://www.nsf.gov/funding/opportunities/arctic-research-opportunities/5521/nsf05-618",
+     "https://www.nsf.gov/funding/opportunities/firp-facility-instrumentation-request-process/505855/nsf23-602/solicitation",
+     "https://www.nsf.gov/funding/opportunities/pacsp-partnership-advance-conservation-science-practice/506082/nsf24-531"
+    ]
+   },
+   {
+    "url": "http://http//www.nsf.gov/funding/pgm_summ.jsp?pims_id=5465&org=ESIE&from=home",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tpc-teacher-professional-continuum/12785/nsf05-580"
+    ]
+   },
+   {
+    "url": "http://nmi.cs.wisc.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sdci-software-development-cyberinfrastructure/5174/nsf11-504/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sdci-software-development-cyberinfrastructure/5174/nsf11-504/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/news/news_summ.jsp?cntn_id=242719&org=NSF",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ncs-integrative-strategies-understanding-neural-cognitive/505132/nsf21-517"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/awardsearch/advancedSearchResult?PIId=&PIFirstName=&PILastName=&PIOrganization=&PIState=&PIZip=&PICountry=&ProgOrganization=&ProgEleCode=862400&BooleanElement=All&ProgRefCode=&BooleanRef=All&Program=&ProgOfficer=&Keyword=&AwardNumberOperator=&AwardAmount=&AwardInstrument=&ActiveAwards=true&OriginalAwardDateOperator=&StartDateOperator=&ExpDateOperator=",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ncs-integrative-strategies-understanding-neural-cognitive/505132/nsf21-517"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 9,
+  "resources": 22,
+  "images": 22,
+  "standards": 10,
+  "third-party": 5,
+  "link-check": 22,
+  "sustainability": 3,
+  "lighthouse": 2,
+  "deprecated-html": 2,
+  "plain-language": 5,
+  "security": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T22:24:23.840Z"
+}
