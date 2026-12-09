@@ -1,0 +1,120 @@
+{
+ "runId": "2026-12-09T23-39-32-945Z-fd1dc5",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T23:39:33.470Z",
+ "scanned": [
+  "67d2d62965b61fd4",
+  "b0ccd0c4c83c50ee",
+  "5755d7f7c7a9a5bd",
+  "b9c73a1a407b7679",
+  "bab8f1a65aa6aba5",
+  "6ba528a737a9212a",
+  "1aa88b6eedf10586",
+  "5bd9b2569358330f",
+  "4d3cc21f054b008f",
+  "7c2b2c2a0f92009f",
+  "f0f9adce7d59c266",
+  "5496f673165e3b00",
+  "a971446a4ef2c327",
+  "f100e75205f75c8e",
+  "8c49761f3b3ac731",
+  "ffacd683f96fea35",
+  "38fa4b4f2b3b93d6",
+  "1106ad9f4bd0503f",
+  "35128c51f29bb943",
+  "b5c38a548510a4d4",
+  "493e0f3f7cfed5e0",
+  "e1d9b3ddef548d94",
+  "6f8cc9832bb24ce1",
+  "b79813729e73ed0b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 139,
+  "checked": 139,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://solaridipm.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/solarid-ar"
+    ]
+   },
+   {
+    "url": "http://www.sonera.io/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=sonera-magnetics-inc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "axe": 24,
+  "alfa": 15,
+  "plain-language": 14,
+  "resources": 24,
+  "images": 24,
+  "link-check": 24,
+  "security": 4,
+  "standards": 12,
+  "public-interest": 2,
+  "lighthouse": 1,
+  "tech": 2,
+  "third-party": 4,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T23:41:52.053Z"
+}
