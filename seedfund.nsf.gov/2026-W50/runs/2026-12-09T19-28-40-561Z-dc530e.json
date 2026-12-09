@@ -1,0 +1,136 @@
+{
+ "runId": "2026-12-09T19-28-40-561Z-dc530e",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T19:28:41.500Z",
+ "scanned": [
+  "2654dae1acdae4f6",
+  "591a31190a51e928",
+  "5bad1c9342b220f5",
+  "6d5d83fe07389d2b",
+  "049ccf8e1ed52b22",
+  "06eb0ba2067ac460",
+  "d4ad11c3d6bc5e88",
+  "dee3250841b55ca1",
+  "fe7170e6b632e5fd",
+  "c8dbb3c29430764c",
+  "5859503de51d24cf",
+  "9a2566b51b1f2fc1",
+  "73d8d4244c1bd9da",
+  "1437771984d1fffb",
+  "83e4e24cde7345b8",
+  "578dadf4bf5c2077",
+  "2758316886045bfe",
+  "5a402d0a37847d77",
+  "4881131e150a9df9",
+  "f0c00abebfda3b52",
+  "d11231e6303a3ec8",
+  "dfc449f062062d99",
+  "e75e08555f5ef9b8",
+  "0e941e9d73355deb",
+  "5c00b9532b31ce5e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 132,
+  "checked": 132,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2129691&HistoricalAwards=false",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/intuitap-medical"
+    ]
+   },
+   {
+    "url": "https://www.nrel.gov/news/press/2024/more-awards-given-out-than-ever-before-at-2024-industry-growth-forum.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/LivingInkTechnologies"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/photonic-smart-coatings-unlock-new-efficiencies-in-solar-panels"
+    ]
+   },
+   {
+    "url": "https://identity.research.gov/sso/UI/Login?module=nsf&env=prvw&app=portal",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/apply/review-decision"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "plain-language": 12,
+  "standards": 10,
+  "third-party": 7,
+  "alfa": 11,
+  "sustainability": 2,
+  "tech": 3,
+  "lighthouse": 5,
+  "security": 1,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T19:32:15.623Z"
+}
