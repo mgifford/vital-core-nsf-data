@@ -1,0 +1,242 @@
+{
+ "runId": "2026-12-09T18-12-49-607Z-96b28a",
+ "week": "2026-W50",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T18:12:53.634Z",
+ "scanned": [
+  "d571e6015cd7d8bf",
+  "1a262b924984252a",
+  "164b284f2ac08094",
+  "83e7cc90a1fe5c0d",
+  "7a61b6e4808e6072",
+  "9cda849e731bc394",
+  "506f750f4ea69cf3",
+  "7ec7cf64e860858a",
+  "3cbb72f064f7eeee",
+  "b9b7329b83ea880d",
+  "5b722ad91a6c1f0d",
+  "2b4f34aed5ce1c30",
+  "ab75e2ab40d99b51",
+  "f6835a6587dc9be9",
+  "533d1c72b738becd",
+  "121a3d6843f090ba",
+  "91f42cfa667f8287",
+  "07219aa41c531feb",
+  "aec710b40d732b47",
+  "680a509f5ae491b7"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2106,
+  "checked": 500,
+  "brokenCount": 16,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/statistics/2017/nsf17312/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/browse-library?dataCollection=SESTAT%3A+Characteristics+of+Scientists+and+Engineers+in+the+United+States"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/2015/nsf15328/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/browse-library?dataCollection=SESTAT%3A+Characteristics+of+Scientists+and+Engineers+in+the+United+States"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/2015/nsf15317/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/browse-library?dataCollection=SESTAT%3A+Characteristics+of+Scientists+and+Engineers+in+the+United+States"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/infbrief/nsf13311/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/browse-library?dataCollection=SESTAT%3A+Characteristics+of+Scientists+and+Engineers+in+the+United+States"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/nsf13320/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/browse-library?dataCollection=SESTAT%3A+Characteristics+of+Scientists+and+Engineers+in+the+United+States"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/infbrief/nsf12323/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/browse-library?dataCollection=SESTAT%3A+Characteristics+of+Scientists+and+Engineers+in+the+United+States"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/infbrief/nsf12311/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/browse-library?dataCollection=SESTAT%3A+Characteristics+of+Scientists+and+Engineers+in+the+United+States"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/nsf11318/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/browse-library?dataCollection=SESTAT%3A+Characteristics+of+Scientists+and+Engineers+in+the+United+States"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/srvyabs/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/references"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/analytics-dashboard?view_by=Year",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/references"
+    ]
+   },
+   {
+    "url": "https://home.treasury.gov/policy-issues/international/the-committee-on-foreign-investment-in-the-united-states-cfius",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/references"
+    ]
+   },
+   {
+    "url": "https://www.qmul.ac.uk/busman/media/sbm/research/researchcentres/cgr/CGRWP98.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/references"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/srvyberd/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/references"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/nsb/sei/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/references",
+     "https://ncses.nsf.gov/pubs/nsb20214/data/table/SPBS-4",
+     "https://ncses.nsf.gov/pubs/nsb20245/figure/LBR-12",
+     "https://ncses.nsf.gov/pubs/nsb20243/discovery-u-s-and-global-r-d",
+     "https://ncses.nsf.gov/pubs/nsb20207/downloads",
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-8",
+     "https://ncses.nsf.gov/pubs/nsb20207/public-familiarity-with-s-t-facts",
+     "https://ncses.nsf.gov/pubs/nsb20226/table/SKTI-18",
+     "https://ncses.nsf.gov/pubs/nsb20245/contact-us",
+     "https://ncses.nsf.gov/pubs/nsb20211/table/K12-4",
+     "https://ncses.nsf.gov/pubs/nsb20227/conclusion",
+     "https://ncses.nsf.gov/pubs/nsb20225/table/RD-1",
+     "https://ncses.nsf.gov/pubs/nsb20205/supplemental-tables",
+     "https://ncses.nsf.gov/pubs/nsb20227/figure/PPS-6",
+     "https://ncses.nsf.gov/pubs/nsb20225/data/table/SRD-3"
+    ]
+   },
+   {
+    "url": "http://www.nber.org/papers/w27492",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/references"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20214/assets/international-collaboration-and-citations/figures/nsb20214-figpbs-005.xlsx",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20214/data/table/SPBS-4"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "alfa": 13,
+  "resources": 20,
+  "images": 20,
+  "standards": 9,
+  "link-check": 20,
+  "plain-language": 9,
+  "public-interest": 4,
+  "sustainability": 1,
+  "deprecated-html": 1,
+  "tech": 3,
+  "lighthouse": 1,
+  "security": 2,
+  "third-party": 2
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 8,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T18:19:46.962Z"
+}
