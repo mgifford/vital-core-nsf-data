@@ -1,6 +1,6 @@
 {
  "domain": "seedfund.nsf.gov",
- "updatedAt": "2026-12-08T02:32:47.901Z",
+ "updatedAt": "2026-12-10T03:35:04.713Z",
  "links": {
   "https://relavomedical.com/": {
    "status": 0,
@@ -21,30 +21,31 @@
    "status": 500,
    "reason": "HTTP 500",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
-    "https://seedfund.nsf.gov/apply/full-proposal",
     "https://seedfund.nsf.gov/how-to-submit/unique-entity-id"
    ]
   },
   "http://betahatch.com/": {
-   "status": 500,
-   "reason": "HTTP 500",
+   "status": 0,
+   "reason": "ENOTFOUND",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W46",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/showcase"
    ]
@@ -66,18 +67,19 @@
    "status": 0,
    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
-    "https://seedfund.nsf.gov/topics/artificial-intelligence",
-    "https://seedfund.nsf.gov/showcase"
+    "https://seedfund.nsf.gov/showcase",
+    "https://seedfund.nsf.gov/news/caption-health"
    ]
   },
   "https://standards.usa.gov/": {
@@ -132,20 +134,26 @@
    "foundOn": [
     "https://seedfund.nsf.gov/centers/ceps/redefining-protein-therapeutics-with-an-expanded-amino-acid-universe",
     "https://seedfund.nsf.gov/centers/ceps/paper-coating-enables-worlds-first-water-filter-for-pennies",
-    "https://seedfund.nsf.gov/centers/ceps/novel-aerogel-based-insulation-may-transform-building-efficiency"
+    "https://seedfund.nsf.gov/centers/ceps/novel-aerogel-based-insulation-may-transform-building-efficiency",
+    "https://seedfund.nsf.gov/centers/ceps/a-novel-low-cost-sustainable-process-to-produce-silicon-carbide",
+    "https://seedfund.nsf.gov/centers/ceps/corn-zein-based-edible-coatings-reduce-fresh-produce-waste",
+    "https://seedfund.nsf.gov/centers/ceps/photonic-smart-coatings-unlock-new-efficiencies-in-solar-panels",
+    "https://seedfund.nsf.gov/centers/ceps/innovation-sparks-life-into-hplc-detection-of-compounds",
+    "https://seedfund.nsf.gov/centers/ceps/recycling-waste-coal-ash-promises-more-sustainable-concrete-materials"
    ]
   },
   "http://www.pcka.com/": {
    "status": 0,
    "reason": "fetch failed",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W46",
-    "2026-W48"
+    "2026-W48",
+    "2026-W50"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/history/details?company=pc-krause-and-associates-inc"
    ]
@@ -255,19 +263,20 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W43",
     "2026-W44",
     "2026-W45",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 6,
+   "weeksBroken": 7,
    "foundOn": [
-    "https://seedfund.nsf.gov/resources/awardees/supplement/overview",
-    "https://seedfund.nsf.gov/resources/awardees/supplement/additional"
+    "https://seedfund.nsf.gov/resources/awardees/supplement/additional",
+    "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
    ]
   },
   "http://www.miradatechnologies.com/": {
@@ -362,11 +371,12 @@
    "status": 402,
    "reason": "HTTP 402",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W44",
+   "lastSeen": "2026-W50",
    "_weeks": [
-    "2026-W44"
+    "2026-W44",
+    "2026-W50"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/news/intake-health"
    ]
@@ -401,13 +411,14 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W50"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/history/details?company=sonera-magnetics-inc"
    ]
@@ -416,18 +427,17 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W47",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
-    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
-    "https://seedfund.nsf.gov/portfolio/details?company=clearflame-engines-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=clearflame-engines-inc"
+    "https://seedfund.nsf.gov/portfolio/details?company=clearflame-engines-inc"
    ]
   },
   "https://seedfund.nsf.gov/resources/awardees/supplement/[/assets/files/awardees/ED-Supp-Template.docx](https://seedfund.nsf.gov/assets/files/awardees/ED-Supp-Template.docx)": {
@@ -474,12 +484,13 @@
    "status": 0,
    "reason": "fetch failed",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
-    "2026-W45"
+    "2026-W45",
+    "2026-W50"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/news/airloom-energy"
    ]
@@ -527,12 +538,13 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/news/solarid-ar"
    ]
@@ -568,14 +580,15 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/styleguide/layouts"
    ]
@@ -584,14 +597,15 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/styleguide/layouts"
    ]
@@ -600,14 +614,15 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/styleguide/layouts"
    ]
@@ -616,18 +631,18 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 6,
+   "weeksBroken": 7,
    "foundOn": [
-    "https://seedfund.nsf.gov/styleguide/typography",
     "https://seedfund.nsf.gov/styleguide/layouts"
    ]
   },
@@ -649,11 +664,12 @@
    "status": 0,
    "reason": "UND_ERR_CONNECT_TIMEOUT",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W44",
+   "lastSeen": "2026-W50",
    "_weeks": [
-    "2026-W44"
+    "2026-W44",
+    "2026-W50"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=lavo-life-sciences-inc"
    ]
@@ -706,14 +722,15 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W46",
     "2026-W47",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/news/LivingInkTechnologies"
    ]
@@ -722,14 +739,15 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W46",
     "2026-W47",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/news/medecipher"
    ]
@@ -738,14 +756,15 @@
    "status": 0,
    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W44",
     "2026-W46",
     "2026-W47",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/news/minnowtech"
    ]
@@ -920,11 +939,12 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W50",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W50"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=luxvue-technology"
    ]
@@ -933,14 +953,15 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W45",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
    ]
@@ -1063,12 +1084,13 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W45",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=simmbion-llc"
    ]
@@ -1077,15 +1099,15 @@
    "status": 0,
    "reason": "EAI_AGAIN",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W45",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W50"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
-    "https://seedfund.nsf.gov/portfolio/details?company=cypris-materials-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=cypris-materials-inc"
    ]
   },
@@ -1122,11 +1144,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W50",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W50"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=fas-holdings-group"
    ]
@@ -1264,12 +1287,13 @@
    "status": 0,
    "reason": "ERR_HTTP2_STREAM_ERROR",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W50"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/news/croptix"
    ]
@@ -1307,11 +1331,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W46",
+   "lastSeen": "2026-W50",
    "_weeks": [
-    "2026-W46"
+    "2026-W46",
+    "2026-W50"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/resources/applicants"
    ]
@@ -1334,12 +1359,13 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W46",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/styleguide/components"
    ]
@@ -1500,11 +1526,12 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W48",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W50",
    "_weeks": [
-    "2026-W48"
+    "2026-W48",
+    "2026-W50"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/apply/review-decision"
    ]
@@ -1541,11 +1568,12 @@
    "status": 409,
    "reason": "HTTP 409",
    "firstSeen": "2026-W48",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W50",
    "_weeks": [
-    "2026-W48"
+    "2026-W48",
+    "2026-W50"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=leading-edge-crystal-technologies-inc"
    ]
@@ -1567,11 +1595,12 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W48",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W50",
    "_weeks": [
-    "2026-W48"
+    "2026-W48",
+    "2026-W50"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/centers/ceps/a-novel-low-cost-sustainable-process-to-produce-silicon-carbide"
    ]
@@ -1594,11 +1623,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W48",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W50",
    "_weeks": [
-    "2026-W48"
+    "2026-W48",
+    "2026-W50"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=crookes-research-llc"
    ]
@@ -1679,6 +1709,58 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://seedfund.nsf.gov/news/shark-wheel"
+   ]
+  },
+  "https://www.clearflame.com/": {
+   "status": 0,
+   "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "firstSeen": "2026-W50",
+   "lastSeen": "2026-W50",
+   "_weeks": [
+    "2026-W50"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://seedfund.nsf.gov/news/clearflame-engines"
+   ]
+  },
+  "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1126099&HistoricalAwards=false": {
+   "status": 502,
+   "reason": "HTTP 502",
+   "firstSeen": "2026-W50",
+   "lastSeen": "2026-W50",
+   "_weeks": [
+    "2026-W50"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://seedfund.nsf.gov/showcase"
+   ]
+  },
+  "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1556103": {
+   "status": 502,
+   "reason": "HTTP 502",
+   "firstSeen": "2026-W50",
+   "lastSeen": "2026-W50",
+   "_weeks": [
+    "2026-W50"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://seedfund.nsf.gov/news/caption-health"
+   ]
+  },
+  "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2129691&HistoricalAwards=false": {
+   "status": 502,
+   "reason": "HTTP 502",
+   "firstSeen": "2026-W50",
+   "lastSeen": "2026-W50",
+   "_weeks": [
+    "2026-W50"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://seedfund.nsf.gov/news/intuitap-medical"
    ]
   }
  }
