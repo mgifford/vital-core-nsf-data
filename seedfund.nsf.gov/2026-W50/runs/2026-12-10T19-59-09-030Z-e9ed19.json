@@ -1,0 +1,99 @@
+{
+ "runId": "2026-12-10T19-59-09-030Z-e9ed19",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-10T19:59:09.841Z",
+ "scanned": [
+  "1bed6f893b684264",
+  "f771ef44db8cd5bd",
+  "6c531eb7bf5be938",
+  "886326010b5db4fa",
+  "06ed1e5dbea5be71",
+  "b9de026cd7b6994a",
+  "422d9ff73049c1e0",
+  "8d8322ad30e19efa",
+  "a33a425d828fa975",
+  "ff3e7cde03642747",
+  "8cff9aa8bdf9a6c8",
+  "2325c638262ba6c4",
+  "64ccbf4d1c712b00",
+  "b7c5a31d997645e9",
+  "c870db9878324b24",
+  "9d9b6655ebd3ae8e",
+  "a2c520bcab5326c6",
+  "38e7b759357ca70f",
+  "265d00846d7d35c7",
+  "c07bc3a1cef5411c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 104,
+  "checked": 104,
+  "brokenCount": 0,
+  "broken": []
+ },
+ "enginesRun": {
+  "axe": 19,
+  "plain-language": 11,
+  "deprecated-html": 2,
+  "resources": 19,
+  "images": 19,
+  "standards": 9,
+  "link-check": 19,
+  "alfa": 7,
+  "public-interest": 1,
+  "tech": 3,
+  "third-party": 2,
+  "sustainability": 4,
+  "security": 1,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 19,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-10T20:01:20.544Z"
+}
