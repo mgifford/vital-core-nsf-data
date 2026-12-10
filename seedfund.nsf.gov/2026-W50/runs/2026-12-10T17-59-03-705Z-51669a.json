@@ -1,0 +1,113 @@
+{
+ "runId": "2026-12-10T17-59-03-705Z-51669a",
+ "week": "2026-W50",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-10T17:59:04.322Z",
+ "scanned": [
+  "8506645de2728d39",
+  "7cff93a5b4bae47f",
+  "b37a6967aaa58324",
+  "7c26a639b304b775",
+  "5829b1de334f6e7a",
+  "345b7b567ee9b1e7",
+  "00b92d70b0a54584",
+  "42dc15a98ed18cae",
+  "93db2bb8b35bb653",
+  "87b3a84fb05fe5fd",
+  "07048a4482b93b4a",
+  "00f72b1d536577e1",
+  "572949f2e393a1e7",
+  "1e5c60a0ffe9e0d0",
+  "00f6a418c829f682",
+  "cf11828bdf3a041f",
+  "7cc5a8093cf4c21d",
+  "04ad82b19be4dbbb",
+  "9bec865992d9fcd4",
+  "5ce502ca9d431714",
+  "178212f4f90f7411",
+  "dd0afdbe8aafdafe",
+  "b49b6ee29e1f414d",
+  "de294d8d2469e78c",
+  "29d8c2e32bcc4b3f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 119,
+  "checked": 119,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/legume-based-innovation-promises-new-stealth-health-snacks",
+     "https://seedfund.nsf.gov/centers/ceps/producing-green-iron-with-a-zero-carbon-electrochemical-process"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 10,
+  "plain-language": 18,
+  "resources": 25,
+  "images": 25,
+  "standards": 17,
+  "link-check": 25,
+  "security": 3,
+  "third-party": 7,
+  "deprecated-html": 5,
+  "lighthouse": 5,
+  "sustainability": 2,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-10T18:02:30.470Z"
+}
