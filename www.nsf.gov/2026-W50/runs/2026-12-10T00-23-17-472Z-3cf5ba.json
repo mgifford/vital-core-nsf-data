@@ -1,0 +1,386 @@
+{
+ "runId": "2026-12-10T00-23-17-472Z-3cf5ba",
+ "week": "2026-W50",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-10T00:23:19.194Z",
+ "scanned": [
+  "08d4c85db8ec284a",
+  "1cd5a1aa75338c6a",
+  "1d9d271c47f3fb78",
+  "d913c7d94a563ed3",
+  "4ee17ccfc37ff132",
+  "34f1effbf14f3bd6",
+  "0dfd45a8137b64d6",
+  "1f441c0f02b8613a",
+  "7fb984f213f3e6d7",
+  "648d48b340268c44",
+  "76389681b9bf7170",
+  "f5fe0619e73a31aa",
+  "5a0f009ac6ac8f54",
+  "88d39804c47c7040",
+  "9d589ae87131cee5",
+  "d1803d23827cab02",
+  "2af64bee993a523e",
+  "89e22b665ddfb142",
+  "bd00054b978b5284",
+  "b98920f754c2cde4",
+  "92b72c2fab6c7f5c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 304,
+  "checked": 304,
+  "brokenCount": 33,
+  "broken": [
+   {
+    "url": "https://nsf.gov/rss",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/celebrating-one-year-tip",
+     "https://www.nsf.gov/policies/document/sbir-phase-i-grant-general-conditions-october-1-2010",
+     "https://www.nsf.gov/reports/statistics/doctorate-recipients-us-universities-2025-data-tables",
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial",
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1",
+     "https://www.nsf.gov/events/geo-open-science-ecosystem-geo-ose-program-webinar-0/2024-11-22",
+     "https://www.nsf.gov/funding/opportunities/eeid-ecology-evolution-infectious-diseases/5269/nsf07-513",
+     "https://www.nsf.gov/funding/opportunities/ios-division-integrative-organismal-systems-core-programs/503623/nsf20-536",
+     "https://www.nsf.gov/funding/opportunities/ng-nnin-next-generation-national-nanotechnology-infrastructure/504841/nsf13-521",
+     "https://www.nsf.gov/funding/opportunities/dcl-dear-colleague-planning-proposals-partnerships-research/nsf23-084",
+     "https://www.nsf.gov/funding/opportunities/itr-information-technology-research-national-priorities/5524/nsf01-149",
+     "https://www.nsf.gov/events/future-work-human-technology-frontier-office-hours-2/2023-02-01",
+     "https://www.nsf.gov/funding/opportunities/scc-smart-connected-communities/505364/nsf16-610/solicitation",
+     "https://www.nsf.gov/funding/opportunities/brc-improvements-biological-research-collections/5448/nsf06-569",
+     "https://www.nsf.gov/funding/opportunities/cnic-catalyzing-new-international-collaborations/12815/nsf13-605",
+     "https://www.nsf.gov/funding/information/dcl-request-information-future-topics-workforce-development/nsf23-100",
+     "https://www.nsf.gov/funding/opportunities/sttr-phase-ii-small-business-technology-transfer-program-phase-ii/505775/nsf21-566",
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ship-based-technical-support-arctic/503383/nsf22-528",
+     "https://www.nsf.gov/funding/opportunities/dcl-wider-widening-implementation-demonstration-evidence-based/nsf12-106"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223827",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223822",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223495",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223839",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223811",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223793",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223725",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223537",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223730",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223756",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223829",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223669",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223785",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223735",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/awardsearch/showAward?AWD_ID=2223678",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-bio-inspired-bioengineered-systems-artificial"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_EDYXneGaTHuPfUxSWG662w",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/geo-open-science-ecosystem-geo-ose-program-webinar-0/2024-11-22"
+    ]
+   },
+   {
+    "url": "https://monet.duke.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-dear-colleague-planning-proposals-partnerships-research/nsf23-084"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_6j_z12RsRxS75H-Y6mR3Ug",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/future-work-human-technology-frontier-office-hours-2/2023-02-01"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/the-press-office/2015/09/14/fact-sheet-administration-announces-new-smart-cities-initiative-help",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scc-smart-connected-communities/505364/nsf16-610/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/collab/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scc-smart-connected-communities/505364/nsf16-610/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scc-smart-connected-communities/505364/nsf16-610/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scc-smart-connected-communities/505364/nsf16-610/solicitation"
+    ]
+   },
+   {
+    "url": "https://gem-net.net/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-dear-colleague-planning-proposals-partnerships-research/nsf23-084"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scc-smart-connected-communities/505364/nsf16-610/solicitation",
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation"
+    ]
+   },
+   {
+    "url": "https://molssi.org/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-dear-colleague-planning-proposals-partnerships-research/nsf23-084"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubs/2013/nsf13129/nsf13129.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cnic-catalyzing-new-international-collaborations/12815/nsf13-605"
+    ]
+   },
+   {
+    "url": "https://www.surveymonkey.com/r/NSF-WFD-EMTECH",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-request-information-future-topics-workforce-development/nsf23-100"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/bpc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fmitf-formal-methods-field/505518/nsf18-536/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.unols.org/committees/aicc/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ship-based-technical-support-arctic/503383/nsf22-528"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/od/opp/arctic/conduct.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ship-based-technical-support-arctic/503383/nsf22-528"
+    ]
+   },
+   {
+    "url": "http://icefloe.net/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ship-based-technical-support-arctic/503383/nsf22-528"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "resources": 20,
+  "images": 20,
+  "standards": 8,
+  "link-check": 20,
+  "plain-language": 8,
+  "sustainability": 2,
+  "tech": 5,
+  "lighthouse": 2,
+  "security": 4,
+  "third-party": 3,
+  "alfa": 7,
+  "deprecated-html": 1,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-10T00:27:02.425Z"
+}
