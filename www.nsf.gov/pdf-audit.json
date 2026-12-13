@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-12T11:59:10.549Z",
+ "updatedAt": "2026-12-13T09:47:13.514Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -44365,6 +44365,535 @@
    },
    "errors": [
     "title, "
+   ]
+  },
+  "https://www.nsf.gov/od/oci/ci-v7.pdf": {
+   "checkedAt": "2026-12-13T09:46:11.273Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oia/activities/ceose/reports/Envisioning-The-Future-of-EPSCoR-Report.pdf": {
+   "checkedAt": "2026-12-13T09:46:13.623Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oia/activities/ceose/reports/EPSCoR%20Report%20Handout_Final_Aug%202022-508.pdf": {
+   "checkedAt": "2026-12-13T09:46:15.862Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/policies/docs/Contracts.pdf": {
+   "checkedAt": "2026-12-13T09:46:18.231Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/policies/logs/foia-log-2011.pdf": {
+   "checkedAt": "2026-12-13T09:46:20.572Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/policies/NSF_FOIA_Raw_Data_FY2019.pdf": {
+   "checkedAt": "2026-12-13T09:46:22.790Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/policies/NSF_FOIA_Raw_Data_FY2020.pdf": {
+   "checkedAt": "2026-12-13T09:46:25.142Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/pubs/2011/nsf11067/nsf11067.pdf": {
+   "checkedAt": "2026-12-13T09:46:26.644Z",
+   "week": "2026-W50",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/pubs/2013/nsf13126/nsf13126.pdf": {
+   "checkedAt": "2026-12-13T09:46:28.145Z",
+   "week": "2026-W50",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/pubs/2016/nsf16105/nsf16105.pdf": {
+   "checkedAt": "2026-12-13T09:46:29.647Z",
+   "week": "2026-W50",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/pubs/2021/nsf21104/nsf21104.pdf": {
+   "checkedAt": "2026-12-13T09:46:31.149Z",
+   "week": "2026-W50",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/geo/acgeo/geovision/nsf_ac-geo_vision_10_2009.pdf": {
+   "checkedAt": "2026-12-13T09:46:41.824Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/mps/mps_webpage_documents/LEAPS_NSF_22-604_FAQ.pdf": {
+   "checkedAt": "2026-12-13T09:46:44.032Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/mps/Webinar_Slides/LEAPS-MPS_FY24_Webinars.pdf": {
+   "checkedAt": "2026-12-13T09:46:46.198Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/bfa/dias/policy/docs/45cfr690.pdf": {
+   "checkedAt": "2026-12-13T09:46:56.816Z",
+   "week": "2026-W50",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "redirects off the site, to www.ecfr.gov"
+   ]
+  },
+  "https://www.nsf.gov/eng/iip/innovation.pdf": {
+   "checkedAt": "2026-12-13T09:46:58.779Z",
+   "week": "2026-W50",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/publications/2020/nsb202015.pdf?VersionId=TySo_d0KJ7zHCGTsauweSjp9b_Ngel6.": {
+   "checkedAt": "2026-12-13T09:47:13.493Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "1dda835a342c2015c30ef1d3bdf580cc",
+   "bytes": 16457228,
+   "etag": "\"1dda835a342c2015c30ef1d3bdf580cc\"",
+   "lastModified": "Fri, 13 Dec 2024 15:35:13 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2020-05-05",
+    "title": "National Science Board: Vision 2030",
+    "pages": 24,
+    "words": 9033,
+    "images": 59,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": []
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/issuances/in128.pdf": {
+   "checkedAt": "2026-12-13T09:47:13.496Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "128785dee942d1df7313d06660e25cdf",
+   "bytes": 588948,
+   "etag": "W/\"128785dee942d1df7313d06660e25cdf\"",
+   "lastModified": "Fri, 13 Dec 2024 15:08:41 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2017-01-12",
+    "title": "Important Notice No. 128, Revision of the NSF Cost Sharing Policy",
+    "pages": 4,
+    "words": 1396,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": null,
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "figures missing alt text (count=1), headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23506/nsf23506.pdf?VersionId=WFmO0VyC.YEZwY8Pm21UfB2FXbJgXomB": {
+   "checkedAt": "2026-12-13T09:47:13.496Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "625a16a9d0224f1e71586c78a651e70c",
+   "bytes": 1022221,
+   "etag": "W/\"625a16a9d0224f1e71586c78a651e70c\"",
+   "lastModified": "Tue, 18 Feb 2025 22:04:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-02-18",
+    "title": "NSF 23-506: Expanding AI Innovation through Capacity Building and Partnerships (ExpandAI) | NSF - U.S. National Science Foundation",
+    "pages": 26,
+    "words": 12457,
+    "images": 7,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://seedfund.nsf.gov/assets/files/awardees/SBIR_STTR_Funding_Agreement.pdf": {
+   "checkedAt": "2026-12-13T09:47:13.496Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "852030fc316bb54b0e1fffa33225a1ec",
+   "bytes": 280834,
+   "etag": "\"852030fc316bb54b0e1fffa33225a1ec\"",
+   "lastModified": "Fri, 27 Oct 2023 19:59:15 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-08-13",
+    "title": null,
+    "pages": 4,
+    "words": 1304,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "pass",
+     "tables": "fail",
+     "forms": "fail",
+     "taggedForms": "fail",
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lang, forms-fail, forms-tagging-fail, headings-none, tables-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/NSF%20Convergence%20Accelerator%20Anchor%20Opportunity.pdf?VersionId=CzEgx5c_AMoOeYzmF6bNKpAMy6HF2vmv&utm_source=outlook&utm_medium=email&utm_campaign=region+2+invitation": {
+   "checkedAt": "2026-12-13T09:47:13.497Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "92b45372c04caeee903ce5209f01b4ec",
+   "bytes": 19543961,
+   "etag": "\"92b45372c04caeee903ce5209f01b4ec\"",
+   "lastModified": "Fri, 24 Jan 2025 21:25:55 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-24",
+    "title": "Regional Anchor Opportunity Description",
+    "pages": 2,
+    "words": 807,
+    "images": 26019,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": []
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/meetings/2023/0809/closing.pdf": {
+   "checkedAt": "2026-12-13T09:47:13.499Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "c8cf667ae5d68dd07c5c8d1eaa4e3b2a",
+   "bytes": 238186,
+   "etag": "W/\"c8cf667ae5d68dd07c5c8d1eaa4e3b2a\"",
+   "lastModified": "Mon, 28 Jul 2025 15:32:27 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-08-04",
+    "title": null,
+    "pages": 1,
+    "words": 195,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "pass",
+     "tables": null,
+     "forms": "fail",
+     "taggedForms": "fail",
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, forms-fail, forms-tagging-fail, headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/meetings/2023/0809/meeting.pdf": {
+   "checkedAt": "2026-12-13T09:47:13.500Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "b1716e4df80f315c6e6d98aa0838e1e1",
+   "bytes": 121731,
+   "etag": "W/\"b1716e4df80f315c6e6d98aa0838e1e1\"",
+   "lastModified": "Mon, 28 Jul 2025 15:32:26 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-08-04",
+    "title": "Sunshine Meeting Act Notice - National Science Board/National Science Foundation Commission on Merit Review (MRX)",
+    "pages": 1,
+    "words": 144,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23518/nsf23518.pdf": {
+   "checkedAt": "2026-12-13T09:47:13.500Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "2e6466d23b6de96739c5719c39a391b6",
+   "bytes": 892143,
+   "etag": "W/\"2e6466d23b6de96739c5719c39a391b6\"",
+   "lastModified": "Mon, 24 Jun 2024 12:42:33 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-06-21",
+    "title": "Advanced Computing Systems & Services: Adapting to the Rapid Evolution of Science and Engineering Research (nsf23518) | NSF - National Science Foundation",
+    "pages": 17,
+    "words": 13181,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://www.nsf.gov/bfa/dias/caar/docs/idcsubmissions.pdf": {
+   "checkedAt": "2026-12-13T09:47:13.500Z",
+   "week": "2026-W50",
+   "httpStatus": 200,
+   "md5": "b93371e878793a0ab6d26eaf9f3b91b2",
+   "bytes": 102666,
+   "etag": "\"1797132552-gzip\"",
+   "lastModified": "Sun, 13 Dec 2026 03:29:12 GMT",
+   "finalUrl": "https://www.nsf.gov/awards/indirect-cost-proposals",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
    ]
   }
  }
