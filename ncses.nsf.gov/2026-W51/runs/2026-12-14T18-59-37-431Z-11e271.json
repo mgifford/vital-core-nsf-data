@@ -1,0 +1,99 @@
+{
+ "runId": "2026-12-14T18-59-37-431Z-11e271",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T18:59:40.483Z",
+ "scanned": [
+  "0dc5911626a6c95a",
+  "00eb4dae08c4a6b3",
+  "97f06a2953663ed9",
+  "e4303ef676d6c82d",
+  "a41624d19e5914bb",
+  "6b75d71d4b65baf8",
+  "9c5228ab7a39d593",
+  "9ed64caa4fe182b5",
+  "4f84d7698740d702",
+  "6216f351d4947098",
+  "07219aa41c531feb",
+  "b0cd14d776357922",
+  "be29943050bca491",
+  "1de509068538445f",
+  "5496bb0fa1cb1518",
+  "db460dcd19a10fa2",
+  "a36599dfae439376",
+  "17358e4ddf0282c5",
+  "32ebb8955dafc5cf",
+  "83f46d8af63fbe52"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2820,
+  "checked": 500,
+  "brokenCount": 0,
+  "broken": []
+ },
+ "enginesRun": {
+  "axe": 19,
+  "alfa": 11,
+  "plain-language": 11,
+  "resources": 19,
+  "images": 19,
+  "third-party": 5,
+  "lighthouse": 2,
+  "link-check": 19,
+  "standards": 9,
+  "public-interest": 5,
+  "sustainability": 5,
+  "deprecated-html": 4,
+  "tech": 1,
+  "security": 1
+ },
+ "tally": {
+  "ok": 19,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 11,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T19:04:09.192Z"
+}
