@@ -1,0 +1,208 @@
+{
+ "runId": "2026-12-14T23-30-11-309Z-a8f3cb",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T23:30:12.177Z",
+ "scanned": [
+  "2170c0cc06fd9520",
+  "09089a601f622afa",
+  "6fe248db9dd59498",
+  "3236e833e9896a0f",
+  "6e97a1041b689713",
+  "e60d9c1b4d5a9d50",
+  "a77a23a176cff0e0",
+  "0aaa77f804212a31",
+  "9d96623c318c24ea",
+  "ef301679c72f149a",
+  "0e6374f05964f5f4",
+  "dbd6b0c20ee00d24",
+  "6fd977069c23e006",
+  "d71596fa17ce5879",
+  "d1f2c86e745c99e3",
+  "65dd55f6ad06842a",
+  "fdc050862318a3f0",
+  "05b96fe5df0665a5",
+  "0cd732af49400cab",
+  "ac913d1e95aac37a",
+  "c962589eaf467382",
+  "d15a6cd7407cbabf",
+  "735d64bb3db9cb65",
+  "203945f68e548fee"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2598,
+  "checked": 500,
+  "brokenCount": 13,
+  "broken": [
+   {
+    "url": "https://bulkdata.uspto.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/sbirsearch/award/all",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://www.src.isr.umich.edu/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-1",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-3",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-2",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-6",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-7",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-8",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-10",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-11",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-12",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20207/nsb20207figure-link/7-13",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 12,
+  "resources": 24,
+  "images": 24,
+  "link-check": 24,
+  "plain-language": 7,
+  "standards": 11,
+  "security": 5,
+  "deprecated-html": 2,
+  "tech": 2,
+  "third-party": 2,
+  "lighthouse": 4,
+  "sustainability": 2,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T23:36:36.341Z"
+}
