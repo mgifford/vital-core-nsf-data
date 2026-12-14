@@ -1,0 +1,136 @@
+{
+ "runId": "2026-12-14T21-22-51-181Z-478178",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T21:22:54.874Z",
+ "scanned": [
+  "1f624fa8d97d931d",
+  "70a0f0067580571e",
+  "846224c63cc1053a",
+  "2fc98a2f7a217998",
+  "151b4120a13f4f2d",
+  "42d92494ed806239",
+  "f0f4fe56a876361f",
+  "3d1509b6949f68ef",
+  "217a1d60c417bcae",
+  "9117a85a2b84ba89",
+  "b6b147d612ce3ad6",
+  "c1c3926ee2018402",
+  "258bbf0a83262aba",
+  "dcb607000fa01465",
+  "31ad67748556c02a",
+  "5aa3376eae66f251",
+  "8259ff001e83de23",
+  "bd62dea4c20d1e97",
+  "dad1d10acf982f1f",
+  "c794e7cfd9d8b0b9",
+  "536cc987bebacbd5",
+  "69b032436f9772f9",
+  "7f0ec9b8e27a038a",
+  "fcb97ea72409da8f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 307,
+  "checked": 307,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_uYzLj_j5T8eUn0xJqSjGzA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/using-ai-better-understand-menopause/2024-09-04"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_hk87VK5-RDKZWHQv6daTAw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/cise-msi-nsf-21-533-program-webinar/2020-12-14"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2021/nsf21533/nsf21533.htm?org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/cise-msi-nsf-21-533-program-webinar/2020-12-14"
+    ]
+   },
+   {
+    "url": "https://www.saferfederalworkforce.gov/contractors/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/nsf22-637/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 3,
+  "axe": 24,
+  "plain-language": 14,
+  "resources": 24,
+  "images": 24,
+  "standards": 13,
+  "link-check": 24,
+  "alfa": 11,
+  "deprecated-html": 4,
+  "third-party": 4,
+  "public-interest": 3,
+  "security": 1,
+  "lighthouse": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T21:26:46.714Z"
+}
