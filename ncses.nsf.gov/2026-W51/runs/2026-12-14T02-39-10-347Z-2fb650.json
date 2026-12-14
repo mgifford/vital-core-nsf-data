@@ -1,0 +1,121 @@
+{
+ "runId": "2026-12-14T02-39-10-347Z-2fb650",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T02:39:10.929Z",
+ "scanned": [
+  "7a91b5c00aa48377",
+  "34b80f77694a652b",
+  "fc804e443e428bc6",
+  "68df894dcb9ce152",
+  "5c0a4806df2ee0f6",
+  "cb439e135572fc11",
+  "309d7f9c447aa6c8",
+  "9afcab2757d12e36",
+  "cd31f83ac0ef8a83",
+  "1affe4fcbc4030bf",
+  "77b46de47420cc3c",
+  "1bec4e6808bb54a8",
+  "2b1ffe01dca43d6d",
+  "2e6133e82825f940",
+  "0f5bc68191ac5ad4",
+  "8abb14842e6a7084",
+  "e3cbf0309af8b5f1",
+  "8b38a0641db23e8b",
+  "7ad85b9bb54372a7",
+  "8bf40d6a06fec841",
+  "9449efb9db7f5cce",
+  "5f6e83a70cf6623b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2473,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.src.isr.umich.edu/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-6",
+     "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-2"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/sbirsearch/award/all",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-13",
+     "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-26",
+     "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-72"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "plain-language": 9,
+  "resources": 21,
+  "images": 21,
+  "link-check": 21,
+  "alfa": 10,
+  "third-party": 3,
+  "standards": 8,
+  "lighthouse": 2,
+  "security": 1,
+  "deprecated-html": 4,
+  "public-interest": 1,
+  "sustainability": 4,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T02:43:43.866Z"
+}
