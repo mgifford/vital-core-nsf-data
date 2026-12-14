@@ -1,0 +1,389 @@
+{
+ "runId": "2026-12-14T18-59-07-945Z-1c7b4a",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T18:59:08.552Z",
+ "scanned": [
+  "df9e62671e541446",
+  "32c087525a8693db",
+  "39b1cda2da12c791",
+  "3f0e4943b40ad315",
+  "aaa41ae2931f4762",
+  "534911006dcb6927",
+  "d934c6b0b7686300",
+  "ccb365acbfd3acf0",
+  "ecf141f74045befe",
+  "f056713b288c99f5",
+  "5f49c644d6749003",
+  "69cb61d72802d3d8",
+  "abb96c6a9b59ba0c",
+  "5fa53d99ceb27aaa",
+  "b0f6bd79da5121f3",
+  "31adfd98f2895091",
+  "1196213bd1864bb8",
+  "8ac5688ac5ef4051",
+  "495cb715dc4c08ce",
+  "c6e02eeaf248ee9c",
+  "0a24d63e2f13d12b",
+  "1bc6ded3a588fa65",
+  "2c0aadfdea976605",
+  "df2e6097f43256ea"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 420,
+  "checked": 420,
+  "brokenCount": 35,
+  "broken": [
+   {
+    "url": "https://iosblog.nsfbio.com/virtual-office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/august-virtual-office-hours-division-integrative-organismal-0"
+    ]
+   },
+   {
+    "url": "https://iosblog.nsfbio.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/august-virtual-office-hours-division-integrative-organismal-0"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22603/nsf22603.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/august-virtual-office-hours-division-integrative-organismal-0"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_6OhVLTQJQimVN0waFhC7JA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/barbara-liskov-reflections-programming-methodology"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2022/08/08-2022-OSTP-Public-access-Memo.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ci-paos-cyberinfrastructure-public-access-open-science/506307/pd24-7414"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2022/05/05-2022-Desirable-Characteristics-of-Data-Repositories.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ci-paos-cyberinfrastructure-public-access-open-science/506307/pd24-7414"
+    ]
+   },
+   {
+    "url": "https://new.nsf.gov/funding/learn/broader-impacts%22%20HYPERLINK%20%22https://new.nsf.gov/funding/learn/broader-impacts",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ci-paos-cyberinfrastructure-public-access-open-science/506307/pd24-7414"
+    ]
+   },
+   {
+    "url": "http://www.usclivar.org/CPT/CPTReviewdoc.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpt-climate-process-modeling-teams/5753/nsf09-568/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.usclivar.org/modeleval.php",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpt-climate-process-modeling-teams/5753/nsf09-568/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpt-climate-process-modeling-teams/5753/nsf09-568/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.usclivar.org/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpt-climate-process-modeling-teams/5753/nsf09-568/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpt-climate-process-modeling-teams/5753/nsf09-568/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation",
+     "https://www.nsf.gov/funding/opportunities/abtc-advanced-biomanufacturing-therapeutic-cells/505376/nsf17-502/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/microsites/ostp/pcast-nitrd-report-2010.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://nifa.usda.gov/indirect-costs",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.its.dot.gov/testbed.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.its.dot.gov/presentations/CV_PublicMeeting2013/PDF/Day2_Automation.pdf",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.its.dot.gov/connected_vehicle/connected_vehicle_research.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/microsites/ostp/pcast_agriculture_20121207.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ree.usda.gov/ree/news/USDA_2014_REE_Action_Plan_08-2014_Final.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://nifa.usda.gov/about/pdfs/strat_plan_2014.pdf",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation",
+     "https://www.nsf.gov/funding/opportunities/abtc-advanced-biomanufacturing-therapeutic-cells/505376/nsf17-502/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation",
+     "https://www.nsf.gov/funding/opportunities/abtc-advanced-biomanufacturing-therapeutic-cells/505376/nsf17-502/solicitation"
+    ]
+   },
+   {
+    "url": "http://grants.nih.gov/grants/peer/guidelines_general/Human_Subjects_Protection_and_Inclusion.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://nifa.usda.gov/responsible-and-ethical-conduct-research",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://nifa.usda.gov/federal-regulations",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "http://nifa.usda.gov/policy-guide",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation",
+     "https://www.nsf.gov/funding/opportunities/abtc-advanced-biomanufacturing-therapeutic-cells/505376/nsf17-502/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fhwa.dot.gov/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/advancing-informal-stem-learning-equity-resource-center/506012/nsf22-556/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.saferfederalworkforce.gov/contractors/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/advancing-informal-stem-learning-equity-resource-center/506012/nsf22-556/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ofcm.gov/homepage/text/pubs.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nswp-research-support-national-space-weather-program/5575/nsf07-520"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_ms9mRUweS0aGUsjYTHoyQg?utm_medium=email&utm_source=govdelivery",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/webinar-responsible-design-development-deployment/2024-02-09"
+    ]
+   },
+   {
+    "url": "http://www.nifa.usda.gov/business/awards/awardterms.html",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsc-uqrzovHuRXlZ0UpKAXJfcdY7dTNuk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/connecting-historically-black-colleges-universities-proposed"
+    ]
+   },
+   {
+    "url": "http://www.nifa.usda.gov/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-cyberphysical-systems/503286/nsf16-549/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "plain-language": 12,
+  "resources": 24,
+  "images": 24,
+  "link-check": 24,
+  "alfa": 13,
+  "third-party": 9,
+  "public-interest": 3,
+  "security": 2,
+  "standards": 10,
+  "tech": 3,
+  "lighthouse": 1,
+  "deprecated-html": 3,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T19:03:32.368Z"
+}
