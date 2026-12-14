@@ -1,0 +1,192 @@
+{
+ "runId": "2026-12-14T23-30-00-102Z-f183a6",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T23:30:01.919Z",
+ "scanned": [
+  "0b94e0a546ef13b1",
+  "82e695ac7320cb90",
+  "9cc254a4f9bfb831",
+  "aec9c8995c58a445",
+  "2bb0b107fa6c90ae",
+  "b9c90800435651c3",
+  "4187fc3ea5178b59",
+  "df0e63fdf14b3efa",
+  "898a266722ba82fb",
+  "d93cec35999a2ea8",
+  "724dfcda1cf0fecc",
+  "710ded005d1133b7",
+  "80a4bd25f01ae18b",
+  "0a1e1ed79baaa386",
+  "0a79f44e9653d33e",
+  "b1bb56990b4e2b6f",
+  "1fc464c77a6def44",
+  "2acddbe299ca5cf3",
+  "a3da4b03672deb70",
+  "7200feb4dd66665f",
+  "72db72c722a25885",
+  "97c343c135830e65",
+  "805dcc4dc91ffbf5",
+  "0b957019a394cec5"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 267,
+  "checked": 267,
+  "brokenCount": 11,
+  "broken": [
+   {
+    "url": "http://www.nsf.gov/sbe/ses/sts/Science_Technology_and_Sustainability_Workshop_Rpt.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sts-science-technology-society/5324/nsf15-506"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/home/crssprgm/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sts-science-technology-society/5324/nsf15-506"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/ehr/Pubs/AC_ReEnvisioning_Report_Sept_2014_01.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-strengthening-transfer-students-two-year-hispanic-serving/nsf16-094"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=(title:42%20section:18901%20edition:prelim)%20OR%20(granuleid:USC-prelim-title42-section18901)&f=treesort&edition=prelim&num=0&jumpTo=true",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fw-htf-future-work-human-technology-frontier-core-research/505620/nsf23-543"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN__tuz3vY0RFG0FyevjyYQtA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/overview-high-performance-computing-future-requirements"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/bio/pubs/awards/2010awards.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/2010-project/5337/nsf01-162"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/kT_8-r1TSx21mfNxMbWvzw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/astronomy-astrophysics-advisory-committee-meeting-june-2026"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/edu/Videos/2023STEMEdIPRFWebinars.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/stemediprf-science-technology-engineering-mathematics-education/505980/updates/95467"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_rcG95iI9QOOed-VfarsHFQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/integrative-research-biology-intbio-program-webinar-0"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2018/12/STEM-Education-Strategic-Plan-2018.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-convergence-accelerator-pilot-nsf-c-accel/nsf19-050"
+    ]
+   },
+   {
+    "url": "https://www.performance.gov/CAP/CAP_goals.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-convergence-accelerator-pilot-nsf-c-accel/nsf19-050"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 10,
+  "resources": 24,
+  "images": 24,
+  "standards": 14,
+  "security": 2,
+  "third-party": 7,
+  "link-check": 24,
+  "sustainability": 3,
+  "plain-language": 12,
+  "deprecated-html": 3,
+  "public-interest": 2,
+  "tech": 3,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T23:33:34.318Z"
+}
