@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-12-10T03:35:01.752Z",
+ "updatedAt": "2026-12-14T03:58:37.354Z",
  "links": {
   "http://ncses.nsf.gov/pubs/nsf23300/": {
    "status": 0,
@@ -989,7 +989,7 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W45",
@@ -997,20 +997,14 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 7,
+   "weeksBroken": 8,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20204/supplemental-tables",
-    "https://ncses.nsf.gov/pubs/nsb20262/technical-appendix",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-92",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-15",
-    "https://ncses.nsf.gov/pubs/nsb20262",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-48",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-64",
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-I",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-71",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-2"
+    "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-13",
+    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-26",
+    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-72"
    ]
   },
   "http://ncses.nsf.gov/search?aois=STEM+Education&query=&topics=Family+Characteristics": {
@@ -2651,17 +2645,17 @@
    "status": 0,
    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables",
-    "https://ncses.nsf.gov/pubs/nsb20227/data/table/SPPS-20",
-    "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-13"
+    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-6",
+    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-2"
    ]
   },
   "https://gssdataexplorer.norc.org/variables/3507/vshow": {
@@ -3087,15 +3081,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20245/data",
-    "https://ncses.nsf.gov/pubs/nsb20245/table/LBR-4",
-    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-14"
+    "https://ncses.nsf.gov/pubs/nsb20245/figure/LBR-10"
    ]
   },
   "https://ncses.nsf.gov/wmpd/": {
@@ -3591,6 +3584,45 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-taba001.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf22319"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2014/html/GSS2014_TTA_01.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf22319"
+   ]
+  },
+  "https://ncses.nsf.gov/pubs/nsf19304/how-do-i/contact-us": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf19304/how-do-i/get-a-notification-when-new-data-have-been-released"
    ]
   }
  }

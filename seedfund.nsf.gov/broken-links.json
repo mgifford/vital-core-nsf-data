@@ -1,6 +1,6 @@
 {
  "domain": "seedfund.nsf.gov",
- "updatedAt": "2026-12-11T06:07:46.390Z",
+ "updatedAt": "2026-12-14T03:58:40.287Z",
  "links": {
   "https://relavomedical.com/": {
    "status": 0,
@@ -119,7 +119,7 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -128,20 +128,13 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 8,
+   "weeksBroken": 9,
    "foundOn": [
-    "https://seedfund.nsf.gov/centers/ceps/redefining-protein-therapeutics-with-an-expanded-amino-acid-universe",
-    "https://seedfund.nsf.gov/centers/ceps/paper-coating-enables-worlds-first-water-filter-for-pennies",
-    "https://seedfund.nsf.gov/centers/ceps/novel-aerogel-based-insulation-may-transform-building-efficiency",
-    "https://seedfund.nsf.gov/centers/ceps/a-novel-low-cost-sustainable-process-to-produce-silicon-carbide",
-    "https://seedfund.nsf.gov/centers/ceps/corn-zein-based-edible-coatings-reduce-fresh-produce-waste",
-    "https://seedfund.nsf.gov/centers/ceps/photonic-smart-coatings-unlock-new-efficiencies-in-solar-panels",
-    "https://seedfund.nsf.gov/centers/ceps/innovation-sparks-life-into-hplc-detection-of-compounds",
-    "https://seedfund.nsf.gov/centers/ceps/recycling-waste-coal-ash-promises-more-sustainable-concrete-materials",
-    "https://seedfund.nsf.gov/centers/ceps/legume-based-innovation-promises-new-stealth-health-snacks",
-    "https://seedfund.nsf.gov/centers/ceps/producing-green-iron-with-a-zero-carbon-electrochemical-process"
+    "https://seedfund.nsf.gov/centers/ceps/providing-complete-hydrothermal-destruction-of-pfas",
+    "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees"
    ]
   },
   "http://www.pcka.com/": {
@@ -265,7 +258,7 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -273,12 +266,13 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 7,
+   "weeksBroken": 8,
    "foundOn": [
-    "https://seedfund.nsf.gov/resources/awardees/supplement/additional",
-    "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
+    "https://seedfund.nsf.gov/resources/awardees/supplement/overview",
+    "https://seedfund.nsf.gov/resources/awardees/supplement/additional"
    ]
   },
   "http://www.miradatechnologies.com/": {
@@ -459,12 +453,13 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
-    "2026-W48"
+    "2026-W48",
+    "2026-W51"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=path-ex"
    ]
@@ -955,15 +950,16 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W45",
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
     "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
    ]
@@ -1217,16 +1213,17 @@
    "status": 0,
    "reason": "fetch failed",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W45",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
-    "https://seedfund.nsf.gov/centers/ceps/digital-fabrication-of-aluminum-components-redefines-the-metal-manufacturing-industry"
+    "https://seedfund.nsf.gov/awardees/history/details?company=alloy-enterprises-inc"
    ]
   },
   "https://legacy.www.sbir.gov/tutorials/individual-agency-requirements/": {
@@ -1763,6 +1760,19 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://seedfund.nsf.gov/news/intuitap-medical"
+   ]
+  },
+  "http://www.neurobionics.io/": {
+   "status": 0,
+   "reason": "UND_ERR_CONNECT_TIMEOUT",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=neurobionics-inc"
    ]
   }
  }

@@ -1,0 +1,2236 @@
+{
+ "domain": "par.nsf.gov",
+ "week": "2026-W51",
+ "generatedAt": "2026-12-14T03:58:33.657Z",
+ "pagesScanned": 4,
+ "pagesAudited": 4,
+ "coverage": {
+  "axe": 4,
+  "plain-language": 2,
+  "resources": 4,
+  "standards": 1,
+  "lighthouse": 1,
+  "sustainability": 1,
+  "tech": 1
+ },
+ "blocked": null,
+ "axe": {
+  "violationTotal": 10,
+  "pagesWithViolations": 4,
+  "pagesScanned": 4,
+  "medianViolations": 3,
+  "context": {
+   "viewport": {
+    "width": 1280,
+    "height": 800
+   },
+   "device_scale_factor": 1,
+   "color_scheme": "light",
+   "forced_colors": "none",
+   "reduced_motion": "no-preference",
+   "locale": "en",
+   "scroll": {
+    "x": 0,
+    "y": 0
+   },
+   "final_url": "https://par.nsf.gov/services",
+   "user_agent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+   "screenshot_captured": false
+  },
+  "element_evidence": null,
+  "rules": {
+   "landmark-contentinfo-is-top-level": {
+    "count": 4,
+    "pages": 4,
+    "impact": "moderate",
+    "help": "Contentinfo landmark should not be contained in another landmark",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-contentinfo-is-top-level?application=axeAPI",
+    "tags": [
+     "best-practice"
+    ],
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact"
+    ],
+    "affectedPages": [
+     {
+      "url": "https://par.nsf.gov/services",
+      "instances": 1
+     },
+     {
+      "url": "https://par.nsf.gov/faq",
+      "instances": 1
+     },
+     {
+      "url": "https://par.nsf.gov/contact",
+      "instances": 1
+     },
+     {
+      "url": "https://par.nsf.gov/",
+      "instances": 1
+     }
+    ],
+    "instances": [
+     {
+      "url": "https://par.nsf.gov/services",
+      "target": "#footer-wrapper",
+      "html": "<footer class=\"row\" id=\"footer-wrapper\" role=\"contentinfo\">",
+      "element": {
+       "available": true,
+       "selector": "#footer-wrapper",
+       "selector_matches": 1,
+       "tag": "footer",
+       "role": "contentinfo",
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": "footer-wrapper",
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 55,
+        "y": 748,
+        "width": 1170,
+        "height": 80
+       },
+       "rect_page": {
+        "x": 55,
+        "y": 748,
+        "width": 1170,
+        "height": 80
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": {
+        "role": "contentinfo",
+        "name": null,
+        "unnamed": true
+       },
+       "region_ancestry": [
+        {
+         "role": "main",
+         "name": null,
+         "unnamed": true
+        },
+        {
+         "role": "contentinfo",
+         "name": null,
+         "unnamed": true
+        }
+       ],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [
+        {
+         "role": "main",
+         "name": null,
+         "unnamed": true
+        },
+        {
+         "role": "contentinfo",
+         "name": null,
+         "unnamed": true
+        }
+       ],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": false,
+       "ancestry_complete": true,
+       "ancestry_depth": 4
+      },
+      "page_id": "399fb195bc15a6e7",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:50.355Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     },
+     {
+      "url": "https://par.nsf.gov/faq",
+      "target": "#footer-wrapper",
+      "html": "<footer class=\"row\" id=\"footer-wrapper\" role=\"contentinfo\">",
+      "element": {
+       "available": true,
+       "selector": "#footer-wrapper",
+       "selector_matches": 1,
+       "tag": "footer",
+       "role": "contentinfo",
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": "footer-wrapper",
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 55,
+        "y": 971,
+        "width": 1170,
+        "height": 80
+       },
+       "rect_page": {
+        "x": 55,
+        "y": 971,
+        "width": 1170,
+        "height": 80
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": {
+        "role": "contentinfo",
+        "name": null,
+        "unnamed": true
+       },
+       "region_ancestry": [
+        {
+         "role": "main",
+         "name": null,
+         "unnamed": true
+        },
+        {
+         "role": "contentinfo",
+         "name": null,
+         "unnamed": true
+        }
+       ],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [
+        {
+         "role": "main",
+         "name": null,
+         "unnamed": true
+        },
+        {
+         "role": "contentinfo",
+         "name": null,
+         "unnamed": true
+        }
+       ],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": false,
+       "ancestry_complete": true,
+       "ancestry_depth": 4
+      },
+      "page_id": "5e519069901e876c",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:41.173Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     },
+     {
+      "url": "https://par.nsf.gov/contact",
+      "target": "#footer-wrapper",
+      "html": "<footer class=\"row\" id=\"footer-wrapper\" role=\"contentinfo\">",
+      "element": {
+       "available": true,
+       "selector": "#footer-wrapper",
+       "selector_matches": 1,
+       "tag": "footer",
+       "role": "contentinfo",
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": "footer-wrapper",
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 55,
+        "y": 718,
+        "width": 1170,
+        "height": 80
+       },
+       "rect_page": {
+        "x": 55,
+        "y": 718,
+        "width": 1170,
+        "height": 80
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": {
+        "role": "contentinfo",
+        "name": null,
+        "unnamed": true
+       },
+       "region_ancestry": [
+        {
+         "role": "main",
+         "name": null,
+         "unnamed": true
+        },
+        {
+         "role": "contentinfo",
+         "name": null,
+         "unnamed": true
+        }
+       ],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [
+        {
+         "role": "main",
+         "name": null,
+         "unnamed": true
+        },
+        {
+         "role": "contentinfo",
+         "name": null,
+         "unnamed": true
+        }
+       ],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": false,
+       "ancestry_complete": true,
+       "ancestry_depth": 4
+      },
+      "page_id": "da7b13ee31d434d9",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:54.690Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     },
+     {
+      "url": "https://par.nsf.gov/",
+      "target": "#footer-wrapper",
+      "html": "<footer class=\"row\" id=\"footer-wrapper\" role=\"contentinfo\">",
+      "element": {
+       "available": true,
+       "selector": "#footer-wrapper",
+       "selector_matches": 1,
+       "tag": "footer",
+       "role": "contentinfo",
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": "footer-wrapper",
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 55,
+        "y": 521,
+        "width": 1170,
+        "height": 79
+       },
+       "rect_page": {
+        "x": 55,
+        "y": 521,
+        "width": 1170,
+        "height": 79
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": {
+        "role": "contentinfo",
+        "name": null,
+        "unnamed": true
+       },
+       "region_ancestry": [
+        {
+         "role": "main",
+         "name": null,
+         "unnamed": true
+        },
+        {
+         "role": "contentinfo",
+         "name": null,
+         "unnamed": true
+        }
+       ],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [
+        {
+         "role": "main",
+         "name": null,
+         "unnamed": true
+        },
+        {
+         "role": "contentinfo",
+         "name": null,
+         "unnamed": true
+        }
+       ],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": false,
+       "ancestry_complete": true,
+       "ancestry_depth": 4
+      },
+      "page_id": "ede606c6e2d93f43",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:27.209Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     }
+    ]
+   },
+   "page-has-heading-one": {
+    "count": 2,
+    "pages": 2,
+    "impact": "moderate",
+    "help": "Page should contain a level-one heading",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+    "tags": [
+     "best-practice"
+    ],
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/"
+    ],
+    "affectedPages": [
+     {
+      "url": "https://par.nsf.gov/services",
+      "instances": 1
+     },
+     {
+      "url": "https://par.nsf.gov/",
+      "instances": 1
+     }
+    ],
+    "instances": [
+     {
+      "url": "https://par.nsf.gov/services",
+      "target": "html",
+      "html": "<html lang=\"en\">",
+      "element": {
+       "available": true,
+       "selector": "html",
+       "selector_matches": 1,
+       "tag": "html",
+       "role": null,
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": null,
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800
+       },
+       "rect_page": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": null,
+       "region_ancestry": [],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": true,
+       "ancestry_complete": true,
+       "ancestry_depth": 1
+      },
+      "page_id": "399fb195bc15a6e7",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:50.355Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     },
+     {
+      "url": "https://par.nsf.gov/",
+      "target": "html",
+      "html": "<html lang=\"en\">",
+      "element": {
+       "available": true,
+       "selector": "html",
+       "selector_matches": 1,
+       "tag": "html",
+       "role": null,
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": null,
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800
+       },
+       "rect_page": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": null,
+       "region_ancestry": [],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": true,
+       "ancestry_complete": true,
+       "ancestry_depth": 1
+      },
+      "page_id": "ede606c6e2d93f43",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:27.209Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     }
+    ]
+   },
+   "region": {
+    "count": 4,
+    "pages": 4,
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+    "tags": [
+     "best-practice"
+    ],
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact"
+    ],
+    "affectedPages": [
+     {
+      "url": "https://par.nsf.gov/services",
+      "instances": 1
+     },
+     {
+      "url": "https://par.nsf.gov/faq",
+      "instances": 1
+     },
+     {
+      "url": "https://par.nsf.gov/contact",
+      "instances": 1
+     },
+     {
+      "url": "https://par.nsf.gov/",
+      "instances": 1
+     }
+    ],
+    "instances": [
+     {
+      "url": "https://par.nsf.gov/services",
+      "target": "#official-site",
+      "html": "<div id=\"official-site\">",
+      "element": {
+       "available": true,
+       "selector": "#official-site",
+       "selector_matches": 1,
+       "tag": "div",
+       "role": null,
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": "official-site",
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 55,
+        "y": 0,
+        "width": 1170,
+        "height": 22
+       },
+       "rect_page": {
+        "x": 55,
+        "y": 0,
+        "width": 1170,
+        "height": 22
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": null,
+       "region_ancestry": [],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": true,
+       "ancestry_complete": true,
+       "ancestry_depth": 4
+      },
+      "page_id": "399fb195bc15a6e7",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:50.355Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     },
+     {
+      "url": "https://par.nsf.gov/faq",
+      "target": "#official-site",
+      "html": "<div id=\"official-site\">",
+      "element": {
+       "available": true,
+       "selector": "#official-site",
+       "selector_matches": 1,
+       "tag": "div",
+       "role": null,
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": "official-site",
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 55,
+        "y": 0,
+        "width": 1170,
+        "height": 22
+       },
+       "rect_page": {
+        "x": 55,
+        "y": 0,
+        "width": 1170,
+        "height": 22
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": null,
+       "region_ancestry": [],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": true,
+       "ancestry_complete": true,
+       "ancestry_depth": 4
+      },
+      "page_id": "5e519069901e876c",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:41.173Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     },
+     {
+      "url": "https://par.nsf.gov/contact",
+      "target": "#official-site",
+      "html": "<div id=\"official-site\">",
+      "element": {
+       "available": true,
+       "selector": "#official-site",
+       "selector_matches": 1,
+       "tag": "div",
+       "role": null,
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": "official-site",
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 55,
+        "y": 0,
+        "width": 1170,
+        "height": 22
+       },
+       "rect_page": {
+        "x": 55,
+        "y": 0,
+        "width": 1170,
+        "height": 22
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": null,
+       "region_ancestry": [],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": true,
+       "ancestry_complete": true,
+       "ancestry_depth": 4
+      },
+      "page_id": "da7b13ee31d434d9",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:54.690Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     },
+     {
+      "url": "https://par.nsf.gov/",
+      "target": "#official-site",
+      "html": "<div id=\"official-site\">",
+      "element": {
+       "available": true,
+       "selector": "#official-site",
+       "selector_matches": 1,
+       "tag": "div",
+       "role": null,
+       "name": null,
+       "name_source": "none",
+       "labelledby_ids": [],
+       "id": "official-site",
+       "shadow": false,
+       "iframe": false,
+       "visible": true,
+       "rect": {
+        "x": 55,
+        "y": 0,
+        "width": 1170,
+        "height": 22
+       },
+       "rect_page": {
+        "x": 55,
+        "y": 0,
+        "width": 1170,
+        "height": 22
+       },
+       "text_anchor": null
+      },
+      "semantic_context": {
+       "nearest_region": null,
+       "region_ancestry": [],
+       "widget": null,
+       "widget_ancestry": [],
+       "path": [],
+       "in_dialog": false,
+       "unnamed_landmarks": [],
+       "unclassified": true,
+       "ancestry_complete": true,
+       "ancestry_depth": 4
+      },
+      "page_id": "ede606c6e2d93f43",
+      "run_id": "2026-12-14T00-13-07-869Z-523ec1",
+      "scanned_at": "2026-12-14T00:13:27.209Z",
+      "engine_version": "4.14.0",
+      "browser_context": {
+       "viewport": {
+        "width": 1280,
+        "height": 800
+       },
+       "device_scale_factor": 1,
+       "color_scheme": "light",
+       "forced_colors": "none",
+       "reduced_motion": "no-preference",
+       "locale": "en"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "alfa": {
+  "failedTotal": 0,
+  "pagesWithFailures": 0,
+  "pagesScanned": 0,
+  "skippedPages": 0,
+  "skipped": [],
+  "medianFailures": null,
+  "element_evidence": null,
+  "rules": {}
+ },
+ "consensus": {
+  "uniqueIssues": 10,
+  "consensus": 0,
+  "axeOnly": 10,
+  "alfaOnly": 0,
+  "rawAxe": 10,
+  "rawAlfa": 0,
+  "byKey": {
+   "axe-core:landmark-contentinfo-is-top-level": {
+    "actRuleId": null,
+    "axeRules": [
+     "landmark-contentinfo-is-top-level"
+    ],
+    "alfaRules": [],
+    "pages": 4,
+    "engines": "axe"
+   },
+   "axe-core:page-has-heading-one": {
+    "actRuleId": null,
+    "axeRules": [
+     "page-has-heading-one"
+    ],
+    "alfaRules": [],
+    "pages": 2,
+    "engines": "axe"
+   },
+   "axe-core:region": {
+    "actRuleId": null,
+    "axeRules": [
+     "region"
+    ],
+    "alfaRules": [],
+    "pages": 4,
+    "engines": "axe"
+   }
+  }
+ },
+ "regions": {
+  "basis": "stored_examples",
+  "findings_total": 3,
+  "findings_with_region": 3,
+  "findings_unclassified": 2,
+  "findings_without_evidence": 0,
+  "regions": [
+   {
+    "key": "contentinfo|",
+    "role": "contentinfo",
+    "name": null,
+    "label": "contentinfo (unnamed)",
+    "unclassified": false,
+    "findings": 1,
+    "instances_total": 4,
+    "stored_instances": 4,
+    "pages_affected_sum": 4,
+    "engines": {
+     "axe-core": 1
+    },
+    "components": [],
+    "representative": [
+     {
+      "url": "https://par.nsf.gov/services",
+      "selector": "#footer-wrapper"
+     }
+    ]
+   },
+   {
+    "key": "unclassified",
+    "role": null,
+    "name": null,
+    "label": "unclassified (no landmark)",
+    "unclassified": true,
+    "findings": 2,
+    "instances_total": 6,
+    "stored_instances": 6,
+    "pages_affected_sum": 6,
+    "engines": {
+     "axe-core": 2
+    },
+    "components": [],
+    "representative": [
+     {
+      "url": "https://par.nsf.gov/services",
+      "selector": "html"
+     },
+     {
+      "url": "https://par.nsf.gov/services",
+      "selector": "#official-site"
+     }
+    ]
+   }
+  ],
+  "csv": "par.nsf.gov_14DEC2026_regions.csv"
+ },
+ "widgetGroups": null,
+ "sustainability": {
+  "pages": 1,
+  "medianBytes": 1347789,
+  "meanBytes": 1347789,
+  "medianRequests": 32,
+  "totalCo2g": 0.2,
+  "meanCo2g": 0.1997,
+  "totalEnergyWh": 0.4,
+  "meanEnergyWh": 0.4043
+ },
+ "deprecatedHtml": null,
+ "resources": null,
+ "standards": {
+  "pagesChecked": 1,
+  "checks": [
+   {
+    "id": "schema-gov",
+    "label": "schema.org GovernmentOrganization markup",
+    "pass": 0,
+    "total": 1,
+    "rate": 0
+   },
+   {
+    "id": "canonical",
+    "label": "Canonical URL declared",
+    "pass": 0,
+    "total": 1,
+    "rate": 0
+   },
+   {
+    "id": "hreflang",
+    "label": "hreflang alternates declared",
+    "pass": 0,
+    "total": 1,
+    "rate": 0
+   },
+   {
+    "id": "charset",
+    "label": "Character encoding declared",
+    "pass": 0,
+    "total": 1,
+    "rate": 0
+   },
+   {
+    "id": "open-graph",
+    "label": "Open Graph tags (0/6)",
+    "pass": 0,
+    "total": 1,
+    "rate": 0
+   },
+   {
+    "id": "twitter-card",
+    "label": "Twitter card metadata",
+    "pass": 0,
+    "total": 1,
+    "rate": 0
+   },
+   {
+    "id": "open-social",
+    "label": "Open social presence (Mastodon/Bluesky) linked",
+    "pass": 0,
+    "total": 1,
+    "rate": 0
+   },
+   {
+    "id": "title",
+    "label": "Page has a <title>",
+    "pass": 1,
+    "total": 1,
+    "rate": 100
+   },
+   {
+    "id": "description",
+    "label": "Meta description present",
+    "pass": 1,
+    "total": 1,
+    "rate": 100
+   },
+   {
+    "id": "lang",
+    "label": "Document language (lang) set",
+    "pass": 1,
+    "total": 1,
+    "rate": 100
+   },
+   {
+    "id": "viewport",
+    "label": "Responsive viewport (zoom not disabled)",
+    "pass": 1,
+    "total": 1,
+    "rate": 100
+   }
+  ],
+  "social": []
+ },
+ "resilience": {
+  "pagesChecked": 1,
+  "checks": [
+   {
+    "id": "pwa-manifest",
+    "label": "Web app manifest declared",
+    "pass": 0,
+    "total": 1,
+    "rate": 0,
+    "why": "A web app manifest is required for installability and controls how the app appears when launched.",
+    "evidenceExamples": []
+   },
+   {
+    "id": "pwa-service-worker",
+    "label": "Service worker registered",
+    "pass": 0,
+    "total": 1,
+    "rate": 0,
+    "why": "A service worker is what makes offline access, caching, and background sync possible.",
+    "evidenceExamples": []
+   },
+   {
+    "id": "pwa-theme-color",
+    "label": "Theme color declared",
+    "pass": 0,
+    "total": 1,
+    "rate": 0,
+    "why": "Theme color controls the browser chrome/status-bar color when the site is installed or bookmarked.",
+    "evidenceExamples": []
+   },
+   {
+    "id": "pwa-apple-touch-icon",
+    "label": "Apple touch icon (iOS/bookmark icon)",
+    "pass": 0,
+    "total": 1,
+    "rate": 0,
+    "why": "iOS uses this icon for home-screen bookmarks and \"Add to Home Screen\" — without it the icon falls back to a screenshot.",
+    "evidenceExamples": []
+   },
+   {
+    "id": "manifest-parsed",
+    "label": "Manifest fetched and parsed successfully",
+    "pass": 0,
+    "total": 1,
+    "rate": 0,
+    "why": "A manifest that fails to parse cannot drive installability or launch behavior even if the link is present.",
+    "evidenceExamples": [
+     {
+      "evidence": "No manifest declared",
+      "url": "https://par.nsf.gov/contact"
+     }
+    ]
+   },
+   {
+    "id": "manifest-maskable-icon",
+    "label": "Manifest declares a maskable icon",
+    "pass": 0,
+    "total": 1,
+    "rate": 0,
+    "why": "A maskable icon lets the OS safely crop/mask the app icon on different device shapes without clipping content.",
+    "evidenceExamples": [
+     {
+      "evidence": "No manifest declared",
+      "url": "https://par.nsf.gov/contact"
+     }
+    ]
+   },
+   {
+    "id": "sw-active",
+    "label": "Service worker is active (not just registered)",
+    "pass": 0,
+    "total": 1,
+    "rate": 0,
+    "why": "An active service worker (not just registered) is what actually intercepts requests and serves cached content.",
+    "evidenceExamples": []
+   },
+   {
+    "id": "sw-controlling",
+    "label": "Service worker controls this page load",
+    "pass": 0,
+    "total": 1,
+    "rate": 0,
+    "why": "A controlling service worker means THIS page load is being served/intercepted, not just a future one.",
+    "evidenceExamples": []
+   },
+   {
+    "id": "installable",
+    "label": "Meets basic installability criteria",
+    "pass": 0,
+    "total": 1,
+    "rate": 0,
+    "why": "Determines whether the browser can realistically offer \"Add to Home Screen\" / install, based on manifest + service worker + HTTPS together.",
+    "evidenceExamples": [
+     {
+      "evidence": "no readable web app manifest; no service worker registered",
+      "url": "https://par.nsf.gov/contact"
+     }
+    ]
+   },
+   {
+    "id": "pwa-https",
+    "label": "HTTPS (required for service workers)",
+    "pass": 1,
+    "total": 1,
+    "rate": 100,
+    "why": "HTTPS is required for service workers and most install prompts.",
+    "evidenceExamples": []
+   }
+  ],
+  "offline": null
+ },
+ "security": null,
+ "publicInterest": {
+  "engine": "public-interest",
+  "checkedAt": "2026-12-14T00:13:46.420Z",
+  "a11yStatement": {
+   "result": "pass",
+   "url": "https://www.nsf.gov/policies/access.jsp",
+   "confidence": "medium",
+   "checkedAt": "2026-12-14T00:13:41.430Z"
+  },
+  "carbonTxt": {
+   "result": "fail",
+   "url": null,
+   "valid": false,
+   "fields": {},
+   "checkedAt": "2026-12-14T00:13:41.431Z"
+  },
+  "greenWebFoundation": {
+   "result": "fail",
+   "green": false,
+   "hostedBy": null,
+   "url": "https://api.thegreenwebfoundation.org/greencheck/par.nsf.gov",
+   "checkedAt": "2026-12-14T00:13:41.431Z"
+  },
+  "sitemaps": {
+   "xml": {
+    "found": false,
+    "url": null
+   },
+   "human": {
+    "found": true,
+    "url": "https://par.nsf.gov/sitemap"
+   },
+   "checkedAt": "2026-12-14T00:13:41.432Z"
+  }
+ },
+ "plainLanguage": {
+  "pagesChecked": 2,
+  "pagesScored": 2,
+  "medianWordsPerPage": 243,
+  "medianReadingEase": 17,
+  "medianGrade": 17,
+  "topUnexplainedAcronyms": [
+   {
+    "acronym": "PAR",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "acronym": "ID",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "acronym": "CC",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "acronym": "RDF",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "acronym": "ISSN",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "acronym": "NSF",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "acronym": "AM",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "acronym": "PM",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/contact"
+    ]
+   }
+  ],
+  "spellingLocales": [
+   "en-US"
+  ],
+  "topMisspellings": [
+   {
+    "word": "AudiovisualBookBook",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "word": "ChapterConference",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "word": "PaperConference",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "word": "ProceedingData",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "word": "PaperDatasetDissertationEducational",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "word": "CurriculumJournal",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "word": "ArticleModelPosted",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "word": "ContentServiceSoftwareSoundWorkshop",
+    "pages": 2,
+    "examplePages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "word": "Crossref",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "word": "https",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "word": "www",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "word": "crossref",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "word": "Funder",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "word": "FundRef",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "word": "funder",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "word": "Centres",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "word": "issn",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/services"
+    ]
+   },
+   {
+    "word": "rgov",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/contact"
+    ]
+   },
+   {
+    "word": "nsf",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/contact"
+    ]
+   }
+  ]
+ },
+ "lighthouse": {
+  "pagesSampled": 1,
+  "medianPerformance": 56,
+  "medianAccessibility": 96,
+  "medianBestPractices": 88,
+  "medianSeo": 100,
+  "medianPwa": null,
+  "medianAgentic": 100,
+  "distributions": {
+   "performance": {
+    "min": 56,
+    "max": 56,
+    "p10": 56,
+    "p25": 56,
+    "p50": 56,
+    "p75": 56,
+    "p90": 56,
+    "range": 0,
+    "spreadP10toP90": 0,
+    "iqr": 0
+   },
+   "accessibility": {
+    "min": 96,
+    "max": 96,
+    "p10": 96,
+    "p25": 96,
+    "p50": 96,
+    "p75": 96,
+    "p90": 96,
+    "range": 0,
+    "spreadP10toP90": 0,
+    "iqr": 0
+   },
+   "bestPractices": {
+    "min": 88,
+    "max": 88,
+    "p10": 88,
+    "p25": 88,
+    "p50": 88,
+    "p75": 88,
+    "p90": 88,
+    "range": 0,
+    "spreadP10toP90": 0,
+    "iqr": 0
+   },
+   "seo": {
+    "min": 100,
+    "max": 100,
+    "p10": 100,
+    "p25": 100,
+    "p50": 100,
+    "p75": 100,
+    "p90": 100,
+    "range": 0,
+    "spreadP10toP90": 0,
+    "iqr": 0
+   },
+   "agentic": {
+    "min": 100,
+    "max": 100,
+    "p10": 100,
+    "p25": 100,
+    "p50": 100,
+    "p75": 100,
+    "p90": 100,
+    "range": 0,
+    "spreadP10toP90": 0,
+    "iqr": 0
+   }
+  },
+  "metrics": {
+   "firstContentfulPaintMs": 1571,
+   "largestContentfulPaintMs": 5249,
+   "speedIndexMs": 2294,
+   "totalBlockingTimeMs": 1145,
+   "cumulativeLayoutShift": 0
+  },
+  "pwaSignals": [],
+  "recommendations": [
+   {
+    "id": "unused-javascript",
+    "category": "performance",
+    "title": "Reduce unused JavaScript",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 224407,
+    "savingsMs": 950,
+    "savingsBytesMedian": 224407,
+    "savingsBytesP75": 224407,
+    "savingsMsMedian": 950,
+    "savingsMsP75": 950
+   },
+   {
+    "id": "unused-css-rules",
+    "category": "performance",
+    "title": "Reduce unused CSS",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 36413,
+    "savingsMs": 0,
+    "savingsBytesMedian": 36413,
+    "savingsBytesP75": 36413,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   },
+   {
+    "id": "errors-in-console",
+    "category": "best-practices",
+    "title": "Browser errors were logged to the console",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 0,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   },
+   {
+    "id": "image-size-responsive",
+    "category": "best-practices",
+    "title": "Serves images with low resolution",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 0,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   },
+   {
+    "id": "mainthread-work-breakdown",
+    "category": "performance",
+    "title": "Minimize main-thread work",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 1150,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 1150,
+    "savingsMsP75": 1150
+   },
+   {
+    "id": "bootup-time",
+    "category": "performance",
+    "title": "Reduce JavaScript execution time",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 1050,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 1050,
+    "savingsMsP75": 1050
+   },
+   {
+    "id": "inspector-issues",
+    "category": "best-practices",
+    "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 0,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   },
+   {
+    "id": "webmcp-registered-tools",
+    "category": "agentic-browsing",
+    "title": "WebMCP tools registered",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 0,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   },
+   {
+    "id": "webmcp-form-coverage",
+    "category": "agentic-browsing",
+    "title": "WebMCP form coverage",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 0,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   },
+   {
+    "id": "webmcp-schema-validity",
+    "category": "agentic-browsing",
+    "title": "WebMCP schemas are valid",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 0,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   },
+   {
+    "id": "llms-txt",
+    "category": "agentic-browsing",
+    "title": "llms.txt follows recommendations",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 0,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   },
+   {
+    "id": "ard-schema",
+    "category": "agentic-browsing",
+    "title": "`ai-catalog.json` schema is valid",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 0,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   },
+   {
+    "id": "cache-insight",
+    "category": "performance",
+    "title": "Use efficient cache lifetimes",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 150,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 150,
+    "savingsMsP75": 150
+   },
+   {
+    "id": "font-display-insight",
+    "category": "performance",
+    "title": "Font display",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 100,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 100,
+    "savingsMsP75": 100
+   },
+   {
+    "id": "forced-reflow-insight",
+    "category": "performance",
+    "title": "Forced reflow",
+    "pages": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ],
+    "savingsBytes": 0,
+    "savingsMs": 0,
+    "savingsBytesMedian": 0,
+    "savingsBytesP75": 0,
+    "savingsMsMedian": 0,
+    "savingsMsP75": 0
+   }
+  ]
+ },
+ "linkCheck": null,
+ "errorPages": [],
+ "tech": [
+  {
+   "name": "Google Analytics",
+   "category": "Analytics",
+   "categories": [
+    "Analytics"
+   ],
+   "confidence": 100,
+   "version": null,
+   "website": "https://google.com/analytics",
+   "cpe": null,
+   "pagesConfirmed": 1,
+   "examplePages": [
+    "https://par.nsf.gov/"
+   ]
+  },
+  {
+   "name": "jsDelivr",
+   "category": "CDN",
+   "categories": [
+    "CDN"
+   ],
+   "confidence": 100,
+   "version": null,
+   "website": "https://www.jsdelivr.com/",
+   "cpe": null,
+   "pagesConfirmed": 1,
+   "examplePages": [
+    "https://par.nsf.gov/"
+   ]
+  },
+  {
+   "name": "jQuery",
+   "category": "JavaScript libraries",
+   "categories": [
+    "JavaScript libraries"
+   ],
+   "confidence": 100,
+   "version": null,
+   "website": "https://jquery.com",
+   "cpe": "cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*",
+   "pagesConfirmed": 1,
+   "examplePages": [
+    "https://par.nsf.gov/"
+   ]
+  },
+  {
+   "name": "HSTS",
+   "category": "Security",
+   "categories": [
+    "Security"
+   ],
+   "confidence": 100,
+   "version": null,
+   "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+   "cpe": null,
+   "pagesConfirmed": 1,
+   "examplePages": [
+    "https://par.nsf.gov/"
+   ]
+  },
+  {
+   "name": "Apache HTTP Server",
+   "category": "Web servers",
+   "categories": [
+    "Web servers"
+   ],
+   "confidence": 100,
+   "version": null,
+   "website": "https://httpd.apache.org/",
+   "cpe": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+   "pagesConfirmed": 1,
+   "examplePages": [
+    "https://par.nsf.gov/"
+   ]
+  }
+ ],
+ "images": {
+  "pagesScanned": 4,
+  "totalImages": 24,
+  "uniqueImages": 5,
+  "missingAlt": 0,
+  "decorative": 0,
+  "withAlt": 24,
+  "altVerdicts": {
+   "GOOD": 5
+  }
+ },
+ "techFindings": {
+  "model": {
+   "pages": 1,
+   "tech": {
+    "Google Analytics": 1,
+    "jsDelivr": 1,
+    "jQuery": 1,
+    "HSTS": 1,
+    "Apache HTTP Server": 1
+   },
+   "finding": {
+    "axe:landmark-contentinfo-is-top-level": 1,
+    "axe:page-has-heading-one": 1,
+    "axe:region": 1
+   },
+   "pair": {
+    "Google Analytics": {
+     "axe:landmark-contentinfo-is-top-level": 1,
+     "axe:page-has-heading-one": 1,
+     "axe:region": 1
+    },
+    "jsDelivr": {
+     "axe:landmark-contentinfo-is-top-level": 1,
+     "axe:page-has-heading-one": 1,
+     "axe:region": 1
+    },
+    "jQuery": {
+     "axe:landmark-contentinfo-is-top-level": 1,
+     "axe:page-has-heading-one": 1,
+     "axe:region": 1
+    },
+    "HSTS": {
+     "axe:landmark-contentinfo-is-top-level": 1,
+     "axe:page-has-heading-one": 1,
+     "axe:region": 1
+    },
+    "Apache HTTP Server": {
+     "axe:landmark-contentinfo-is-top-level": 1,
+     "axe:page-has-heading-one": 1,
+     "axe:region": 1
+    }
+   },
+   "engines": {
+    "axe": {
+     "pages": 1,
+     "tech": {
+      "Google Analytics": 1,
+      "jsDelivr": 1,
+      "jQuery": 1,
+      "HSTS": 1,
+      "Apache HTTP Server": 1
+     }
+    }
+   }
+  },
+  "associations": []
+ },
+ "thirdParty": {
+  "pagesScanned": 1,
+  "vendors": [
+   {
+    "origin": "jsdelivr.net",
+    "pages": 1,
+    "pagesWithScripts": 1,
+    "isScriptVendor": true,
+    "medianBytes": 380754,
+    "medianDurationMs": 52,
+    "medianRequests": 4,
+    "pagesWithFindings": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "origin": "gstatic.com",
+    "pages": 1,
+    "pagesWithScripts": 0,
+    "isScriptVendor": false,
+    "medianBytes": 175076,
+    "medianDurationMs": 0,
+    "medianRequests": 1,
+    "pagesWithFindings": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "origin": "googletagmanager.com",
+    "pages": 1,
+    "pagesWithScripts": 1,
+    "isScriptVendor": true,
+    "medianBytes": 170403,
+    "medianDurationMs": 69,
+    "medianRequests": 1,
+    "pagesWithFindings": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "origin": "digitalgov.gov",
+    "pages": 1,
+    "pagesWithScripts": 1,
+    "isScriptVendor": true,
+    "medianBytes": 42735,
+    "medianDurationMs": 63,
+    "medianRequests": 2,
+    "pagesWithFindings": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "origin": "google-analytics.com",
+    "pages": 1,
+    "pagesWithScripts": 1,
+    "isScriptVendor": true,
+    "medianBytes": 17219,
+    "medianDurationMs": 94,
+    "medianRequests": 2,
+    "pagesWithFindings": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "origin": "googleapis.com",
+    "pages": 1,
+    "pagesWithScripts": 0,
+    "isScriptVendor": false,
+    "medianBytes": 950,
+    "medianDurationMs": 78,
+    "medianRequests": 2,
+    "pagesWithFindings": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "origin": "research.gov",
+    "pages": 1,
+    "pagesWithScripts": 0,
+    "isScriptVendor": false,
+    "medianBytes": 43,
+    "medianDurationMs": 516,
+    "medianRequests": 2,
+    "pagesWithFindings": 1,
+    "examplePages": [
+     "https://par.nsf.gov/"
+    ]
+   }
+  ]
+ },
+ "componentClusters": {
+  "design_system": "none",
+  "design_system_label": "none",
+  "design_system_theme": null,
+  "template_page_threshold": 10,
+  "total_clusters": 3,
+  "clusters": [
+   {
+    "id": "cc-14ee8b957c21",
+    "engine_key": "axe-core",
+    "rule_id": "landmark-contentinfo-is-top-level",
+    "severity": "Serious",
+    "rule_pages_affected": 4,
+    "pages_affected": 4,
+    "instances": 4,
+    "selector_path": "#footer-wrapper",
+    "snippet_shape": "footer:role",
+    "representative_selector": "#footer-wrapper",
+    "representative_snippet": "<footer class=\"row\" id=\"footer-wrapper\" role=\"contentinfo\">",
+    "design_components": [],
+    "drift": false,
+    "drift_tokens": [],
+    "likely_source": "unknown",
+    "distinct_components_for_rule": 1,
+    "action_score": 14.4,
+    "estimated_fix_impact": {
+     "findings": 4,
+     "pages": 4,
+     "counting_basis": "engine_observations_not_tasks",
+     "remediation_task_count": null,
+     "ownership": "not_established",
+     "statement": "Observed 4 engine finding instance(s) on 4 page(s); number of fixes and ownership are not established."
+    },
+    "affected_pages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "id": "cc-6437f01d99df",
+    "engine_key": "axe-core",
+    "rule_id": "region",
+    "severity": "Serious",
+    "rule_pages_affected": 4,
+    "pages_affected": 4,
+    "instances": 4,
+    "selector_path": "#official-site",
+    "snippet_shape": "div:",
+    "representative_selector": "#official-site",
+    "representative_snippet": "<div id=\"official-site\">",
+    "design_components": [],
+    "drift": false,
+    "drift_tokens": [],
+    "likely_source": "unknown",
+    "distinct_components_for_rule": 1,
+    "action_score": 14.4,
+    "estimated_fix_impact": {
+     "findings": 4,
+     "pages": 4,
+     "counting_basis": "engine_observations_not_tasks",
+     "remediation_task_count": null,
+     "ownership": "not_established",
+     "statement": "Observed 4 engine finding instance(s) on 4 page(s); number of fixes and ownership are not established."
+    },
+    "affected_pages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "id": "cc-8cbe4219c5ad",
+    "engine_key": "axe-core",
+    "rule_id": "page-has-heading-one",
+    "severity": "Serious",
+    "rule_pages_affected": 2,
+    "pages_affected": 2,
+    "instances": 2,
+    "selector_path": "html",
+    "snippet_shape": "html:",
+    "representative_selector": "html",
+    "representative_snippet": "<html lang=\"en\">",
+    "design_components": [],
+    "drift": false,
+    "drift_tokens": [],
+    "likely_source": "content",
+    "distinct_components_for_rule": 1,
+    "action_score": 7.2,
+    "estimated_fix_impact": {
+     "findings": 2,
+     "pages": 2,
+     "counting_basis": "engine_observations_not_tasks",
+     "remediation_task_count": null,
+     "ownership": "not_established",
+     "statement": "Observed 2 engine finding instance(s) on 2 page(s); number of fixes and ownership are not established."
+    },
+    "affected_pages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/"
+    ]
+   }
+  ],
+  "top_actions": [
+   {
+    "id": "cc-14ee8b957c21",
+    "engine_key": "axe-core",
+    "rule_id": "landmark-contentinfo-is-top-level",
+    "severity": "Serious",
+    "rule_pages_affected": 4,
+    "pages_affected": 4,
+    "instances": 4,
+    "selector_path": "#footer-wrapper",
+    "snippet_shape": "footer:role",
+    "representative_selector": "#footer-wrapper",
+    "representative_snippet": "<footer class=\"row\" id=\"footer-wrapper\" role=\"contentinfo\">",
+    "design_components": [],
+    "drift": false,
+    "drift_tokens": [],
+    "likely_source": "unknown",
+    "distinct_components_for_rule": 1,
+    "action_score": 14.4,
+    "estimated_fix_impact": {
+     "findings": 4,
+     "pages": 4,
+     "counting_basis": "engine_observations_not_tasks",
+     "remediation_task_count": null,
+     "ownership": "not_established",
+     "statement": "Observed 4 engine finding instance(s) on 4 page(s); number of fixes and ownership are not established."
+    },
+    "affected_pages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "id": "cc-6437f01d99df",
+    "engine_key": "axe-core",
+    "rule_id": "region",
+    "severity": "Serious",
+    "rule_pages_affected": 4,
+    "pages_affected": 4,
+    "instances": 4,
+    "selector_path": "#official-site",
+    "snippet_shape": "div:",
+    "representative_selector": "#official-site",
+    "representative_snippet": "<div id=\"official-site\">",
+    "design_components": [],
+    "drift": false,
+    "drift_tokens": [],
+    "likely_source": "unknown",
+    "distinct_components_for_rule": 1,
+    "action_score": 14.4,
+    "estimated_fix_impact": {
+     "findings": 4,
+     "pages": 4,
+     "counting_basis": "engine_observations_not_tasks",
+     "remediation_task_count": null,
+     "ownership": "not_established",
+     "statement": "Observed 4 engine finding instance(s) on 4 page(s); number of fixes and ownership are not established."
+    },
+    "affected_pages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "id": "cc-8cbe4219c5ad",
+    "engine_key": "axe-core",
+    "rule_id": "page-has-heading-one",
+    "severity": "Serious",
+    "rule_pages_affected": 2,
+    "pages_affected": 2,
+    "instances": 2,
+    "selector_path": "html",
+    "snippet_shape": "html:",
+    "representative_selector": "html",
+    "representative_snippet": "<html lang=\"en\">",
+    "design_components": [],
+    "drift": false,
+    "drift_tokens": [],
+    "likely_source": "content",
+    "distinct_components_for_rule": 1,
+    "action_score": 7.2,
+    "estimated_fix_impact": {
+     "findings": 2,
+     "pages": 2,
+     "counting_basis": "engine_observations_not_tasks",
+     "remediation_task_count": null,
+     "ownership": "not_established",
+     "statement": "Observed 2 engine finding instance(s) on 2 page(s); number of fixes and ownership are not established."
+    },
+    "affected_pages": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/"
+    ]
+   }
+  ],
+  "design_component_usage": [],
+  "page_component_usage": [],
+  "drift_page_count": 0,
+  "drift_pages": [],
+  "drift_clusters": []
+ },
+ "sharedComponents": null,
+ "componentGroups": null,
+ "pageFamilies": null,
+ "pagesAttempted": 4,
+ "pagesSucceeded": 4,
+ "access": {
+  "level": "ok",
+  "audited": 4,
+  "attempted": 4,
+  "firewall": {
+   "pages": 0,
+   "challenges": 0,
+   "refusals": 0,
+   "statuses": {},
+   "by": []
+  },
+  "robots": {
+   "rootBlocked": false,
+   "skipped": 0
+  },
+  "connection": null,
+  "errorStatuses": {}
+ },
+ "evidenceCoverage": {
+  "basis": "findings",
+  "findings_total": 3,
+  "occurrences_stored": 10,
+  "element_evidence": {
+   "captured": 3,
+   "not_captured": 0,
+   "not_applicable": 0,
+   "unsupported_dom_boundary": 0,
+   "no_stored_examples": 0
+  },
+  "usable_locator": {
+   "captured": 3,
+   "unavailable": 0
+  },
+  "semantic_region": {
+   "captured": 1,
+   "no_containing_landmark": 2,
+   "unavailable": 0
+  },
+  "widget": {
+   "captured": 0,
+   "no_widget": 3,
+   "unavailable": 0
+  },
+  "component": {
+   "attributed": 0,
+   "unattributed": 3
+  },
+  "screenshot": {
+   "available": 0,
+   "unavailable": 3
+  },
+  "reproduction": {
+   "eligible": 3,
+   "unavailable": 0
+  },
+  "findings_with_detailed_evidence": 3,
+  "findings_without_detailed_evidence": 0,
+  "by_engine": {
+   "axe-core": {
+    "findings": 3,
+    "element_captured": 3,
+    "locator_captured": 3,
+    "reproduction_eligible": 3
+   },
+   "alfa": {
+    "findings": 0,
+    "element_captured": 0,
+    "locator_captured": 0,
+    "reproduction_eligible": 0
+   },
+   "deprecated-html": {
+    "findings": 0,
+    "element_captured": 0,
+    "locator_captured": 0,
+    "reproduction_eligible": 0
+   }
+  },
+  "notes": "Finding-level sample coverage. Counts are not element-occurrence totals; screenshots and page detail follow retention."
+ }
+}
