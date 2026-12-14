@@ -1,0 +1,320 @@
+{
+ "runId": "2026-12-14T02-00-47-598Z-4f6284",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T02:00:48.065Z",
+ "scanned": [
+  "51192b89bb7201f6",
+  "cb7b95d9311ea9da",
+  "fb984b12651e5d33",
+  "490b88e683441790",
+  "0fcd02baefcb0258",
+  "cc842c2e0f7f3521",
+  "eab4fffae170ab8e",
+  "b8c6aa63485a0d0f",
+  "e386932360a19d18",
+  "d8083b1a93c2af88",
+  "170c03117e2a7462",
+  "47481221ab52df4f",
+  "51f18c33dee31b3f",
+  "af03b8d28c4ca3ef",
+  "44363095df6417c3",
+  "48db40b1d3db6c59",
+  "920225843419a35c",
+  "1eb7c192213cb86c",
+  "6bc3b34d64c6ce4b",
+  "7ba94605ab770f7a",
+  "7d9304a8c1996d04",
+  "d9fee19c6dacc690",
+  "52ff8c8ed4862d62"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 316,
+  "checked": 316,
+  "brokenCount": 27,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_eFcqrhKCRYmTxzPtPRufOw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/expandai-program-webinars"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=(title:42%20section:1862o-12%20edition:prelim)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hsi-net-hsi-program-network-resource-centers-hubs/506052/nsf22-602"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/dmr/awards/imi.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf08-558/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf08-558/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf08-558/solicitation",
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf08-558/solicitation",
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_l079YZmYTFGPUS7gO4FmnA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/informational-webinars-mid-scale-research-infrastructure-2/2023-04-17"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_-m6VQkpKQqm8jzHCwOD7_Q",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/informational-webinars-mid-scale-research-infrastructure-2/2023-04-17"
+    ]
+   },
+   {
+    "url": "https://beta.nsf.gov/funding/opportunities/mid-scale-research-infrastructure-2-mid-scale-ri-2/announcements/95539",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/informational-webinars-mid-scale-research-infrastructure-2/2023-04-17"
+    ]
+   },
+   {
+    "url": "https://www.nigms.nih.gov/Research/specificareas/mathbio",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf22-600/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nigms.nih.gov/research-areas",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf22-600/solicitation"
+    ]
+   },
+   {
+    "url": "https://grants.nih.gov/grants/how-to-apply-application-guide/forms-g/general/g.500-phs-human-subjects-and-clinical-trials-information.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf22-600/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nigms.nih.gov/Research/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf22-600/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_05NNwO5-RkGPZDBrFilY8Q",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/addressing-systems-challenges-through-engineering-teams-2"
+    ]
+   },
+   {
+    "url": "http://www.cise.nsf.gov/sci/reports/atkins.pdf",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf08-558/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.caise.insci.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/microsites/ostp/pcast-stem-ed-final.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "http://caise.insci.org/uploads/docs/Eval_Framework.pdf",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.exhibitfiles.org/",
+    "status": 521,
+    "reason": "HTTP 521",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.amstat.org/education/pdfs/UsingStatisticsEffectivelyInMathEdResearch.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "http://caise.insci.org/resources",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.cpb.org/",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "https://ssr.seas.harvard.edu/robobee-project",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.nsf.gov/news/nsf-invests-36m-computing-projects-promise-maximize"
+    ]
+   },
+   {
+    "url": "http://www07.grants.gov/applicants/app_help_reso.jsp",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf12-560/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/P_B6CzkdTQOWw2wEbt83LQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/e-rise-office-hours/2025-05-27"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_s8O9CVbfS1GLwviVjmOTYQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/computer-information-science-engineering-research-initiation-0"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "alfa": 15,
+  "plain-language": 10,
+  "resources": 23,
+  "images": 23,
+  "standards": 13,
+  "lighthouse": 4,
+  "link-check": 23,
+  "third-party": 1,
+  "security": 7,
+  "tech": 2,
+  "public-interest": 2,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T02:04:58.531Z"
+}
