@@ -1,0 +1,159 @@
+{
+ "runId": "2026-12-14T23-30-18-186Z-3c66a1",
+ "week": "2026-W51",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T23:30:20.926Z",
+ "scanned": [
+  "2114299063fcd666",
+  "7391fce832cf4516",
+  "74d6ca561adf3a93",
+  "5bebca62896e5dd1",
+  "800c5b013a22b8d3",
+  "7b58fe8616bcde64",
+  "93c5c45605765a61",
+  "ba7a25a80f4487a4",
+  "fcf1fe3418cefe2b",
+  "9212677a4fa1fea1",
+  "9875de95a5dee0fb",
+  "e794c9b4c2c550cf",
+  "ec5a166cec524733",
+  "7bf418d9c009a882",
+  "b316c4fe06fe4692",
+  "9a03c2a541822b26",
+  "d797819d7f930736",
+  "c3a5f1571abf2b19",
+  "0da3104d764bd171",
+  "e660082b7b357ab8",
+  "d1e2a88f1b0090b9",
+  "7bf7cc327b0ac966",
+  "ec1d56132b4ae10e",
+  "6b7d52150e8574dd"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 204,
+  "checked": 204,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi/intel.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi/nec.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-soil-technologies-soiltech",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/4"
+    ]
+   },
+   {
+    "url": "https://www.amd.com/en.html",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance"
+    ]
+   },
+   {
+    "url": "https://ops.fhwa.dot.gov/weather/q1_roadimpact.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/achievements/test-helps-rubber-meet-the-road"
+    ]
+   },
+   {
+    "url": "http://www.inrf.uci.edu/cadmim/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics"
+    ]
+   },
+   {
+    "url": "https://asap.mntl.illinois.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "plain-language": 13,
+  "resources": 23,
+  "images": 23,
+  "standards": 13,
+  "link-check": 23,
+  "sustainability": 4,
+  "alfa": 14,
+  "third-party": 6,
+  "security": 2,
+  "deprecated-html": 1,
+  "lighthouse": 2,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T23:32:49.880Z"
+}
