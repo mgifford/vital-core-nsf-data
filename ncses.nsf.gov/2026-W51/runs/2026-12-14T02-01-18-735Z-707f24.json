@@ -1,0 +1,111 @@
+{
+ "runId": "2026-12-14T02-01-18-735Z-707f24",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T02:01:21.146Z",
+ "scanned": [
+  "b62ac24f4f6ea57f",
+  "9ded94d1ad36b60f",
+  "b8b7ed385ffc091d",
+  "c4f7e079c61cde83",
+  "a2e4a5a0459c039e",
+  "b5d5b9a38cc24261",
+  "4627c30116eb5709",
+  "fdb8cc46ffc98d5e",
+  "63a60bf87b394ea7",
+  "c4b48983925d5ee5",
+  "719954c39c065f02",
+  "04b00f6364c75a65",
+  "3bb67a6265a07c75",
+  "b363e17a12d5b3cb",
+  "43fad7b0fc6cc07c",
+  "57ad87afcfc7c52b",
+  "b365fdec5173170a",
+  "3fac6d479d1d9fa8",
+  "164b284f2ac08094",
+  "af2da707cce735ef",
+  "5e9bac04aaf1e6ae",
+  "4c5eecec7564b938",
+  "8ec7853efe25b746"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3822,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf19304/how-do-i/contact-us",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf19304/how-do-i/get-a-notification-when-new-data-have-been-released"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "plain-language": 13,
+  "resources": 23,
+  "images": 23,
+  "standards": 15,
+  "link-check": 23,
+  "alfa": 10,
+  "deprecated-html": 3,
+  "third-party": 6,
+  "security": 2,
+  "lighthouse": 2,
+  "sustainability": 3,
+  "public-interest": 4,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 8,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T02:06:58.044Z"
+}
