@@ -1,0 +1,136 @@
+{
+ "runId": "2026-12-14T02-00-52-994Z-0aa9ea",
+ "week": "2026-W51",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T02:00:53.607Z",
+ "scanned": [
+  "9c0a9748121d427f",
+  "5496f673165e3b00",
+  "2cafb63925b14e72",
+  "d05a747a29f1ab3a",
+  "7cc5a8093cf4c21d",
+  "77daa1d3dda690e0",
+  "2f20d8f2702f963b",
+  "c5e31398973f5d96",
+  "dbccfab0a7b3695c",
+  "c59f094b097aa1d2",
+  "59723735e7e721df",
+  "1f8535b69c660b6f",
+  "b216c8b75fc2f0a8",
+  "b9d8561bb162357f",
+  "2f1d1baeb82c041b",
+  "a3af376e972b4967",
+  "7feefe090d5760f1",
+  "1e1d872ee9f27751",
+  "c35236906e8343f4",
+  "ad2779a6132cbb36",
+  "f90bc8f13e57efdb",
+  "100b00528a640b9e",
+  "1dc9ae04ca97d9ac",
+  "e5a7ceedb86660da"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 142,
+  "checked": 142,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "http://www.alloyenterprises.co/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=alloy-enterprises-inc"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/resources/awardees/supplement/overview/[/assets/files/awardees/ED-Supp-Template.docx](https://seedfund.nsf.gov/assets/files/awardees/ED-Supp-Template.docx)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
+    ]
+   },
+   {
+    "url": "https://iperf.asee.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/providing-complete-hydrothermal-destruction-of-pfas"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "plain-language": 9,
+  "resources": 23,
+  "images": 23,
+  "standards": 10,
+  "security": 3,
+  "third-party": 4,
+  "link-check": 23,
+  "alfa": 10,
+  "lighthouse": 3,
+  "deprecated-html": 2,
+  "tech": 2,
+  "sustainability": 2,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T02:03:48.583Z"
+}
