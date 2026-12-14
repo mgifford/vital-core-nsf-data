@@ -1,0 +1,296 @@
+{
+ "runId": "2026-12-14T00-12-55-894Z-eb8bf4",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T00:12:58.032Z",
+ "scanned": [
+  "770f014c3294ad9f",
+  "cb7d1a245dfef27c",
+  "988066490f378070",
+  "c0e669a93ebb5024",
+  "3dee0d133c15e7ec",
+  "1c2607e8bc7185e9",
+  "4f009bfe5fd1c419",
+  "7df379315c4e3b26",
+  "fd803d8cd586f528",
+  "e722b1e15c189bbf",
+  "0621ea5befa8a9ba",
+  "1aa83c485dc0773c",
+  "4775e71d4d9eec51",
+  "5818c258cec340c1",
+  "d15e3cbec5a16fc6",
+  "2a7eb3dc323ab028",
+  "e65582728b14cc17",
+  "1c6bb8e6c0a8a2dd",
+  "0a40421478beb2a2",
+  "d120fa7048b54729",
+  "4b2c631ebd105612",
+  "ca9152fa167b4dfd",
+  "0f8702a4ee5ef176",
+  "5c8988cb968e6bfc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 273,
+  "checked": 273,
+  "brokenCount": 24,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/ere/ereweb/ac-ere/sustainable-urban-systems.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-conference-proposals-concepts-advancing-sustainable-urban/nsf19-032"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/ere/ereweb/urbansystems/index.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-conference-proposals-concepts-advancing-sustainable-urban/nsf19-032"
+    ]
+   },
+   {
+    "url": "https://bit.ly/3esQ4iZ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/live-antarctica-story-ice/2022-11-15"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_N9X5842dQ3-B6CkNvYXMwA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mathematical-scientific-foundations-deep-learning-scale-modl"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/div/index.jsp?div=IIS",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-announcement-changes-submission-windows-computer-information/nsf15-079"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/div/index.jsp?div=CCF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-announcement-changes-submission-windows-computer-information/nsf15-079"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/div/index.jsp?div=CNS",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-announcement-changes-submission-windows-computer-information/nsf15-079"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=(title:42%20section:1861%20edition:prelim)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/iids-intelligent-interactive-dynamic-systems"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bfa/dga/policy/guidance.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bfa/dga/policy/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/Definitions/definitions.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/Phase_II/phase_ii.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/IT/it.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/Security.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/Award_Req/award_req.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf04-551/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 11,
+  "plain-language": 16,
+  "resources": 24,
+  "images": 24,
+  "standards": 14,
+  "link-check": 24,
+  "sustainability": 4,
+  "deprecated-html": 3,
+  "tech": 1,
+  "public-interest": 3,
+  "lighthouse": 3,
+  "security": 2,
+  "third-party": 7
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T00:17:02.136Z"
+}
