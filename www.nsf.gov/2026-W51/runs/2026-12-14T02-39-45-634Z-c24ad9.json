@@ -1,0 +1,294 @@
+{
+ "runId": "2026-12-14T02-39-45-634Z-c24ad9",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T02:39:48.601Z",
+ "scanned": [
+  "515b20e5f4ed3c97",
+  "12e058590b21665c",
+  "72a035dfe1515fbf",
+  "ae68951a989054bf",
+  "f5b6afaf947f4d4a",
+  "51208ac6ca4d6e09",
+  "1cabb2c395bc7b41",
+  "d409a16657989d5e",
+  "ca65e751c7776b7f",
+  "b84000f47ae88406",
+  "dc8fbf5ba1c2a4b7",
+  "86d44cf1e30f1275",
+  "8dbb53aa625d041a",
+  "4afa4b915009901f",
+  "629f96346076a8ce",
+  "905d1ae1f38997b3",
+  "ca374953db50ffc5",
+  "38f1926205d11dbd",
+  "775ae9471a29e8f8",
+  "591e0e9985f49f34",
+  "ec0b51a4f645ff4f",
+  "9d7f45699c7b451a",
+  "d4b95c165436c52d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 258,
+  "checked": 258,
+  "brokenCount": 21,
+  "broken": [
+   {
+    "url": "https://service.govdelivery.com/accounts/USNSF/subscriber/new?qsp=823",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ascent-addressing-systems-challenges-through-engineering-teams/505853/nsf25-503",
+     "https://www.nsf.gov/funding/opportunities/interfacial-engineering/506071/pd23-1417",
+     "https://www.nsf.gov/funding/opportunities/d2r2-dark-dimensions-rna-regulome/505978/nsf22-510/solicitation",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/tessa-hill",
+     "https://www.nsf.gov/events/2023-nsf-career-program-informational-webinar",
+     "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/yuan-cheng-b-fung",
+     "https://www.nsf.gov/funding/opportunities/dcl-guidance-rapid-response-research-rapid-proposals-effects/nsf10-024",
+     "https://www.nsf.gov/policies/document/nsf-implementation-october-5th-ombostp-joint-announcement",
+     "https://www.nsf.gov/events/partnership-advance-conservation-science-practice-webinar/2022-08-22",
+     "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/robert-k-merton",
+     "https://www.nsf.gov/events/national-science-board-meeting-140",
+     "https://www.nsf.gov/reports/statistics/trends-graduate-student-enrollment-postdoctoral-appointments",
+     "https://www.nsf.gov/funding/opportunities/vines-verticals-enabling-intelligent-network-systems/506396/nsf25-539",
+     "https://www.nsf.gov/funding/opportunities/recode-reproducible-cells-organoids-directed-differentiation/505776/nsf21-608/solicitation",
+     "https://www.nsf.gov/honorary-awards/pecase/recipients/kimberley-a-venn",
+     "https://www.nsf.gov/events/webinar-partnership-advance-conservation-science-practice",
+     "https://www.nsf.gov/events/live-what-polar-ice-cores-tell-us-about-our-climate/2024-01-18",
+     "https://www.nsf.gov/policies/document/exhibit-300-by10-financial-accounting-system",
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf10-575",
+     "https://www.nsf.gov/funding/opportunities/ideas-lab-practical-fully-connected-quantum-computer/505229/nsf17-548/solicitation",
+     "https://www.nsf.gov/events/dms-virtual-office-hours-7/2020-10-20",
+     "https://www.nsf.gov/news/nsf-awards-42-4m-new-grants-support-future-semiconductors",
+     "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/berni-alder"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/issuances/in147.jsp?org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/d2r2-dark-dimensions-rna-regulome/505978/nsf22-510/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/d2r2-dark-dimensions-rna-regulome/505978/nsf22-510/solicitation",
+     "https://www.nsf.gov/funding/opportunities/recode-reproducible-cells-organoids-directed-differentiation/505776/nsf21-608/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22586/nsf22586.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/2023-nsf-career-program-informational-webinar"
+    ]
+   },
+   {
+    "url": "http://www.nees.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-guidance-rapid-response-research-rapid-proposals-effects/nsf10-024"
+    ]
+   },
+   {
+    "url": "http://www.usgs.gov/newsroom/article.asp?ID=2385&from=rss_home",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-guidance-rapid-response-research-rapid-proposals-effects/nsf10-024"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2024/02/26/joint-statement-endorsing-principles-for-6g-secure-open-and-resilient-by-design/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/vines-verticals-enabling-intelligent-network-systems/506396/nsf25-539"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/recode-reproducible-cells-organoids-directed-differentiation/505776/nsf21-608/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ideas-lab-practical-fully-connected-quantum-computer/505229/nsf17-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_vVTmzJKvS1WxYZw6XpDeBw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/webinar-partnership-advance-conservation-science-practice"
+    ]
+   },
+   {
+    "url": "https://bit.ly/icf-web",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/live-what-polar-ice-cores-tell-us-about-our-climate/2024-01-18"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/funding/cyber_awards.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf10-575"
+    ]
+   },
+   {
+    "url": "http://www.cs.columbia.edu/wrfis",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf10-575"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/news/2008_08_netse.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf10-575"
+    ]
+   },
+   {
+    "url": "http://www.jhuisi.jhu.edu/institute/cybertrust.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf10-575"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/funding/cyber_awards.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf10-575"
+    ]
+   },
+   {
+    "url": "http://www.cylab.cmu.edu/default.aspx?id=952",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf10-575"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ideas-lab-practical-fully-connected-quantum-computer/505229/nsf17-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ideas-lab-practical-fully-connected-quantum-computer/505229/nsf17-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ideas-lab-practical-fully-connected-quantum-computer/505229/nsf17-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/collab/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ideas-lab-practical-fully-connected-quantum-computer/505229/nsf17-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_jE7BWegyQUGG5zguBZhWJQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dms-virtual-office-hours-7/2020-10-20"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "resources": 23,
+  "images": 23,
+  "lighthouse": 4,
+  "link-check": 23,
+  "plain-language": 12,
+  "standards": 12,
+  "alfa": 11,
+  "sustainability": 4,
+  "deprecated-html": 3,
+  "third-party": 2,
+  "public-interest": 2,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T02:43:47.535Z"
+}
