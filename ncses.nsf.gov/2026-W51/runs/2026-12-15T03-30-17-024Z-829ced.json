@@ -1,0 +1,109 @@
+{
+ "runId": "2026-12-15T03-30-17-024Z-829ced",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T03:30:17.488Z",
+ "scanned": [
+  "dffa45530ef0e283",
+  "1c6854fdfc9896d2",
+  "20c95a952c6aa66e",
+  "0614361f27d2f994",
+  "5a4eb5e9feb46991",
+  "3f0d60a299115b45",
+  "83ad330c63a15390",
+  "0749a139e3f2447d",
+  "71158daa8243c6b2",
+  "19e0ab5e35162e38",
+  "81be40867262dab6",
+  "bb4840dfa214c85f",
+  "6fea7932b46c7806",
+  "fc387eff70d79eb2",
+  "08933e748dfc9f97",
+  "2db417da8cc049e7",
+  "8025a17a75046587",
+  "04352bbaf109cb66",
+  "6c7f499aec8dd052",
+  "ef4644a87f3c78d0",
+  "ea5ccce51e8553b8"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3426,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf23315/report",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-22"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 9,
+  "plain-language": 10,
+  "resources": 21,
+  "images": 21,
+  "third-party": 2,
+  "link-check": 21,
+  "public-interest": 2,
+  "sustainability": 1,
+  "tech": 2,
+  "standards": 6,
+  "security": 1,
+  "deprecated-html": 3,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 9,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T03:35:24.622Z"
+}
