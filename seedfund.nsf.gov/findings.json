@@ -1,6 +1,6 @@
 {
  "domain": "seedfund.nsf.gov",
- "updatedAt": "2026-12-14T03:58:40.285Z",
+ "updatedAt": "2026-12-15T10:18:39.866Z",
  "findings": {
   "VS-3c632d31": {
    "engine": "Siteimprove Alfa",
@@ -9,7 +9,7 @@
    "wcag": "1.3.1",
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -17,14 +17,14 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksSeen": 7,
+   "weeksSeen": 8,
    "lastPagesAffected": 1,
    "lastAffectedPages": [
-    "https://seedfund.nsf.gov/topics/distributed-ledger"
-   ],
-   "_coverageLost": true
+    "https://seedfund.nsf.gov/topics/nanotechnology"
+   ]
   },
   "VS-8ade3360": {
    "engine": "axe-core",
@@ -46,33 +46,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 72,
+   "lastPagesAffected": 220,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/portfolio/details?company=habitaware-inc",
     "https://seedfund.nsf.gov/portfolio/details?company=path-ex",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=zs-systems-llc",
     "https://seedfund.nsf.gov/awardees/history/details?company=electrasteel-inc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=cascade-biocatalysts-inc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=fringe-metrology-llc",
+    "https://seedfund.nsf.gov/news/NetworkPerception",
+    "https://seedfund.nsf.gov/resources/review/virtual-panelist",
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hplus-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
     "https://seedfund.nsf.gov/resources/review/merit-review",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
     "https://seedfund.nsf.gov/news/akanocure-pharmaceuticals",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hyfi-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=ryp-labs-inc",
+    "https://seedfund.nsf.gov/news/Labby",
     "https://seedfund.nsf.gov/solicitation-proposal",
+    "https://seedfund.nsf.gov/news/RypLabs",
     "https://seedfund.nsf.gov/topics/sensors",
     "https://seedfund.nsf.gov/portfolio/details?company=unspun-inc",
     "https://seedfund.nsf.gov/resources/awardees/supplement/overview",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=aspero-medical-inc",
-    "https://seedfund.nsf.gov/topics/biomedical-technologies",
-    "https://seedfund.nsf.gov/topics/power-management",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=helix-earth-technologies-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=volta-energy-inc",
-    "https://seedfund.nsf.gov/news/Quantifind",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=levosens-inc",
-    "https://seedfund.nsf.gov/news/AeroShieldMaterials",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=endeavor-composites-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
-    "https://seedfund.nsf.gov/solicitation-documents",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=censyn-inc",
-    "https://seedfund.nsf.gov/news/SwiftSolar",
-    "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
-    "https://seedfund.nsf.gov/entitylists"
+    "https://seedfund.nsf.gov/awardees/history/details?company=rapid-radicals-technology-llc",
+    "https://seedfund.nsf.gov/what-we-fund",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=iiam-corporation"
    ]
   },
   "VS-efd91fdd": {
@@ -104,7 +104,7 @@
    "wcag": "2.4.2",
    "severity": "Serious",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W43",
     "2026-W45",
@@ -112,15 +112,14 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 2,
+   "weeksSeen": 8,
+   "lastPagesAffected": 1,
    "lastAffectedPages": [
-    "https://seedfund.nsf.gov/SAM.html",
-    "https://seedfund.nsf.gov/google40b1afc156dd6a97.html"
-   ],
-   "_coverageLost": true
+    "https://seedfund.nsf.gov/pages/link_redirects.html"
+   ]
   },
   "VS-0728f339": {
    "engine": "Siteimprove Alfa",
@@ -166,10 +165,16 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 2,
+   "lastPagesAffected": 8,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
+    "https://seedfund.nsf.gov/what-we-fund",
     "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees",
-    "https://seedfund.nsf.gov/centers/ceps/providing-complete-hydrothermal-destruction-of-pfas"
+    "https://seedfund.nsf.gov/centers/ceps/low-cost-one-step-production-of-solar-silicon-from-natural-quartzite",
+    "https://seedfund.nsf.gov/centers/ceps/corn-zein-based-edible-coatings-reduce-fresh-produce-waste",
+    "https://seedfund.nsf.gov/allpages",
+    "https://seedfund.nsf.gov/centers/ceps/providing-complete-hydrothermal-destruction-of-pfas",
+    "https://seedfund.nsf.gov/showcase/featured-companies"
    ]
   },
   "VS-28ebd979": {
@@ -192,9 +197,13 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 2,
+   "lastPagesAffected": 6,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
+    "https://seedfund.nsf.gov/what-we-fund",
     "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees",
+    "https://seedfund.nsf.gov/centers/ceps/corn-zein-based-edible-coatings-reduce-fresh-produce-waste",
+    "https://seedfund.nsf.gov/allpages",
     "https://seedfund.nsf.gov/centers/ceps/providing-complete-hydrothermal-destruction-of-pfas"
    ]
   },
@@ -205,7 +214,7 @@
    "wcag": "3.1.1",
    "severity": "Serious",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W43",
     "2026-W45",
@@ -213,15 +222,14 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksSeen": 7,
-   "lastPagesAffected": 2,
+   "weeksSeen": 8,
+   "lastPagesAffected": 1,
    "lastAffectedPages": [
-    "https://seedfund.nsf.gov/SAM.html",
-    "https://seedfund.nsf.gov/google40b1afc156dd6a97.html"
-   ],
-   "_coverageLost": true
+    "https://seedfund.nsf.gov/pages/link_redirects.html"
+   ]
   },
   "VS-7a0e5645": {
    "engine": "Siteimprove Alfa",
@@ -318,15 +326,22 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 8,
+   "lastPagesAffected": 15,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/resources/review/virtual-panelist",
     "https://seedfund.nsf.gov/resources/review/merit-review",
     "https://seedfund.nsf.gov/solicitation-proposal",
+    "https://seedfund.nsf.gov/showcase/cep/page/5",
+    "https://seedfund.nsf.gov/resources/awardees/phase-1/tax-information",
     "https://seedfund.nsf.gov/entitylists",
+    "https://seedfund.nsf.gov/how-to-submit/required-registrations",
     "https://seedfund.nsf.gov/resources/review/panelist-system",
     "https://seedfund.nsf.gov/resources/awardees/phase-1/revised-budget",
+    "https://seedfund.nsf.gov/solicitation-merit-review",
+    "https://seedfund.nsf.gov/resources/awardees/phase-2",
     "https://seedfund.nsf.gov/resources/awardees/phase-2/forms",
     "https://seedfund.nsf.gov/showcase/cep/page/7",
+    "https://seedfund.nsf.gov/solicitation-budget",
     "https://seedfund.nsf.gov/resources/awardees/phase-1/accounting"
    ]
   },
@@ -394,33 +409,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 36,
+   "lastPagesAffected": 111,
    "lastAffectedPages": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=zs-systems-llc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=cascade-biocatalysts-inc",
+    "https://seedfund.nsf.gov/resources/review/virtual-panelist",
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
     "https://seedfund.nsf.gov/resources/review/merit-review",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hyfi-llc",
     "https://seedfund.nsf.gov/solicitation-proposal",
+    "https://seedfund.nsf.gov/what-we-fund",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=iiam-corporation",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=aspero-medical-inc",
+    "https://seedfund.nsf.gov/news/MangoMaterials",
+    "https://seedfund.nsf.gov/news/PSYONIC",
+    "https://seedfund.nsf.gov/topics/nanotechnology",
+    "https://seedfund.nsf.gov/showcase/cep/page/5",
     "https://seedfund.nsf.gov/topics/biomedical-technologies",
     "https://seedfund.nsf.gov/topics/power-management",
+    "https://seedfund.nsf.gov/news/zymochem",
+    "https://seedfund.nsf.gov/awardees/history/details?company=prenosis-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=astek-diagnostics-llc",
     "https://seedfund.nsf.gov/news/Quantifind",
-    "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
-    "https://seedfund.nsf.gov/news/SwiftSolar",
-    "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
-    "https://seedfund.nsf.gov/entitylists",
-    "https://seedfund.nsf.gov/awardees/history/details?company=gro-biosciences-inc",
-    "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees",
-    "https://seedfund.nsf.gov/resources/review/panelist-system",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=nexuma-l-l-c",
-    "https://seedfund.nsf.gov/awardees/history/details?company=amie-health-inc",
-    "https://seedfund.nsf.gov/resources/awardees/phase-1/revised-budget",
-    "https://seedfund.nsf.gov/portfolio/details?company=qc-ware-corp",
-    "https://seedfund.nsf.gov/topics/chemical-technologies",
-    "https://seedfund.nsf.gov/portfolio/details?company=verantos-inc",
-    "https://seedfund.nsf.gov/news/GelSight",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=photopica-llc",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=dottir-labs-inc",
-    "https://seedfund.nsf.gov/portfolio/details?company=novan-inc"
+    "https://seedfund.nsf.gov/news/KismetTechnologies",
+    "https://seedfund.nsf.gov/awardees/history/details?company=caravel-bio-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=metalmark-innovations-inc"
    ]
   },
   "VS-30db094d": {
@@ -443,33 +458,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 72,
+   "lastPagesAffected": 220,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/portfolio/details?company=habitaware-inc",
     "https://seedfund.nsf.gov/portfolio/details?company=path-ex",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=zs-systems-llc",
     "https://seedfund.nsf.gov/awardees/history/details?company=electrasteel-inc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=cascade-biocatalysts-inc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=fringe-metrology-llc",
+    "https://seedfund.nsf.gov/news/NetworkPerception",
+    "https://seedfund.nsf.gov/resources/review/virtual-panelist",
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hplus-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
     "https://seedfund.nsf.gov/resources/review/merit-review",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
     "https://seedfund.nsf.gov/news/akanocure-pharmaceuticals",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hyfi-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=ryp-labs-inc",
+    "https://seedfund.nsf.gov/news/Labby",
     "https://seedfund.nsf.gov/solicitation-proposal",
+    "https://seedfund.nsf.gov/news/RypLabs",
     "https://seedfund.nsf.gov/topics/sensors",
     "https://seedfund.nsf.gov/portfolio/details?company=unspun-inc",
     "https://seedfund.nsf.gov/resources/awardees/supplement/overview",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=aspero-medical-inc",
-    "https://seedfund.nsf.gov/topics/biomedical-technologies",
-    "https://seedfund.nsf.gov/topics/power-management",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=helix-earth-technologies-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=volta-energy-inc",
-    "https://seedfund.nsf.gov/news/Quantifind",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=levosens-inc",
-    "https://seedfund.nsf.gov/news/AeroShieldMaterials",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=endeavor-composites-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
-    "https://seedfund.nsf.gov/solicitation-documents",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=censyn-inc",
-    "https://seedfund.nsf.gov/news/SwiftSolar",
-    "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
-    "https://seedfund.nsf.gov/entitylists"
+    "https://seedfund.nsf.gov/awardees/history/details?company=rapid-radicals-technology-llc",
+    "https://seedfund.nsf.gov/what-we-fund",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=iiam-corporation"
    ]
   },
   "VS-054101da": {
@@ -492,33 +507,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 72,
+   "lastPagesAffected": 220,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/portfolio/details?company=habitaware-inc",
     "https://seedfund.nsf.gov/portfolio/details?company=path-ex",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=zs-systems-llc",
     "https://seedfund.nsf.gov/awardees/history/details?company=electrasteel-inc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=cascade-biocatalysts-inc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=fringe-metrology-llc",
+    "https://seedfund.nsf.gov/news/NetworkPerception",
+    "https://seedfund.nsf.gov/resources/review/virtual-panelist",
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hplus-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
     "https://seedfund.nsf.gov/resources/review/merit-review",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
     "https://seedfund.nsf.gov/news/akanocure-pharmaceuticals",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hyfi-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=ryp-labs-inc",
+    "https://seedfund.nsf.gov/news/Labby",
     "https://seedfund.nsf.gov/solicitation-proposal",
+    "https://seedfund.nsf.gov/news/RypLabs",
     "https://seedfund.nsf.gov/topics/sensors",
     "https://seedfund.nsf.gov/portfolio/details?company=unspun-inc",
     "https://seedfund.nsf.gov/resources/awardees/supplement/overview",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=aspero-medical-inc",
-    "https://seedfund.nsf.gov/topics/biomedical-technologies",
-    "https://seedfund.nsf.gov/topics/power-management",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=helix-earth-technologies-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=volta-energy-inc",
-    "https://seedfund.nsf.gov/news/Quantifind",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=levosens-inc",
-    "https://seedfund.nsf.gov/news/AeroShieldMaterials",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=endeavor-composites-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
-    "https://seedfund.nsf.gov/solicitation-documents",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=censyn-inc",
-    "https://seedfund.nsf.gov/news/SwiftSolar",
-    "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
-    "https://seedfund.nsf.gov/entitylists"
+    "https://seedfund.nsf.gov/awardees/history/details?company=rapid-radicals-technology-llc",
+    "https://seedfund.nsf.gov/what-we-fund",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=iiam-corporation"
    ]
   },
   "VS-8806389c": {
@@ -541,33 +556,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 72,
+   "lastPagesAffected": 220,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/portfolio/details?company=habitaware-inc",
     "https://seedfund.nsf.gov/portfolio/details?company=path-ex",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=zs-systems-llc",
     "https://seedfund.nsf.gov/awardees/history/details?company=electrasteel-inc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=cascade-biocatalysts-inc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=fringe-metrology-llc",
+    "https://seedfund.nsf.gov/news/NetworkPerception",
+    "https://seedfund.nsf.gov/resources/review/virtual-panelist",
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hplus-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
     "https://seedfund.nsf.gov/resources/review/merit-review",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
     "https://seedfund.nsf.gov/news/akanocure-pharmaceuticals",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hyfi-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=ryp-labs-inc",
+    "https://seedfund.nsf.gov/news/Labby",
     "https://seedfund.nsf.gov/solicitation-proposal",
+    "https://seedfund.nsf.gov/news/RypLabs",
     "https://seedfund.nsf.gov/topics/sensors",
     "https://seedfund.nsf.gov/portfolio/details?company=unspun-inc",
     "https://seedfund.nsf.gov/resources/awardees/supplement/overview",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=aspero-medical-inc",
-    "https://seedfund.nsf.gov/topics/biomedical-technologies",
-    "https://seedfund.nsf.gov/topics/power-management",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=helix-earth-technologies-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=volta-energy-inc",
-    "https://seedfund.nsf.gov/news/Quantifind",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=levosens-inc",
-    "https://seedfund.nsf.gov/news/AeroShieldMaterials",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=endeavor-composites-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
-    "https://seedfund.nsf.gov/solicitation-documents",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=censyn-inc",
-    "https://seedfund.nsf.gov/news/SwiftSolar",
-    "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
-    "https://seedfund.nsf.gov/entitylists"
+    "https://seedfund.nsf.gov/awardees/history/details?company=rapid-radicals-technology-llc",
+    "https://seedfund.nsf.gov/what-we-fund",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=iiam-corporation"
    ]
   },
   "VS-d25f622d": {
@@ -590,33 +605,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 40,
+   "lastPagesAffected": 130,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/portfolio/details?company=habitaware-inc",
     "https://seedfund.nsf.gov/portfolio/details?company=path-ex",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=zs-systems-llc",
     "https://seedfund.nsf.gov/awardees/history/details?company=electrasteel-inc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=cascade-biocatalysts-inc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=fringe-metrology-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hplus-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hyfi-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=ryp-labs-inc",
     "https://seedfund.nsf.gov/portfolio/details?company=unspun-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=rapid-radicals-technology-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=iiam-corporation",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=aspero-medical-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=prenosis-inc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=helix-earth-technologies-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=astek-diagnostics-llc",
+    "https://seedfund.nsf.gov/portfolio/details?company=omnivis-llc",
     "https://seedfund.nsf.gov/awardees/history/details?company=volta-energy-inc",
     "https://seedfund.nsf.gov/awardees/phase-1/details?company=levosens-inc",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=endeavor-composites-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=censyn-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
-    "https://seedfund.nsf.gov/awardees/history/details?company=gro-biosciences-inc",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=neurobionics-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=tetramer-technologies-llc",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=revterra-corporation",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=nexuma-l-l-c",
-    "https://seedfund.nsf.gov/awardees/history/details?company=amie-health-inc",
-    "https://seedfund.nsf.gov/portfolio/details?company=qc-ware-corp",
-    "https://seedfund.nsf.gov/portfolio/details?company=verantos-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=l5-automation-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=nanopattern-technologies-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=kilele-health-llc",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=photopica-llc"
+    "https://seedfund.nsf.gov/awardees/history/details?company=medmicromaps-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=caravel-bio-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=metalmark-innovations-inc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=sway-innovation-co"
    ]
   },
   "VS-fa44f293": {
@@ -639,24 +654,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 16,
+   "lastPagesAffected": 61,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/news/NetworkPerception",
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
     "https://seedfund.nsf.gov/news/akanocure-pharmaceuticals",
+    "https://seedfund.nsf.gov/news/Labby",
+    "https://seedfund.nsf.gov/news/RypLabs",
+    "https://seedfund.nsf.gov/pages/link_redirects.html",
+    "https://seedfund.nsf.gov/news/MangoMaterials",
+    "https://seedfund.nsf.gov/news/PSYONIC",
+    "https://seedfund.nsf.gov/showcase/cep/page/5",
+    "https://seedfund.nsf.gov/news/zymochem",
+    "https://seedfund.nsf.gov/news/swift-coat",
     "https://seedfund.nsf.gov/news/Quantifind",
+    "https://seedfund.nsf.gov/news/KismetTechnologies",
+    "https://seedfund.nsf.gov/news/attune-medical",
+    "https://seedfund.nsf.gov/news/kytopen",
+    "https://seedfund.nsf.gov/news/ImmersedGames",
     "https://seedfund.nsf.gov/news/AeroShieldMaterials",
+    "https://seedfund.nsf.gov/news/ecovative-design",
+    "https://seedfund.nsf.gov/news/paramium-technologies",
     "https://seedfund.nsf.gov/news/SwiftSolar",
-    "https://seedfund.nsf.gov/news/AmphixBio",
-    "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees",
-    "https://seedfund.nsf.gov/news/envivo-bio",
-    "https://seedfund.nsf.gov/news/GelSight",
-    "https://seedfund.nsf.gov/news/AlvaHealth",
-    "https://seedfund.nsf.gov/news/IAMBIC",
-    "https://seedfund.nsf.gov/centers/ceps/providing-complete-hydrothermal-destruction-of-pfas",
-    "https://seedfund.nsf.gov/news/air-company",
-    "https://seedfund.nsf.gov/news/heirloom-carbon",
-    "https://seedfund.nsf.gov/news/boston-metal",
-    "https://seedfund.nsf.gov/news/Elidah",
-    "https://seedfund.nsf.gov/showcase/cep/page/7"
+    "https://seedfund.nsf.gov/news/RaydiantOximetry",
+    "https://seedfund.nsf.gov/news/vaxess",
+    "https://seedfund.nsf.gov/news/grapevine-health",
+    "https://seedfund.nsf.gov/news/TandemPV",
+    "https://seedfund.nsf.gov/news/AmphixBio"
    ]
   },
   "VS-2cd767ca": {
@@ -679,25 +703,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 17,
+   "lastPagesAffected": 65,
    "lastAffectedPages": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=zs-systems-llc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=cascade-biocatalysts-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hyfi-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=iiam-corporation",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=aspero-medical-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=prenosis-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=astek-diagnostics-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=caravel-bio-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=metalmark-innovations-inc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=sway-innovation-co",
+    "https://seedfund.nsf.gov/awardees/history/details?company=sonavex-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=neuroflow-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=direct-kinetic-solutions-llc",
+    "https://seedfund.nsf.gov/awardees/phase-1/details?company=living-sensors-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=insu-health-design-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
+    "https://seedfund.nsf.gov/awardees/history/details?company=3deo-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=gro-biosciences-inc",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=nexuma-l-l-c",
-    "https://seedfund.nsf.gov/awardees/history/details?company=amie-health-inc",
-    "https://seedfund.nsf.gov/portfolio/details?company=qc-ware-corp",
-    "https://seedfund.nsf.gov/portfolio/details?company=verantos-inc",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=photopica-llc",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=dottir-labs-inc",
-    "https://seedfund.nsf.gov/portfolio/details?company=novan-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=mito-material-solutions-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=phoenix-waste-solutions-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=entanglement-technologies-inc",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=renerva-llc"
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=asimica-llc",
+    "https://seedfund.nsf.gov/portfolio/details?company=gro-biosciences-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=ecate-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=nexuma-l-l-c"
    ]
   },
   "VS-ff3ceb19": {
@@ -720,23 +752,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 15,
+   "lastPagesAffected": 55,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/news/NetworkPerception",
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
     "https://seedfund.nsf.gov/news/akanocure-pharmaceuticals",
+    "https://seedfund.nsf.gov/news/Labby",
+    "https://seedfund.nsf.gov/news/RypLabs",
+    "https://seedfund.nsf.gov/news/MangoMaterials",
+    "https://seedfund.nsf.gov/news/PSYONIC",
+    "https://seedfund.nsf.gov/news/zymochem",
+    "https://seedfund.nsf.gov/news/swift-coat",
     "https://seedfund.nsf.gov/news/Quantifind",
+    "https://seedfund.nsf.gov/news/KismetTechnologies",
+    "https://seedfund.nsf.gov/news/attune-medical",
+    "https://seedfund.nsf.gov/news/kytopen",
+    "https://seedfund.nsf.gov/news/ImmersedGames",
     "https://seedfund.nsf.gov/news/AeroShieldMaterials",
+    "https://seedfund.nsf.gov/news/ecovative-design",
+    "https://seedfund.nsf.gov/news/paramium-technologies",
     "https://seedfund.nsf.gov/news/SwiftSolar",
+    "https://seedfund.nsf.gov/news/RaydiantOximetry",
+    "https://seedfund.nsf.gov/news/vaxess",
+    "https://seedfund.nsf.gov/news/grapevine-health",
+    "https://seedfund.nsf.gov/news/TandemPV",
     "https://seedfund.nsf.gov/news/AmphixBio",
-    "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees",
-    "https://seedfund.nsf.gov/news/envivo-bio",
-    "https://seedfund.nsf.gov/news/GelSight",
-    "https://seedfund.nsf.gov/news/AlvaHealth",
-    "https://seedfund.nsf.gov/news/IAMBIC",
-    "https://seedfund.nsf.gov/centers/ceps/providing-complete-hydrothermal-destruction-of-pfas",
-    "https://seedfund.nsf.gov/news/air-company",
-    "https://seedfund.nsf.gov/news/heirloom-carbon",
-    "https://seedfund.nsf.gov/news/boston-metal",
-    "https://seedfund.nsf.gov/news/Elidah"
+    "https://seedfund.nsf.gov/news/Transaera",
+    "https://seedfund.nsf.gov/news/Infleqtion"
    ]
   },
   "VS-cd69be3a": {
@@ -759,23 +801,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 15,
+   "lastPagesAffected": 55,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/news/NetworkPerception",
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
     "https://seedfund.nsf.gov/news/akanocure-pharmaceuticals",
+    "https://seedfund.nsf.gov/news/Labby",
+    "https://seedfund.nsf.gov/news/RypLabs",
+    "https://seedfund.nsf.gov/news/MangoMaterials",
+    "https://seedfund.nsf.gov/news/PSYONIC",
+    "https://seedfund.nsf.gov/news/zymochem",
+    "https://seedfund.nsf.gov/news/swift-coat",
     "https://seedfund.nsf.gov/news/Quantifind",
+    "https://seedfund.nsf.gov/news/KismetTechnologies",
+    "https://seedfund.nsf.gov/news/attune-medical",
+    "https://seedfund.nsf.gov/news/kytopen",
+    "https://seedfund.nsf.gov/news/ImmersedGames",
     "https://seedfund.nsf.gov/news/AeroShieldMaterials",
+    "https://seedfund.nsf.gov/news/ecovative-design",
+    "https://seedfund.nsf.gov/news/paramium-technologies",
     "https://seedfund.nsf.gov/news/SwiftSolar",
+    "https://seedfund.nsf.gov/news/RaydiantOximetry",
+    "https://seedfund.nsf.gov/news/vaxess",
+    "https://seedfund.nsf.gov/news/grapevine-health",
+    "https://seedfund.nsf.gov/news/TandemPV",
     "https://seedfund.nsf.gov/news/AmphixBio",
-    "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees",
-    "https://seedfund.nsf.gov/news/envivo-bio",
-    "https://seedfund.nsf.gov/news/GelSight",
-    "https://seedfund.nsf.gov/news/AlvaHealth",
-    "https://seedfund.nsf.gov/news/IAMBIC",
-    "https://seedfund.nsf.gov/centers/ceps/providing-complete-hydrothermal-destruction-of-pfas",
-    "https://seedfund.nsf.gov/news/air-company",
-    "https://seedfund.nsf.gov/news/heirloom-carbon",
-    "https://seedfund.nsf.gov/news/boston-metal",
-    "https://seedfund.nsf.gov/news/Elidah"
+    "https://seedfund.nsf.gov/news/Transaera",
+    "https://seedfund.nsf.gov/news/Infleqtion"
    ]
   },
   "VS-7f897be7": {
@@ -798,25 +850,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 17,
+   "lastPagesAffected": 65,
    "lastAffectedPages": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=zs-systems-llc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=cascade-biocatalysts-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hyfi-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=iiam-corporation",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=aspero-medical-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=prenosis-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=astek-diagnostics-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=caravel-bio-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=metalmark-innovations-inc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=sway-innovation-co",
+    "https://seedfund.nsf.gov/awardees/history/details?company=sonavex-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=neuroflow-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=direct-kinetic-solutions-llc",
+    "https://seedfund.nsf.gov/awardees/phase-1/details?company=living-sensors-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=insu-health-design-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
+    "https://seedfund.nsf.gov/awardees/history/details?company=3deo-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=gro-biosciences-inc",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=nexuma-l-l-c",
-    "https://seedfund.nsf.gov/awardees/history/details?company=amie-health-inc",
-    "https://seedfund.nsf.gov/portfolio/details?company=qc-ware-corp",
-    "https://seedfund.nsf.gov/portfolio/details?company=verantos-inc",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=photopica-llc",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=dottir-labs-inc",
-    "https://seedfund.nsf.gov/portfolio/details?company=novan-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=mito-material-solutions-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=phoenix-waste-solutions-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=entanglement-technologies-inc",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=renerva-llc"
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=asimica-llc",
+    "https://seedfund.nsf.gov/portfolio/details?company=gro-biosciences-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=ecate-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=nexuma-l-l-c"
    ]
   },
   "VS-f054f4a4": {
@@ -839,25 +899,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 17,
+   "lastPagesAffected": 65,
    "lastAffectedPages": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=zs-systems-llc",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=cascade-biocatalysts-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=hyfi-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=iiam-corporation",
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=aspero-medical-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=prenosis-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=astek-diagnostics-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=caravel-bio-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=metalmark-innovations-inc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=sway-innovation-co",
+    "https://seedfund.nsf.gov/awardees/history/details?company=sonavex-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=neuroflow-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=direct-kinetic-solutions-llc",
+    "https://seedfund.nsf.gov/awardees/phase-1/details?company=living-sensors-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=insu-health-design-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
+    "https://seedfund.nsf.gov/awardees/history/details?company=3deo-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=gro-biosciences-inc",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=nexuma-l-l-c",
-    "https://seedfund.nsf.gov/awardees/history/details?company=amie-health-inc",
-    "https://seedfund.nsf.gov/portfolio/details?company=qc-ware-corp",
-    "https://seedfund.nsf.gov/portfolio/details?company=verantos-inc",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=photopica-llc",
-    "https://seedfund.nsf.gov/awardees/phase-1/details?company=dottir-labs-inc",
-    "https://seedfund.nsf.gov/portfolio/details?company=novan-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=mito-material-solutions-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=phoenix-waste-solutions-inc",
-    "https://seedfund.nsf.gov/awardees/history/details?company=entanglement-technologies-inc",
-    "https://seedfund.nsf.gov/awardees/phase-2/details?company=renerva-llc"
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=asimica-llc",
+    "https://seedfund.nsf.gov/portfolio/details?company=gro-biosciences-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=ecate-llc",
+    "https://seedfund.nsf.gov/awardees/phase-2/details?company=nexuma-l-l-c"
    ]
   },
   "VS-e05344b9": {
@@ -880,14 +948,31 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 7,
+   "lastPagesAffected": 24,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/awardees/history/details?company=aeroshield-materials-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=zpolymers-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=prenosis-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=astek-diagnostics-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=caravel-bio-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=metalmark-innovations-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=sonavex-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=neuroflow-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=virolock-technologies-limited-liability-company",
+    "https://seedfund.nsf.gov/awardees/history/details?company=insu-health-design-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=ultropia-corp",
+    "https://seedfund.nsf.gov/awardees/history/details?company=3deo-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=gro-biosciences-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=ecate-llc",
     "https://seedfund.nsf.gov/awardees/history/details?company=amie-health-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=quantum-formatics-corp",
+    "https://seedfund.nsf.gov/awardees/history/details?company=atrility-medical-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=syzygy-plasmonics-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=curiedx-llc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=paramium-technologies-llc",
     "https://seedfund.nsf.gov/awardees/history/details?company=mito-material-solutions-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=phoenix-waste-solutions-inc",
+    "https://seedfund.nsf.gov/awardees/history/details?company=hyprlift-inc",
     "https://seedfund.nsf.gov/awardees/history/details?company=entanglement-technologies-inc"
    ]
   },
@@ -911,17 +996,33 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 9,
+   "lastPagesAffected": 28,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles",
+    "https://seedfund.nsf.gov/news/MangoMaterials",
+    "https://seedfund.nsf.gov/news/PSYONIC",
+    "https://seedfund.nsf.gov/showcase/cep/page/5",
+    "https://seedfund.nsf.gov/news/zymochem",
     "https://seedfund.nsf.gov/news/Quantifind",
+    "https://seedfund.nsf.gov/news/KismetTechnologies",
+    "https://seedfund.nsf.gov/news/kytopen",
+    "https://seedfund.nsf.gov/news/paramium-technologies",
     "https://seedfund.nsf.gov/news/SwiftSolar",
     "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees",
+    "https://seedfund.nsf.gov/news/boston-materials",
+    "https://seedfund.nsf.gov/news/PrismsofReality",
+    "https://seedfund.nsf.gov/news/ImmergoLabs",
+    "https://seedfund.nsf.gov/centers/ceps/corn-zein-based-edible-coatings-reduce-fresh-produce-waste",
+    "https://seedfund.nsf.gov/news/ResilitixAI",
+    "https://seedfund.nsf.gov/news/RelavoandCurieDx",
+    "https://seedfund.nsf.gov/news/AlgenesisMaterials",
     "https://seedfund.nsf.gov/news/GelSight",
+    "https://seedfund.nsf.gov/allpages",
+    "https://seedfund.nsf.gov/news/AirloomEnergy",
+    "https://seedfund.nsf.gov/news/TetramerTechnologies",
     "https://seedfund.nsf.gov/centers/ceps/providing-complete-hydrothermal-destruction-of-pfas",
     "https://seedfund.nsf.gov/news/air-company",
-    "https://seedfund.nsf.gov/news/boston-metal",
-    "https://seedfund.nsf.gov/news/Elidah",
-    "https://seedfund.nsf.gov/showcase/cep/page/7"
+    "https://seedfund.nsf.gov/news/volexion"
    ]
   },
   "VS-e5ec42f0": {
@@ -944,8 +1045,9 @@
     "2026-W51"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 3,
+   "lastPagesAffected": 4,
    "lastAffectedPages": [
+    "https://seedfund.nsf.gov/topics/nanotechnology",
     "https://seedfund.nsf.gov/topics/biomedical-technologies",
     "https://seedfund.nsf.gov/topics/power-management",
     "https://seedfund.nsf.gov/topics/chemical-technologies"
@@ -958,7 +1060,7 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W43",
     "2026-W44",
@@ -967,20 +1069,14 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksSeen": 8,
-   "lastPagesAffected": 7,
+   "weeksSeen": 9,
+   "lastPagesAffected": 1,
    "lastAffectedPages": [
-    "https://seedfund.nsf.gov/styleguide/for-developers",
-    "https://seedfund.nsf.gov/styleguide/components",
-    "https://seedfund.nsf.gov/SAM.html",
-    "https://seedfund.nsf.gov/styleguide",
-    "https://seedfund.nsf.gov/google40b1afc156dd6a97.html",
-    "https://seedfund.nsf.gov/styleguide/layouts",
-    "https://seedfund.nsf.gov/admin"
-   ],
-   "_coverageLost": true
+    "https://seedfund.nsf.gov/pages/link_redirects.html"
+   ]
   },
   "VS-f18df681": {
    "engine": "axe-core",
@@ -1170,9 +1266,10 @@
     "2026-W51"
    ],
    "weeksSeen": 8,
-   "lastPagesAffected": 2,
+   "lastPagesAffected": 3,
    "lastAffectedPages": [
     "https://seedfund.nsf.gov/topics/sensors",
+    "https://seedfund.nsf.gov/topics/nanotechnology",
     "https://seedfund.nsf.gov/topics/energy-and-power-systems"
    ]
   },
@@ -1403,11 +1500,12 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W46",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W46"
+    "2026-W46",
+    "2026-W51"
    ],
-   "weeksSeen": 1,
+   "weeksSeen": 2,
    "lastPagesAffected": 1,
    "lastAffectedPages": [
     "https://seedfund.nsf.gov/what-we-fund"

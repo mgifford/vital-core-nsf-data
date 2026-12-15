@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-12-14T03:58:37.354Z",
+ "updatedAt": "2026-12-15T10:18:37.198Z",
  "links": {
   "http://ncses.nsf.gov/pubs/nsf23300/": {
    "status": 0,
@@ -1004,7 +1004,8 @@
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-13",
     "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-26",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-72"
+    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-72",
+    "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables"
    ]
   },
   "http://ncses.nsf.gov/search?aois=STEM+Education&query=&topics=Family+Characteristics": {
@@ -2629,16 +2630,16 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-29",
-    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-21"
+    "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables"
    ]
   },
   "https://www.src.isr.umich.edu/": {
@@ -2655,7 +2656,12 @@
    "weeksBroken": 4,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-6",
-    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-2"
+    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-2",
+    "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables",
+    "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-17",
+    "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-12",
+    "https://ncses.nsf.gov/pubs/nsb20227/data/table/SPPS-17",
+    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-14"
    ]
   },
   "https://gssdataexplorer.norc.org/variables/3507/vshow": {
@@ -3088,7 +3094,9 @@
    ],
    "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20245/figure/LBR-10"
+    "https://ncses.nsf.gov/pubs/nsb20245/figure/LBR-10",
+    "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-17",
+    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-22"
    ]
   },
   "https://ncses.nsf.gov/wmpd/": {
@@ -3148,11 +3156,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3161,11 +3170,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3174,11 +3184,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3187,11 +3198,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3200,11 +3212,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3213,11 +3226,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3226,11 +3240,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3239,11 +3254,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3252,11 +3268,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3265,11 +3282,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables"
    ]
@@ -3623,6 +3641,58 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsf19304/how-do-i/get-a-notification-when-new-data-have-been-released"
+   ]
+  },
+  "https://www.iie.org/-/media/Files/Corporate/Open-Doors/Special-Reports/Fall-2020-Snapshot-Report---Full-Report.ashx?la=en&hash=D337E4E9C8C9FACC9E3D53609A7A19B96783C5DB": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf22313"
+   ]
+  },
+  "https://www.nationalacademies.org/event/11-17-2020/the-experiences-of-postdoctoral-women-during-the-covid-19-pandemic": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf22313"
+   ]
+  },
+  "https://indico.cern.ch/event/987669/contributions/4157821/attachments/2167072/3657883/NatureSurvey1.pdf": {
+   "status": 400,
+   "reason": "HTTP 400",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf22313"
+   ]
+  },
+  "https://nsf.gov/staff/": {
+   "status": 410,
+   "reason": "HTTP 410",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf22313"
    ]
   }
  }

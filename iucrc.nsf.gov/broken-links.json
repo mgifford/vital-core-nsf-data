@@ -1,6 +1,6 @@
 {
  "domain": "iucrc.nsf.gov",
- "updatedAt": "2026-12-14T03:58:38.743Z",
+ "updatedAt": "2026-12-15T10:18:38.442Z",
  "links": {
   "https://iucrc.nsf.gov/centers/center-for-research-in-systems-and-storage-crss": {
    "status": 404,
@@ -19,7 +19,8 @@
    ],
    "weeksBroken": 8,
    "foundOn": [
-    "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni="
+    "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/focus-area/information-communication-and-computing"
    ]
   },
   "https://iucrc.nsf.gov/centers/center-for-electric-connected-and-autonomous-technologies-for-mobility-ecat": {
@@ -39,7 +40,8 @@
    ],
    "weeksBroken": 8,
    "foundOn": [
-    "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni="
+    "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/focus-area/information-communication-and-computing"
    ]
   },
   "https://chapulfarms.com/chapul-farms": {
@@ -64,13 +66,14 @@
    "status": 0,
    "reason": "ECONNRESET",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W46",
-    "2026-W48"
+    "2026-W48",
+    "2026-W51"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://iucrc.nsf.gov/universities/solicitation/cost-sharing-program-income-archive"
    ]
@@ -79,13 +82,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W46",
-    "2026-W48"
+    "2026-W48",
+    "2026-W51"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://iucrc.nsf.gov/universities/solicitation/cost-sharing-program-income-archive"
    ]
@@ -128,7 +132,8 @@
     "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/2",
     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment",
-    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3"
+    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3",
+    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/4"
    ]
   },
   "https://mds-rely.org/": {
@@ -297,7 +302,7 @@
    "status": 0,
    "reason": "ERR_HTTP2_STREAM_ERROR",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W45",
@@ -305,9 +310,10 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 7,
+   "weeksBroken": 8,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance",
     "https://iucrc.nsf.gov/centers/center-for-intelligent-distributed-embedded-applications-and-systems-ideas"
@@ -330,16 +336,17 @@
    "status": 0,
    "reason": "timeout",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 6,
+   "weeksBroken": 7,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
    ]
@@ -365,13 +372,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W48",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W51"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-disruptive-musculoskeletal-innovations"
    ]
@@ -380,15 +388,16 @@
    "status": 0,
    "reason": "ERR_HTTP2_STREAM_ERROR",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-innovation-in-risk-catastrophes-and-decisions-circad",
     "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms"
@@ -444,16 +453,17 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 6,
+   "weeksBroken": 7,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation"
    ]
@@ -497,15 +507,16 @@
    "status": 0,
    "reason": "ERR_HTTP2_STREAM_ERROR",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-weather-innovation-smart-energy-and-resilience-wiser"
    ]
@@ -514,15 +525,16 @@
    "status": 0,
    "reason": "UND_ERR_CONNECT_TIMEOUT",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-weather-innovation-smart-energy-and-resilience-wiser"
    ]
@@ -761,13 +773,14 @@
    "status": 0,
    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W44",
     "2026-W46",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-the-integration-of-composites-into-infrastructure"
    ]
@@ -923,15 +936,16 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W45",
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi"
    ]
@@ -940,15 +954,16 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W45",
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi"
    ]
@@ -1142,15 +1157,16 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W45",
     "2026-W46",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-identification-technology-research"
    ]
@@ -1159,15 +1175,16 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W45",
     "2026-W46",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-identification-technology-research"
    ]
@@ -1273,12 +1290,13 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W51"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-advanced-non-ferrous-structural-alloy"
    ]
@@ -1287,28 +1305,30 @@
    "status": 0,
    "reason": "fetch failed",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W51"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
-    "https://iucrc.nsf.gov/centers/multi-functional-integrated-system-technology"
+    "https://iucrc.nsf.gov/centers/wildfire-interdisciplinary-research-center-wirc"
    ]
   },
   "https://www.raytheon.com/cyber": {
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W46",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
    ]
@@ -1317,11 +1337,12 @@
    "status": 0,
    "reason": "fetch failed",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W47"
+    "2026-W47",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/advanced-mammalian-biomanufacturing-innovation-center"
    ]
@@ -1330,12 +1351,13 @@
    "status": 0,
    "reason": "UND_ERR_CONNECT_TIMEOUT",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W47",
-    "2026-W49"
+    "2026-W49",
+    "2026-W51"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/atomically-thin-multifunctional-coatings"
    ]
@@ -1344,13 +1366,14 @@
    "status": 0,
    "reason": "fetch failed",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W47",
     "2026-W48",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics"
    ]
@@ -1359,13 +1382,14 @@
    "status": 0,
    "reason": "UND_ERR_CONNECT_TIMEOUT",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W47",
     "2026-W48",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics"
    ]
@@ -1404,13 +1428,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W51",
    "_weeks": [
     "2026-W47",
     "2026-W48",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-advanced-design-and-man-of-integrated-microfluidics"
    ]
@@ -1558,6 +1583,32 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-health-organization-and-transformation"
+   ]
+  },
+  "http://www.kyocera-avx.com/": {
+   "status": 0,
+   "reason": "timeout",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics"
+   ]
+  },
+  "https://ops.fhwa.dot.gov/weather/q1_roadimpact.htm": {
+   "status": 0,
+   "reason": "UND_ERR_CONNECT_TIMEOUT",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://iucrc.nsf.gov/centers/achievements/test-helps-rubber-meet-the-road"
    ]
   }
  }
