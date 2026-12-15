@@ -1,0 +1,113 @@
+{
+ "runId": "2026-12-15T07-05-31-830Z-52d155",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T07:05:32.422Z",
+ "scanned": [
+  "d9da2b40678203c4",
+  "41348202b7fabaf2",
+  "f158c5f024d5e9e4",
+  "d546e83246d3c6c3",
+  "8d2f22df281075ca",
+  "0d2b9173aca93921",
+  "524488357fe1bb1e",
+  "e28b2319e10ee043",
+  "593969cfbc0543a0",
+  "7970c18217095b78",
+  "1356109da9b2e1e9",
+  "409b6afba89cc7fe",
+  "1d3dd98b123884e2",
+  "1ad9f651524aa8b6",
+  "6d4590c0a95e2615",
+  "9ce9bd00b1e2e655",
+  "7690e5d11a55964a",
+  "cd94658db73e033d",
+  "5be02dc62b0f7f32",
+  "25179f6216e83abb",
+  "f11155516bf1bb0e",
+  "73b5c62be5e48a7e",
+  "6e35d680ab6c8925",
+  "8845cf921e65a13c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3560,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.src.isr.umich.edu/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20227/data/table/SPPS-17",
+     "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-14"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "standards": 10,
+  "lighthouse": 3,
+  "link-check": 24,
+  "alfa": 12,
+  "plain-language": 10,
+  "tech": 1,
+  "third-party": 5,
+  "public-interest": 4,
+  "deprecated-html": 2,
+  "security": 2,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T07:10:46.368Z"
+}
