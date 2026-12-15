@@ -1,0 +1,145 @@
+{
+ "runId": "2026-12-15T22-56-37-248Z-9fda40",
+ "week": "2026-W51",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T22:56:40.078Z",
+ "scanned": [
+  "323731fefcfa8fc7",
+  "394d6c7eee001a16",
+  "d8086b73b9583ced",
+  "7d41e5964221228f",
+  "5d0027ef1723f757",
+  "859dab840f52c789",
+  "0ccff209f0497445",
+  "0570e75d120fd437",
+  "37289e6b87c5c8f3",
+  "54a783a890197422",
+  "6b073b75fb901e07",
+  "029b04a818a33211",
+  "b7c980f411081953",
+  "952128556fce4cf5",
+  "a4c4aa664253e64b",
+  "26d7366c0016deef",
+  "f87b2fdd6787fef2",
+  "4f6f91151589c1b7",
+  "206d852dc9864ba0",
+  "96171403a68d6be9",
+  "6487905d26daeaaf",
+  "1bf918a61ad13e02",
+  "ccafd5e1f7798624",
+  "78382071c706666a",
+  "664adb3d438b7a0e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 103,
+  "checked": 103,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "http://www.celludot.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=celludot-llc"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/fraud-waste-abuse",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/antithesis-foods",
+     "https://seedfund.nsf.gov/news/ansa-biotechnologies",
+     "https://seedfund.nsf.gov/awardees/history/details?company=powerflex-systems",
+     "https://seedfund.nsf.gov/portfolio/details?company=solchroma-technologies-inc",
+     "https://seedfund.nsf.gov/news/geniphys",
+     "https://seedfund.nsf.gov/portfolio/details?company=alva-health-inc",
+     "https://seedfund.nsf.gov/awardees/history/details?company=celludot-llc",
+     "https://seedfund.nsf.gov/awardees/history/details?company=slooh-llc",
+     "https://seedfund.nsf.gov/news/zinn-labs",
+     "https://seedfund.nsf.gov/awardees/history/details?company=squishy-robotics-inc",
+     "https://seedfund.nsf.gov/awardees/phase-2/details?company=bioamp-diagnostics-inc",
+     "https://seedfund.nsf.gov/awardees/phase-1/details?company=hydrokinetx-corporation",
+     "https://seedfund.nsf.gov/news/SpadXTech",
+     "https://seedfund.nsf.gov/awardees/history/details?company=medicarbone-inc",
+     "https://seedfund.nsf.gov/news/harvest-thermal",
+     "https://seedfund.nsf.gov/awardees/phase-2/details?company=hysa-fillers-l-l-c",
+     "https://seedfund.nsf.gov/awardees/phase-2/details?company=aeromutable-corporation",
+     "https://seedfund.nsf.gov/awardees/history/details?company=xtherma-inc",
+     "https://seedfund.nsf.gov/news/Nitricity",
+     "https://seedfund.nsf.gov/news/MoltenSaltSolutions",
+     "https://seedfund.nsf.gov/awardees/history/details?company=teradio-inc",
+     "https://seedfund.nsf.gov/awardees/phase-2/details?company=fireline-science-llc",
+     "https://seedfund.nsf.gov/awardees/history/details?company=big-blue-technologies-llc",
+     "https://seedfund.nsf.gov/awardees/history/details?company=immersed-games-inc",
+     "https://seedfund.nsf.gov/awardees/phase-2/details?company=phaxtec-inc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 15,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "alfa": 14,
+  "standards": 7,
+  "security": 2,
+  "public-interest": 3,
+  "third-party": 10,
+  "lighthouse": 2,
+  "tech": 5,
+  "sustainability": 4,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T22:59:14.883Z"
+}
