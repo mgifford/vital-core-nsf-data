@@ -1,0 +1,346 @@
+{
+ "runId": "2026-12-15T07-05-59-434Z-8a8ab0",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T07:06:02.447Z",
+ "scanned": [
+  "8a38f572815e7128",
+  "3fb6d639c33f1c1d",
+  "ddec2ae43ee35f8c",
+  "c154249d78beab3a",
+  "fc061a7a5157c2d5",
+  "5683d708231e6c33",
+  "efcb644fd175238d",
+  "1468bd1401bffab4",
+  "83428ab302f15fb4",
+  "c738b3c7e0b50a73",
+  "b2cfeb403db80606",
+  "be17a8af75062266",
+  "975a81d75b8dae44",
+  "eb0207bbbd035ed3",
+  "c231a0ab1760f2cc",
+  "442192a1487b4d30",
+  "e96723417ea3ac62",
+  "9be60cd69680a8cb",
+  "0969b83de25a8606",
+  "839924e40c06d123",
+  "c4b8be3a0496d7eb",
+  "a68978f0a064fad1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 311,
+  "checked": 311,
+  "brokenCount": 30,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/pubs/2002/nsf022/bicexamples.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-mps-division-astronomical-sciences/nsf03-006"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tectonics/13673/nsf09-542/solicitation",
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation",
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf20-607/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/ear/2010EAR_data_policy_9_28_10.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tectonics/13673/nsf09-542/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tectonics/13673/nsf09-542/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tectonics/13673/nsf09-542/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ncar.ucar.edu/cyber/cyberreport.pdf",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.orionocean.org/office/NSFCyberWkshp.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/ere/ereweb/acere_synthesis_rpt.cfm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation"
+    ]
+   },
+   {
+    "url": "http://lternet.edu/sensor_report",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation",
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf03-593/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/environmental-cyberinfrastructure/13517/14885/solicitation",
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf03-593/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_vasVRv4oR8Sla9-9SSdc3w",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/major-nsf-funding-opportunities-social-behavioral-economic/2021-04-15"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_6Z5oyJJKTQiITjxszVcUDA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/invention-impact/2021-06-09"
+    ]
+   },
+   {
+    "url": "http://wwwinformalscience.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf20-607/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.informalscience.org/projects/funding/nsf-aisl",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf20-607/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.informalscience.org/research/what-important-gaps-informal-stem-education-research",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf20-607/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.includesnetwork.org/home",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf20-607/solicitation"
+    ]
+   },
+   {
+    "url": "http://informalscience.org/evaluation/evaluation-resources/pi-guide",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf20-607/solicitation"
+    ]
+   },
+   {
+    "url": "http://informalscience.org/documents/Eval_Framework.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf20-607/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf13127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf20-607/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf20-607/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf03-593/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf03-593/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf03-593/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf03-593/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf03-593/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imi-international-materials-institutes/5328/nsf03-593/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "plain-language": 11,
+  "resources": 22,
+  "images": 22,
+  "standards": 9,
+  "link-check": 22,
+  "sustainability": 5,
+  "alfa": 9,
+  "deprecated-html": 2,
+  "tech": 2,
+  "third-party": 6,
+  "public-interest": 7,
+  "security": 1,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T07:09:21.949Z"
+}
