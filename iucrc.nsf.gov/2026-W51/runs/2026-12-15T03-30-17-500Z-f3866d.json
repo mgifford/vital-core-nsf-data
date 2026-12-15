@@ -1,0 +1,137 @@
+{
+ "runId": "2026-12-15T03-30-17-500Z-f3866d",
+ "week": "2026-W51",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T03:30:19.830Z",
+ "scanned": [
+  "f0aaac923ca168e3",
+  "b78d21630edb2acc",
+  "3ce1d8da3b2f7243",
+  "ba33937b4efe3f34",
+  "9abd8d598ecf78ab",
+  "d271b2cdf5b82275",
+  "0a5d30089e6af363",
+  "132bd42e74987681",
+  "51cd74f046078b10",
+  "aff84d2f5d0bb447",
+  "60b512933bde72e6",
+  "cf7b4444741bbb04",
+  "3e94b76db756a7e4",
+  "cb34e906e333e380",
+  "4b178a1251662af9",
+  "fd3793de8ca957a1",
+  "f481df78f0fca5d0",
+  "9de9dab646bde450",
+  "aae5682a223b2c9a",
+  "6482386a4c1660a4",
+  "715b37bb5a97e96d",
+  "1d474bbbcc2f3e78",
+  "8567f6dd7035b14f",
+  "33ddf92e53c69627",
+  "133b1c33eaf2c712"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 218,
+  "checked": 218,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.amd.com/en.html",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-intelligent-distributed-embedded-applications-and-systems-ideas"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/sites/default/files/2020-04/annual-costs.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation/annual-costs-archive"
+    ]
+   },
+   {
+    "url": "https://www.goodyear.co/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-tire-research"
+    ]
+   },
+   {
+    "url": "https://www.keurigdrpepper.com/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "plain-language": 11,
+  "resources": 23,
+  "images": 23,
+  "standards": 11,
+  "link-check": 23,
+  "alfa": 12,
+  "deprecated-html": 3,
+  "sustainability": 5,
+  "public-interest": 4,
+  "third-party": 5,
+  "tech": 2,
+  "lighthouse": 2,
+  "security": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T03:33:54.388Z"
+}
