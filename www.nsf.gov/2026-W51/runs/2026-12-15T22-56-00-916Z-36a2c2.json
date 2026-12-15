@@ -1,0 +1,157 @@
+{
+ "runId": "2026-12-15T22-56-00-916Z-36a2c2",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T22:56:01.477Z",
+ "scanned": [
+  "bcd28834f5d6bdbf",
+  "4866c044b1d95c24",
+  "88ffb7be8de17f2d",
+  "be2d091a15e42553",
+  "e935cf87eddd0726",
+  "089775a62f34c64b",
+  "2bf10db604cdcbaf",
+  "8560b354f76838ed",
+  "190eedb5540e8b5e",
+  "f5c68c777fc17ec1",
+  "b9b33033331a1206",
+  "44a4bbc8e4ce21a4",
+  "da97c1f850985ec6",
+  "e6de2f22051b460b",
+  "5b416a8f18bcfbec",
+  "fd38604f32a1e5d3",
+  "cc2f14752dd729a8",
+  "a83b72943c84c9e4",
+  "c03dfa9a9971b8ea",
+  "cbfbc5fc868a0011",
+  "31b456791615d790",
+  "02a6a7e269f88a2b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 226,
+  "checked": 226,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "http://www.nsf.gov/geo/oce/pubs/IPS_Guidelines.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/oceanographic-centers-facilities-equipment/12725/pd98-5410"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_NOMpsq6-QfS8SHqr3Ooqbg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/office-hours-intro-americas-seed-fund-nsf/2024-11-19"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_b-kN-N0LT8mLqF8JUG_2dw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/epscor-research-fellows-office-hours"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_qhUirnMoQK-Si2XPzDEtaA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/civic-innovation-challenge-qa-session"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22047/nsf22047.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/civic-innovation-challenge-qa-session"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIscO-urzwsGZuQqFWe-9FEh7D1xzh4OZE",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/biological-oceanography-office-hours-0"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsdeiqqz0pGe3zHdqgnkVAdahPgGquu-s",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/biological-oceanography-office-hours-0"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 14,
+  "plain-language": 17,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "standards": 12,
+  "deprecated-html": 1,
+  "sustainability": 2,
+  "public-interest": 4,
+  "security": 2,
+  "lighthouse": 2,
+  "third-party": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T22:59:27.577Z"
+}
