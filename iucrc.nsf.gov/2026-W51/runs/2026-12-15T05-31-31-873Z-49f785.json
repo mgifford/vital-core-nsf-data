@@ -1,0 +1,136 @@
+{
+ "runId": "2026-12-15T05-31-31-873Z-49f785",
+ "week": "2026-W51",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T05:31:35.070Z",
+ "scanned": [
+  "6dfaa349496a376a",
+  "8a2ac1988ac01f59",
+  "00f75ff96e970346",
+  "970e2491656bd049",
+  "73c4d8fa77c40f86",
+  "c24ed09982133b78",
+  "d7b1500ed1920743",
+  "ae811fdf5d484bfb",
+  "fa11ba5205f573c7",
+  "420e3a390cda9835",
+  "d02babcf0e4bc563",
+  "c785d7f65011bc19",
+  "c72f3a1d04ca72a4",
+  "168c1a3ae2f575fd",
+  "70607f7e896afd8a",
+  "b59c09ecf5355ffb",
+  "7ced58e1fe57f5b5",
+  "49e1576645851fcb",
+  "ad034b126e9a66e5",
+  "553af46288df4349",
+  "0f3dbacf5c96e38e",
+  "662f6d4953cd1c8a",
+  "e1078eb25568e7df",
+  "07a649197d8cebed",
+  "e0923ae76e0412ad"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 226,
+  "checked": 226,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://usdairy.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying"
+    ]
+   },
+   {
+    "url": "http://sibs.uncc.edu/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites"
+    ]
+   },
+   {
+    "url": "https://www.usaa.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms"
+    ]
+   },
+   {
+    "url": "https://chapulfarms.com/chapul-farms",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-insect-biomanufacturing-and-innovation-cibi"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 7,
+  "plain-language": 8,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "deprecated-html": 7,
+  "standards": 11,
+  "third-party": 6,
+  "security": 2,
+  "public-interest": 1,
+  "lighthouse": 2,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T05:34:07.345Z"
+}
