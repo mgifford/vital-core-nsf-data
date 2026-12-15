@@ -1,0 +1,337 @@
+{
+ "runId": "2026-12-15T03-30-30-068Z-707ebf",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T03:30:32.638Z",
+ "scanned": [
+  "24fc25a9cbf40bcf",
+  "79e862b96b6840e9",
+  "e2eb6351f4f1632c",
+  "5727bf0a556214f5",
+  "99da4f2889c48b82",
+  "60c157d036f628c6",
+  "888f63c6f1ff922c",
+  "28852ec8abb7a7c3",
+  "9b9c0fd0866feec5",
+  "3c67fe69987f0dc1",
+  "785a79542b293b44",
+  "1bcb6c1ac720417f",
+  "98b871b46e5677ec",
+  "0e60bfa37e174cbc",
+  "10b39adf594aa78d",
+  "6b50a159499f2ee4",
+  "038d2f374892469b",
+  "408767be74a60c67",
+  "649f749046cc5320",
+  "da76ad9c3ebe4098",
+  "4161437de3bc73cc",
+  "b6f2198328c84767",
+  "a6832fb1df529329",
+  "7fc51766c93bc4be"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 332,
+  "checked": 332,
+  "brokenCount": 29,
+  "broken": [
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2022/04/04-2022-OSTP_IOTF_Report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-centers-research-excellence-science-technology/nsf23-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.energy.gov/policy/energy-earthshots-initiative",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-centers-research-excellence-science-technology/nsf23-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_udIs4ENmQxetfQUu4LSpeQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/bio-wide-virtual-office-hours-new-nsf-pappg"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_XolVNlqUTlOV8arKMrO6Tw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/civic-innovation-challenge-webinar-2024-solicitation/2024-02-22"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsf01156",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation",
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2003/nsf03041/2.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.cise.nsf.gov/iis",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hlc-human-language-communication/9173/9451/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rig-bp-research-initiation-grants-broaden-participation-biology/10676/nsf07-560/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rig-bp-research-initiation-grants-broaden-participation-biology/10676/nsf07-560/solicitation",
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_d1uW7r6TRPyuJwDzh1HCuA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/division-materials-research-open-hour-serving-dmr-program/2024-09-20"
+    ]
+   },
+   {
+    "url": "http://www.nagt.org/nagt/jge/abstracts/dec07.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "http://nsf.gov/geo/adgeo/geoedu/GEWGII_Report_sept_2005.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/diversity/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nsb/documents/2007/stem_action.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/activities/ceose/reports/2006_Biennial_Report_Print.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nsb/documents/2003/nsb0369/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.earthscienceedrevolution.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.aaas.org/standingourground/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "http://www7.nationalacademies.org/bose/Institute_for_Learning_Innovation_Commissioned_Paper.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "http://www7.nationalacademies.org/bose/Brody_Commissioned_Paper.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2001/nsf012/nsf0102_1.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/opportunities-enhancing-diversity-geosciences/12726/nsf08-605/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "alfa": 12,
+  "resources": 23,
+  "images": 23,
+  "link-check": 23,
+  "plain-language": 13,
+  "deprecated-html": 4,
+  "standards": 13,
+  "third-party": 9,
+  "public-interest": 3,
+  "security": 4,
+  "tech": 2,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T03:33:57.213Z"
+}
