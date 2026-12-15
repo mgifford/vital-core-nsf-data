@@ -1,0 +1,113 @@
+{
+ "runId": "2026-12-15T07-05-27-566Z-9c94c5",
+ "week": "2026-W51",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T07:05:28.143Z",
+ "scanned": [
+  "2f596e300893a052",
+  "5dedacf10bc3aa78",
+  "08e2bbf7fd1a178b",
+  "bd77249cf3036faf",
+  "4bb282de7d23e2c2",
+  "1aa5ae96adb7fbef",
+  "af63edc250b5d36a",
+  "b6370a45ca369a47",
+  "c52b399526a09066",
+  "5dccfc784d702576",
+  "bf5c73d39211f6f5",
+  "8868a0075464c111",
+  "1f084a704872f380",
+  "2d5d1b1df320c0d2",
+  "85d35698ad970697",
+  "bcbdff497b9c6092",
+  "f1655b7e1fd5f362",
+  "9dafd823b1ca9984",
+  "93a72803a6bb6a67",
+  "d7965a2c46b1782e",
+  "32ff4b7c976cb09f",
+  "9d5cd843e92c06c7",
+  "fb3fcb87ee13c49d",
+  "d8e4c18b3c21c2f5",
+  "a453250b77283d28"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 105,
+  "checked": 105,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "http://www.ascendelements.com/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=battery-resourcers-llc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 16,
+  "plain-language": 12,
+  "deprecated-html": 5,
+  "resources": 25,
+  "images": 25,
+  "standards": 13,
+  "security": 1,
+  "link-check": 25,
+  "public-interest": 4,
+  "third-party": 8,
+  "lighthouse": 4,
+  "tech": 1,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T07:08:25.857Z"
+}
