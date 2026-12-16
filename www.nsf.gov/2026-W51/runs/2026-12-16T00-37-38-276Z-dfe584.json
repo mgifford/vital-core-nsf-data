@@ -1,0 +1,198 @@
+{
+ "runId": "2026-12-16T00-37-38-276Z-dfe584",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T00:37:38.817Z",
+ "scanned": [
+  "4cbb1fe9b603f888",
+  "ff71daecd561f227",
+  "c4ceeb0867714d8d",
+  "27e74867c69e3eb5",
+  "fa666802aeeb2dde",
+  "ae5932f0192d9849",
+  "704106fa70d7dda6",
+  "35113bca8a4627d0",
+  "1711691e4947820a",
+  "eb9752a5a56d354c",
+  "9cd9515f7ad43e37",
+  "d1b61bf9a0acd724",
+  "90d230f1fc45024d",
+  "9f2173f56ee00a4a",
+  "eb3873388ed90071",
+  "ee652848fb57af5e",
+  "73a1395db924f9fb",
+  "cdfca788d943dd9a",
+  "22047194242c9a18",
+  "f9ff60abb67f55c4",
+  "49a47906c67a4897",
+  "60ef9417255be6cf"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 238,
+  "checked": 238,
+  "brokenCount": 12,
+  "broken": [
+   {
+    "url": "https://beta.nsf.gov/funding/opportunities/advance-organizational-change-gender-equity-stem-academic-professions-advance",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-2-mid-scale-research-infrastructure-2/505550/nsf23-570/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.saferfederalworkforce.gov/contractors/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mid-scale-ri-2-mid-scale-research-infrastructure-2/505550/nsf23-570/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nees.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-guidance-submission-rapid-proposals-eng-cise-oise-2011/nsf11-049"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/crssprgm/cdi/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-polar-research-community-concerning-cyber-enabled-discovery/nsf09-008"
+    ]
+   },
+   {
+    "url": "https://www.nigms.nih.gov/research-areas",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf20-575/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nigms.nih.gov/Research/specificareas/mathbio",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf20-575/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf20-575/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nigms.nih.gov/Research/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf20-575/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf20-575/solicitation"
+    ]
+   },
+   {
+    "url": "https://public.era.nih.gov/iedison/public/login.do?TARGET=https%3A%2F%2Fpublic.era.nih.gov%3A443%2Fiedison%2Finit.do",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-new-supplemental-funding-opportunity-allowable-patent/nsf21-092"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_6Z5oyJJKTQiITjxszVcUDA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/invention-impact"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/activities/ceose/reports/CEOSE_ReportToCongress_RP_FVmp_508.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-new-supplemental-funding-opportunity-allowable-patent/nsf21-092"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 19,
+  "resources": 19,
+  "images": 19,
+  "standards": 13,
+  "lighthouse": 1,
+  "link-check": 19,
+  "alfa": 12,
+  "tech": 2,
+  "security": 3,
+  "third-party": 3,
+  "plain-language": 10,
+  "public-interest": 2,
+  "sustainability": 2,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 19,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T00:40:54.949Z"
+}
