@@ -1,0 +1,169 @@
+{
+ "runId": "2026-12-16T03-53-04-522Z-c34268",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T03:53:07.075Z",
+ "scanned": [
+  "3e5f89a5df678f13",
+  "2712dfe77ffb4501",
+  "b92a7a7e8633024c",
+  "e866e814a880172a",
+  "36bcd54d755c6e0c",
+  "05a49e3382bc28af",
+  "e7b70d9db380d60a",
+  "3eef57aabb186c09",
+  "893badee6b35e2f7",
+  "559032dc3ce4d8ba",
+  "fe63f3d8a1ec6d90",
+  "70c53a9fb359bdab",
+  "eb77ae8e29e7e83a",
+  "535ff1fe764bff51",
+  "07c0f57366848bce",
+  "f1ab2978e66282ab",
+  "ab51802a08fa244d",
+  "a33ec5fdbb3f6710",
+  "c754af02c6c9ea44",
+  "c01344964b5689ee",
+  "b9cdcd4e7b119dc4",
+  "4618237e5d40b081",
+  "fff68f7e76189c16",
+  "9fbf35194b4513f9"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 281,
+  "checked": 281,
+  "brokenCount": 8,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/funding/information/faq-frequently-asked-questions-nsf-13-518-inspire/nsf13-040",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/inspire-integrated-nsf-support-promoting-interdisciplinary-research/504852/nsf13-518"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/information/faq-creativ-creative-research-awards-transformative/nsf12-012",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/inspire-integrated-nsf-support-promoting-interdisciplinary-research/504852/nsf13-518"
+    ]
+   },
+   {
+    "url": "http://manufacturing.gov/welcome.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cm-cybermanufacturing-systems/505291/pd16-018y"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_ECzWbOn9T4Ctgu2SXEnaxQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nairr-pilot-classroom-partner-showcase/2024-06-13"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItc-qhqzsjEz4Sb7eCVeb0ZW7X3rGP6zc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-innovation-corps-i-corpstm-teams-qa-webinar"
+    ]
+   },
+   {
+    "url": "https://je-s.rcuk.ac.uk/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under/nsf14-034"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bpc-broadening-participation-computing/505891/nsf21-571/solicitation",
+     "https://www.nsf.gov/funding/opportunities/semisynbio-iii-semiconductor-synthetic-biology-circuits-communications/506010/nsf22-557/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/oad/cise_bp.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bpc-broadening-participation-computing/505891/nsf21-571/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 13,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "standards": 14,
+  "plain-language": 13,
+  "security": 5,
+  "third-party": 3,
+  "tech": 3,
+  "lighthouse": 4,
+  "deprecated-html": 2,
+  "sustainability": 4,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T03:56:50.072Z"
+}
