@@ -1,0 +1,253 @@
+{
+ "runId": "2026-12-16T15-32-53-776Z-64b402",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T15:32:57.481Z",
+ "scanned": [
+  "05db5b7df38ebc77",
+  "f4dbfa2a2b5f9afa",
+  "e4d2f98a421e9892",
+  "0b81462323477078",
+  "94fbac85b4ee2b97",
+  "f3da771901141176",
+  "bab901621cecd655",
+  "291bfab58e58588a",
+  "4c380871b9b75201",
+  "cfcc736150f6fd4a",
+  "8e6926eb3d2610fe",
+  "285ac79318151b3b",
+  "72f4aa110b641945",
+  "ffaead2a7f88022c",
+  "b473b335816c27da",
+  "3cde3994cf58ef35",
+  "f0822811fa1d9677",
+  "06a670de6a24bdec",
+  "51afead61b534613",
+  "7b80dd4691f7130b",
+  "5c1773b2a3d1a67b",
+  "2ba2b9125f650d00",
+  "d70778a39a2ede41"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 282,
+  "checked": 282,
+  "brokenCount": 19,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIscO6vpjojHKos5eqD0WECLjpNCbOqpk4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsfnoaa-iucrc-dcl-university-oriented-office-hour-1"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/geo-innovation/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsfnoaa-iucrc-dcl-university-oriented-office-hour-1"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/golife-genealogy-life/5129/nsf08-515/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/award.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/golife-genealogy-life/5129/nsf08-515/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/golife-genealogy-life/5129/nsf08-515/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/nsf-invests-engineering-research-remove-pfas-environment",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/engineers-studying-how-pfas-interact-environment"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_Qh-hCOtQSu2lDN0_Dl2kdQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/smart-connected-communities-nsf-21-535-program-webinar"
+    ]
+   },
+   {
+    "url": "https://nationalmaglab.org/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/od/ori/research-infrastructure"
+    ]
+   },
+   {
+    "url": "http://www.caise.insci.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ise-informal-science-education/5361/nsf11-546"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/scisip/Using_Narrative_and_Data_workshop_summary.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/scisip/University_entrepreneurship_programs.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/scisip/SoBP_Symposium_report_final.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://davidhart.gmu.edu/wp-content/uploads/2011/05/GMU-SRI-SciSIP-workshop-report-SUMMARY.pdf",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/scisip/Challenges_and_Opportunities_Business_School_Research_Grants.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/scisip/srs_innov_metrics_wkshp.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/scisip/scisip_prospec.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/scisip/ses_sosp_wksp_rpt.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/scisip/bcs_sosp_wkshp_rpt.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "https://usg02.safelinks.protection.office365.us/?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DWMspQWG3nU8&data=05%7C01%7Csarah.akhtar%40dakota-consulting.com%7C1c783629b92447a5a0fc08db40d6b293%7C0752a545e57e4b7099a19bd28b4a6308%7C0%7C0%7C638175063085992075%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=n13zy1r%2Fwh50cfYM5%2Bph3kztHEjTFWk4syMJ9r4t%2BjU%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/events/national-science-board-committee-science-engineering-policy-17"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 9,
+  "resources": 21,
+  "images": 21,
+  "link-check": 21,
+  "standards": 7,
+  "plain-language": 14,
+  "deprecated-html": 6,
+  "security": 1,
+  "sustainability": 2,
+  "third-party": 6,
+  "public-interest": 4
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T15:36:07.652Z"
+}
