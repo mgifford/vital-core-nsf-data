@@ -1,0 +1,132 @@
+{
+ "runId": "2026-12-16T04-33-54-892Z-40e64c",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T04:33:56.958Z",
+ "scanned": [
+  "5684fa83e0a827e4",
+  "1bc6baf5219d044e",
+  "26a85b39767d8a87",
+  "89ddd155db517e76",
+  "29d09297cc07d2d7",
+  "7563e45131341179",
+  "cf279c48bda0ea1a",
+  "ebc76a764585e99a",
+  "1294e97fcd9ba92b",
+  "86fe0efff829a356",
+  "cefc9a74a9a0bb5b",
+  "26a5fa0fa0d9c555",
+  "90dd8c0dbcd4b6ad",
+  "6479f8536eb466e2",
+  "67c12f5721898fe1",
+  "23e36ec9013c06af",
+  "78b78875f5d81d4c",
+  "4a2640ef31b10283",
+  "77b968540f01b50b",
+  "9709bb081c59ecac"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2663,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2021/09/091621-Best-Practices-for-Diversity-inclusion-in-STEM.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20245/references"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf23315/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20245/references"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/edu/Materials/STEM%20Education%20for%20the%20Future%20-%202020%20Visioning%20Report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20245/references"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf23315/report",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20245/references"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "alfa": 10,
+  "plain-language": 11,
+  "deprecated-html": 2,
+  "resources": 20,
+  "images": 20,
+  "standards": 8,
+  "link-check": 20,
+  "public-interest": 2,
+  "third-party": 4,
+  "sustainability": 2,
+  "lighthouse": 1,
+  "tech": 1,
+  "security": 1
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 8,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T04:43:02.256Z"
+}
