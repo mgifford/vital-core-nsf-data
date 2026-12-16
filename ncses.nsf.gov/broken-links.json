@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-12-15T10:18:37.198Z",
+ "updatedAt": "2026-12-16T06:06:33.206Z",
  "links": {
   "http://ncses.nsf.gov/pubs/nsf23300/": {
    "status": 0,
@@ -1005,7 +1005,8 @@
     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-13",
     "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-26",
     "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-72",
-    "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables"
+    "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables",
+    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-H"
    ]
   },
   "http://ncses.nsf.gov/search?aois=STEM+Education&query=&topics=Family+Characteristics": {
@@ -2556,22 +2557,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W47"
+    "2026-W47",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb202332/sidebar/revisions-to-classification-of-ipeds-degree-data-under-the-ncses-taxonomy-of-disciplines",
-    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-23",
-    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-5",
-    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-33",
-    "https://ncses.nsf.gov/pubs/nsb202332/table/SHED-11",
-    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-A",
-    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-29",
-    "https://ncses.nsf.gov/pubs/nsb202332/table/SAHED-1",
-    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-22",
-    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-24"
+    "https://ncses.nsf.gov/pubs/nsb20245/references"
    ]
   },
   "https://ncses.nsf.gov/pubs/nsf24311/assets/data-tables/tables/nsf24311-tab030.pdf": {
@@ -2639,7 +2632,8 @@
    ],
    "weeksBroken": 4,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables"
+    "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables",
+    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-H"
    ]
   },
   "https://www.src.isr.umich.edu/": {
@@ -3096,7 +3090,10 @@
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20245/figure/LBR-10",
     "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-17",
-    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-22"
+    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-22",
+    "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-4",
+    "https://ncses.nsf.gov/pubs/nsb20245/notes",
+    "https://ncses.nsf.gov/pubs/nsb20245/references"
    ]
   },
   "https://ncses.nsf.gov/wmpd/": {
@@ -3693,6 +3690,45 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsf22313"
+   ]
+  },
+  "https://research.collegeboard.org/programs/ap/data/participation/ap-2019": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20211/figure/K12-21"
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2021/09/091621-Best-Practices-for-Diversity-inclusion-in-STEM.pdf": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20245/references"
+   ]
+  },
+  "https://www.nsf.gov/edu/Materials/STEM%20Education%20for%20the%20Future%20-%202020%20Visioning%20Report.pdf": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20245/references"
    ]
   }
  }

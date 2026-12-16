@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "domain": "ncses.nsf.gov",
- "updated_at": "2026-12-16T04:43:02.411Z",
+ "updated_at": "2026-12-16T06:06:31.614Z",
  "urls": {
   "00024c6c18bda83f": {
    "page_id": "00024c6c18bda83f",
@@ -281,7 +281,7 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
+   "clean": true,
    "last_failed_week": null
   },
   "00b4f311be018f14": {
@@ -468,8 +468,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:39:39.426Z"
   },
   "0182535add1b79d7": {
    "page_id": "0182535add1b79d7",
@@ -599,8 +600,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:40:13.401Z"
   },
   "0238348153a36be4": {
    "page_id": "0238348153a36be4",
@@ -1896,8 +1898,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:38:43.664Z"
   },
   "0669e56a1154ce48": {
    "page_id": "0669e56a1154ce48",
@@ -2839,8 +2842,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:37:45.214Z"
   },
   "093b1c7bcd376e76": {
    "page_id": "093b1c7bcd376e76",
@@ -3125,8 +3129,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:59:39.741Z"
   },
   "0a3c1198bdebef4f": {
    "page_id": "0a3c1198bdebef4f",
@@ -3642,8 +3647,8 @@
    "page_id": "0c16a819a59c8acd",
    "url": "https://ncses.nsf.gov/pubs/nsb20262/figure/TRN-33",
    "first_discovered_at": "2026-10-26T08:12:32.906Z",
-   "last_attempt_at": "2026-10-27T08:55:14.319Z",
-   "last_success_at": "2026-10-27T08:55:14.319Z",
+   "last_attempt_at": "2026-10-26T08:12:32.906Z",
+   "last_success_at": "2026-10-26T08:12:32.906Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -4216,8 +4221,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:40:09.186Z"
   },
   "0e498e567d50bdf7": {
    "page_id": "0e498e567d50bdf7",
@@ -4377,8 +4383,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:39:20.432Z"
   },
   "0e996039cdae79a4": {
    "page_id": "0e996039cdae79a4",
@@ -4551,8 +4558,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:55:06.166Z"
   },
   "0fa3a71596f1182f": {
    "page_id": "0fa3a71596f1182f",
@@ -5288,8 +5296,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:35:56.754Z"
   },
   "12d35ef2a0fbb087": {
    "page_id": "12d35ef2a0fbb087",
@@ -7242,8 +7251,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:39:45.255Z"
   },
   "1affd941d390c2c2": {
    "page_id": "1affd941d390c2c2",
@@ -7468,8 +7478,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:34:20.811Z"
   },
   "1bc91c33e5bb8b9c": {
    "page_id": "1bc91c33e5bb8b9c",
@@ -8640,8 +8651,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:55:01.641Z"
   },
   "203945f68e548fee": {
    "page_id": "203945f68e548fee",
@@ -9108,8 +9120,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:55:52.130Z"
   },
   "21d3083cb5f4a93b": {
    "page_id": "21d3083cb5f4a93b",
@@ -9201,8 +9214,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:58:23.797Z"
   },
   "222a1066272c1b54": {
    "page_id": "222a1066272c1b54",
@@ -9524,8 +9538,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:38:11.715Z"
   },
   "23f4254487e13eb5": {
    "page_id": "23f4254487e13eb5",
@@ -9644,8 +9659,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:58:22.055Z"
   },
   "2457eb4b11d69a6f": {
    "page_id": "2457eb4b11d69a6f",
@@ -9670,8 +9686,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T23:00:37.699Z"
   },
   "2483616d3d809a91": {
    "page_id": "2483616d3d809a91",
@@ -10265,8 +10282,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:37:12.596Z"
   },
   "26a76fb1de03ec1d": {
    "page_id": "26a76fb1de03ec1d",
@@ -10291,8 +10309,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:34:30.015Z"
   },
   "26b3187cdb409750": {
    "page_id": "26b3187cdb409750",
@@ -10312,8 +10331,8 @@
    "page_id": "26ce6302f43e41d9",
    "url": "https://ncses.nsf.gov/pubs/nsf25300/report",
    "first_discovered_at": "2026-10-27T09:59:25.034Z",
-   "last_attempt_at": "2026-10-28T11:40:36.338Z",
-   "last_success_at": "2026-10-28T11:40:36.338Z",
+   "last_attempt_at": "2026-10-27T09:59:25.034Z",
+   "last_success_at": "2026-10-27T09:59:25.034Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -10339,8 +10358,8 @@
    "page_id": "26e2eda3c3712bdf",
    "url": "https://ncses.nsf.gov/pubs/nsf26320/surveypage/table/17522",
    "first_discovered_at": "2026-10-28T09:39:18.645Z",
-   "last_attempt_at": "2026-10-28T16:20:45.649Z",
-   "last_success_at": "2026-10-28T16:20:45.649Z",
+   "last_attempt_at": "2026-10-28T09:39:18.645Z",
+   "last_success_at": "2026-10-28T09:39:18.645Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -10737,8 +10756,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:59:46.962Z"
   },
   "28a052604dbaf7eb": {
    "page_id": "28a052604dbaf7eb",
@@ -10895,8 +10915,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:57:42.046Z"
   },
   "293e02f03efb54f3": {
    "page_id": "293e02f03efb54f3",
@@ -10976,8 +10997,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:54:52.024Z"
   },
   "298899a36cd27924": {
    "page_id": "298899a36cd27924",
@@ -11110,8 +11132,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:35:17.508Z"
   },
   "29d6b132b5f35b9a": {
    "page_id": "29d6b132b5f35b9a",
@@ -11822,8 +11845,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:58:52.220Z"
   },
   "2c1c12651e34194e": {
    "page_id": "2c1c12651e34194e",
@@ -12449,8 +12473,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:00:26.815Z"
   },
   "2e2e7998ffd9259c": {
    "page_id": "2e2e7998ffd9259c",
@@ -13538,8 +13563,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:38:48.589Z"
   },
   "327561f2967068d3": {
    "page_id": "327561f2967068d3",
@@ -13795,8 +13821,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:54:10.379Z"
   },
   "3390d6ae4fd6632d": {
    "page_id": "3390d6ae4fd6632d",
@@ -14572,8 +14599,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T23:00:01.019Z"
   },
   "35f78d28e2ded64d": {
    "page_id": "35f78d28e2ded64d",
@@ -14679,8 +14707,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:38:59.262Z"
   },
   "3651136f2c7a9851": {
    "page_id": "3651136f2c7a9851",
@@ -14855,8 +14884,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:54:23.912Z"
   },
   "36db20d2aad2cb66": {
    "page_id": "36db20d2aad2cb66",
@@ -15109,8 +15139,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:55:18.420Z"
   },
   "382df09d35414c60": {
    "page_id": "382df09d35414c60",
@@ -15712,8 +15743,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T23:01:49.507Z"
   },
   "3a82fc6799fcafa5": {
    "page_id": "3a82fc6799fcafa5",
@@ -15920,8 +15952,8 @@
    "page_id": "3b04b28ce1e231e2",
    "url": "https://ncses.nsf.gov/pubs/nsb20262/figure/TRN-15",
    "first_discovered_at": "2026-10-26T16:20:55.656Z",
-   "last_attempt_at": "2026-10-27T14:57:29.583Z",
-   "last_success_at": "2026-10-27T14:57:29.583Z",
+   "last_attempt_at": "2026-10-26T16:20:55.656Z",
+   "last_success_at": "2026-10-26T16:20:55.656Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -17000,8 +17032,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:53:11.981Z"
   },
   "3fe549b5b790bb9e": {
    "page_id": "3fe549b5b790bb9e",
@@ -17792,8 +17825,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:54:30.106Z"
   },
   "42f32e3e1e273667": {
    "page_id": "42f32e3e1e273667",
@@ -19544,8 +19578,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T23:01:35.902Z"
   },
   "49f43dd1b9f1fe42": {
    "page_id": "49f43dd1b9f1fe42",
@@ -19624,8 +19659,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:38:30.926Z"
   },
   "4a3000009126ee76": {
    "page_id": "4a3000009126ee76",
@@ -20063,8 +20099,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:59:13.358Z"
   },
   "4bb3c51c3f2b472d": {
    "page_id": "4bb3c51c3f2b472d",
@@ -20596,8 +20633,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:00:11.253Z"
   },
   "4ceb53a302d3d624": {
    "page_id": "4ceb53a302d3d624",
@@ -21517,8 +21555,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:40:58.518Z"
   },
   "500a3b67cada05e5": {
    "page_id": "500a3b67cada05e5",
@@ -21914,8 +21953,8 @@
    "page_id": "515e3145b72ccd5d",
    "url": "https://ncses.nsf.gov/pubs/nsb20257/references",
    "first_discovered_at": "2026-10-28T16:19:17.825Z",
-   "last_attempt_at": "2026-10-29T11:04:24.043Z",
-   "last_success_at": "2026-10-29T11:04:24.043Z",
+   "last_attempt_at": "2026-10-28T16:19:17.825Z",
+   "last_success_at": "2026-10-28T16:19:17.825Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -22370,8 +22409,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:54:45.940Z"
   },
   "52ef143f963008e1": {
    "page_id": "52ef143f963008e1",
@@ -22706,8 +22746,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:40:31.290Z"
   },
   "54016ab41587d7c3": {
    "page_id": "54016ab41587d7c3",
@@ -23372,8 +23413,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:34:10.542Z"
   },
   "568cd794912f4bf0": {
    "page_id": "568cd794912f4bf0",
@@ -23398,8 +23440,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:38:28.931Z"
   },
   "56a202ef46c627f6": {
    "page_id": "56a202ef46c627f6",
@@ -24103,8 +24146,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:37:51.159Z"
   },
   "58ffe24f5be43b6a": {
    "page_id": "58ffe24f5be43b6a",
@@ -24252,8 +24296,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:40:31.656Z"
   },
   "5990b152ed6c8d86": {
    "page_id": "5990b152ed6c8d86",
@@ -25663,8 +25708,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:56:33.823Z"
   },
   "5e74d238d71552ab": {
    "page_id": "5e74d238d71552ab",
@@ -25702,8 +25748,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:40:25.975Z"
   },
   "5e9bac04aaf1e6ae": {
    "page_id": "5e9bac04aaf1e6ae",
@@ -26829,8 +26876,8 @@
    "page_id": "62e83926c079ddd1",
    "url": "https://ncses.nsf.gov/search?aois=Science+and+Engineering+Workforce&query=&topics=Type+of+R%26D+%28basic%2C+applied%2C+experimental+development%29",
    "first_discovered_at": "2026-10-27T14:55:14.109Z",
-   "last_attempt_at": "2026-10-28T11:41:59.880Z",
-   "last_success_at": "2026-10-28T11:41:59.880Z",
+   "last_attempt_at": "2026-10-27T14:55:14.109Z",
+   "last_success_at": "2026-10-27T14:55:14.109Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -26871,8 +26918,8 @@
    "page_id": "63135d806d23c541",
    "url": "https://ncses.nsf.gov/pubs/nsb20262/figure/TRN-25",
    "first_discovered_at": "2026-10-27T14:56:39.868Z",
-   "last_attempt_at": "2026-10-28T09:37:52.682Z",
-   "last_success_at": "2026-10-28T09:37:52.682Z",
+   "last_attempt_at": "2026-10-27T14:56:39.868Z",
+   "last_success_at": "2026-10-27T14:56:39.868Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -29222,8 +29269,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:57:55.759Z"
   },
   "6afd0b6b8e721443": {
    "page_id": "6afd0b6b8e721443",
@@ -29908,8 +29956,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T23:01:28.589Z"
   },
   "6d8ed2bfedf36422": {
    "page_id": "6d8ed2bfedf36422",
@@ -30351,8 +30400,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:37:03.478Z"
   },
   "6f9276d0a7ce3062": {
    "page_id": "6f9276d0a7ce3062",
@@ -30446,8 +30496,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:37:55.606Z"
   },
   "6fe248db9dd59498": {
    "page_id": "6fe248db9dd59498",
@@ -30513,8 +30564,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:53:56.208Z"
   },
   "7012d06203c53e8d": {
    "page_id": "7012d06203c53e8d",
@@ -31117,8 +31169,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:55:13.269Z"
   },
   "7245ed3b5f81d8f2": {
    "page_id": "7245ed3b5f81d8f2",
@@ -31184,8 +31237,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:58:38.954Z"
   },
   "72993a508755cf2d": {
    "page_id": "72993a508755cf2d",
@@ -31210,8 +31264,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:53:27.762Z"
   },
   "72abd6b868119a02": {
    "page_id": "72abd6b868119a02",
@@ -31369,8 +31424,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:56:51.304Z"
   },
   "734f2262900f2dae": {
    "page_id": "734f2262900f2dae",
@@ -31923,8 +31979,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:35:32.327Z"
   },
   "7569feb0ba1cb783": {
    "page_id": "7569feb0ba1cb783",
@@ -32540,8 +32597,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:37:56.360Z"
   },
   "7778970b7c8bc9ae": {
    "page_id": "7778970b7c8bc9ae",
@@ -32635,8 +32693,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:39:17.556Z"
   },
   "77d5dea6762e5f8e": {
    "page_id": "77d5dea6762e5f8e",
@@ -32795,8 +32854,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:38:21.387Z"
   },
   "78d3ddbb8c613c43": {
    "page_id": "78d3ddbb8c613c43",
@@ -32929,8 +32989,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:38:11.135Z"
   },
   "79528df4d1ad5680": {
    "page_id": "79528df4d1ad5680",
@@ -33278,8 +33339,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:53:43.384Z"
   },
   "7aa0a133d091a205": {
    "page_id": "7aa0a133d091a205",
@@ -34267,8 +34329,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:54:18.855Z"
   },
   "7e4acbddb424caf9": {
    "page_id": "7e4acbddb424caf9",
@@ -34624,8 +34687,8 @@
    "page_id": "7f91c506f802ed0a",
    "url": "https://ncses.nsf.gov/pubs/nsf23300/report/notes",
    "first_discovered_at": "2026-10-26T10:31:58.154Z",
-   "last_attempt_at": "2026-10-27T08:56:15.507Z",
-   "last_success_at": "2026-10-27T08:56:15.507Z",
+   "last_attempt_at": "2026-10-26T10:31:58.154Z",
+   "last_success_at": "2026-10-26T10:31:58.154Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -36629,8 +36692,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:36:57.700Z"
   },
   "870ab55d09670c3c": {
    "page_id": "870ab55d09670c3c",
@@ -37466,8 +37530,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:35:08.028Z"
   },
   "89ee7ea041f430f6": {
    "page_id": "89ee7ea041f430f6",
@@ -37858,8 +37923,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:59:20.069Z"
   },
   "8b95e93550ce5843": {
    "page_id": "8b95e93550ce5843",
@@ -39565,8 +39631,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:54:57.094Z"
   },
   "915bae4f692c23f3": {
    "page_id": "915bae4f692c23f3",
@@ -39807,8 +39874,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:38:36.524Z"
   },
   "92601331326a3939": {
    "page_id": "92601331326a3939",
@@ -40705,8 +40773,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T23:01:06.014Z"
   },
   "962877c6f9c4a380": {
    "page_id": "962877c6f9c4a380",
@@ -40974,8 +41043,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:42:08.836Z"
   },
   "970cbe9eb33964ac": {
    "page_id": "970cbe9eb33964ac",
@@ -41673,8 +41743,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:38:22.860Z"
   },
   "9a82ab3d203e313a": {
    "page_id": "9a82ab3d203e313a",
@@ -42181,8 +42252,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:57:05.299Z"
   },
   "9c660ada637eab2f": {
    "page_id": "9c660ada637eab2f",
@@ -42907,8 +42979,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:57:22.519Z"
   },
   "9f3eaa7046ae92d7": {
    "page_id": "9f3eaa7046ae92d7",
@@ -44903,8 +44976,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:56:02.893Z"
   },
   "a648c877d40524b9": {
    "page_id": "a648c877d40524b9",
@@ -44982,8 +45056,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:36:32.550Z"
   },
   "a6756f04b5a9e003": {
    "page_id": "a6756f04b5a9e003",
@@ -45960,8 +46035,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:56:00.186Z"
   },
   "aa4d75cd401bf62f": {
    "page_id": "aa4d75cd401bf62f",
@@ -46281,8 +46357,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:57:54.553Z"
   },
   "aba6ed7c732665c4": {
    "page_id": "aba6ed7c732665c4",
@@ -47303,8 +47380,8 @@
    "page_id": "aeab512fd69a2c74",
    "url": "https://ncses.nsf.gov/pubs/ncses25215/section/24086",
    "first_discovered_at": "2026-10-26T15:28:17.152Z",
-   "last_attempt_at": "2026-10-28T14:02:26.016Z",
-   "last_success_at": "2026-10-28T14:02:26.016Z",
+   "last_attempt_at": "2026-10-26T15:28:17.152Z",
+   "last_success_at": "2026-10-26T15:28:17.152Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -47590,8 +47667,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:53:48.260Z"
   },
   "afa3f2f9fecdbb5a": {
    "page_id": "afa3f2f9fecdbb5a",
@@ -50082,8 +50160,8 @@
    "page_id": "b91659e738f609da",
    "url": "https://ncses.nsf.gov/indicators/help",
    "first_discovered_at": "2026-10-26T11:35:31.891Z",
-   "last_attempt_at": "2026-10-27T09:59:10.594Z",
-   "last_success_at": "2026-10-27T09:59:10.594Z",
+   "last_attempt_at": "2026-10-26T11:35:31.891Z",
+   "last_success_at": "2026-10-26T11:35:31.891Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -50832,8 +50910,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:57:17.353Z"
   },
   "bbd9838357ed27b0": {
    "page_id": "bbd9838357ed27b0",
@@ -51385,8 +51464,8 @@
    "page_id": "bd9c220676d23994",
    "url": "https://ncses.nsf.gov/pubs/nsb20262/sidebar/comparing-innovation-across-countries",
    "first_discovered_at": "2026-10-26T08:52:11.926Z",
-   "last_attempt_at": "2026-10-28T09:35:18.637Z",
-   "last_success_at": "2026-10-28T09:35:18.637Z",
+   "last_attempt_at": "2026-10-26T08:52:11.926Z",
+   "last_success_at": "2026-10-26T08:52:11.926Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -51497,7 +51576,7 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
+   "clean": true,
    "last_failed_week": null
   },
   "be29943050bca491": {
@@ -52325,8 +52404,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:00:01.903Z"
   },
   "c0d27991346e3837": {
    "page_id": "c0d27991346e3837",
@@ -52593,8 +52673,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:38:37.542Z"
   },
   "c19d7b861034b029": {
    "page_id": "c19d7b861034b029",
@@ -53210,8 +53291,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:59:48.401Z"
   },
   "c3eb7f3196258023": {
    "page_id": "c3eb7f3196258023",
@@ -54937,8 +55019,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:58:02.804Z"
   },
   "cb439e135572fc11": {
    "page_id": "cb439e135572fc11",
@@ -54964,8 +55047,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:57:32.474Z"
   },
   "cb576774cb388719": {
    "page_id": "cb576774cb388719",
@@ -55244,8 +55328,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:39:25.441Z"
   },
   "cc2926e7bdd51791": {
    "page_id": "cc2926e7bdd51791",
@@ -55774,8 +55859,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:40:47.609Z"
   },
   "cdefd5709cf14966": {
    "page_id": "cdefd5709cf14966",
@@ -56109,8 +56195,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:37:05.401Z"
   },
   "cf01957a55eeacbd": {
    "page_id": "cf01957a55eeacbd",
@@ -56228,8 +56315,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:35:40.682Z"
   },
   "cf3e50664951b2cc": {
    "page_id": "cf3e50664951b2cc",
@@ -56821,8 +56909,8 @@
    "page_id": "d191293239f9eb2b",
    "url": "https://ncses.nsf.gov/search?aois=Research+and+Development+Funding+and+Performance&query=&topics=R%26D+Funding+by+Government",
    "first_discovered_at": "2026-10-27T13:16:32.437Z",
-   "last_attempt_at": "2026-10-28T10:46:00.342Z",
-   "last_success_at": "2026-10-28T10:46:00.342Z",
+   "last_attempt_at": "2026-10-27T13:16:32.437Z",
+   "last_success_at": "2026-10-27T13:16:32.437Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -57969,8 +58057,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:39:52.674Z"
   },
   "d680641c73d25bb0": {
    "page_id": "d680641c73d25bb0",
@@ -59793,8 +59882,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:52:59.033Z"
   },
   "dc94b9a6992e4089": {
    "page_id": "dc94b9a6992e4089",
@@ -59978,8 +60068,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:57:26.943Z"
   },
   "ddf7f1ab4d98d7e3": {
    "page_id": "ddf7f1ab4d98d7e3",
@@ -61020,8 +61111,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:39:42.581Z"
   },
   "e1fa912947120b6e": {
    "page_id": "e1fa912947120b6e",
@@ -61426,8 +61518,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:38:51.414Z"
   },
   "e34a1b1cd194208e": {
    "page_id": "e34a1b1cd194208e",
@@ -61814,8 +61907,8 @@
    "page_id": "e4a6d4d0041ac979",
    "url": "https://ncses.nsf.gov/interest-areas/stem",
    "first_discovered_at": "2026-10-26T08:50:28.655Z",
-   "last_attempt_at": "2026-10-26T10:29:23.736Z",
-   "last_success_at": "2026-10-26T10:29:23.736Z",
+   "last_attempt_at": "2026-10-26T08:50:28.655Z",
+   "last_success_at": "2026-10-26T08:50:28.655Z",
    "last_status": 200,
    "last_week": "2026-W44",
    "outcome": "success",
@@ -62115,8 +62208,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T23:00:22.294Z"
   },
   "e5c559b0aa307173": {
    "page_id": "e5c559b0aa307173",
@@ -63618,8 +63712,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T04:35:48.025Z"
   },
   "ebd0513722dd9434": {
    "page_id": "ebd0513722dd9434",
@@ -63631,8 +63726,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:39:28.112Z"
   },
   "ebd9389fde25e726": {
    "page_id": "ebd9389fde25e726",
@@ -64073,8 +64169,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T02:58:09.803Z"
   },
   "edb3d5d0a0fedc59": {
    "page_id": "edb3d5d0a0fedc59",
@@ -64286,8 +64383,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:39:15.015Z"
   },
   "ee6e8c6240e5f842": {
    "page_id": "ee6e8c6240e5f842",
@@ -64975,8 +65073,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T00:39:58.701Z"
   },
   "f0c801ff111a4fbe": {
    "page_id": "f0c801ff111a4fbe",
@@ -66413,8 +66512,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:37:22.215Z"
   },
   "f5e4626dbc2dd933": {
    "page_id": "f5e4626dbc2dd933",
@@ -66601,8 +66701,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-15T22:56:57.294Z"
   },
   "f68ff63b3f86210d": {
    "page_id": "f68ff63b3f86210d",
@@ -67834,8 +67935,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T01:36:51.933Z"
   },
   "fb2f758ac0e1fc49": {
    "page_id": "fb2f758ac0e1fc49",
@@ -68814,8 +68916,9 @@
    "last_week": "2026-W51",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-16T03:54:02.706Z"
   },
   "ff33006e5e4809cf": {
    "page_id": "ff33006e5e4809cf",
