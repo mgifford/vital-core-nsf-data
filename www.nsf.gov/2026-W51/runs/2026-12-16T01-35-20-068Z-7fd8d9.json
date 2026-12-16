@@ -1,0 +1,261 @@
+{
+ "runId": "2026-12-16T01-35-20-068Z-7fd8d9",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T01:35:20.554Z",
+ "scanned": [
+  "8eb70dcb84d93740",
+  "fd688238f4862828",
+  "044e93fe835da18b",
+  "2ab522e2759d32f8",
+  "7153d2b23819d233",
+  "e07bb8db2cf2be88",
+  "d14a5a823c267572",
+  "a17052072ef68155",
+  "9f56c98570262802",
+  "96e15fccec8806a9",
+  "40227f5baedaa115",
+  "f81cfcb3c60bfc2d",
+  "62675ee7ef351690",
+  "10e62ef5d9f286ec",
+  "5d156f233cf0bd94",
+  "597f4830878c7154",
+  "2fd502cd55eacc74",
+  "efe67fa9f5877da9",
+  "95de55c4908409a4",
+  "bc2b13c5089ba563",
+  "54868ccf1c399595"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 292,
+  "checked": 292,
+  "brokenCount": 20,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItduCtqjkoEtScSwjEcX8ZoBn2QNkffkg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/chemistry-division-office-hours-major-research"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cif21",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dibbs-data-infrastructure-building-blocks/504776/nsf17-500"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2023/nsf23519/nsf23519.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/chemistry-division-office-hours-major-research"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/i-corps-hubs-nsf-innovation-corps-hubs-program/506013/nsf22-566/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.saferfederalworkforce.gov/contractors/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/i-corps-hubs-nsf-innovation-corps-hubs-program/506013/nsf22-566/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/i-corps-hubs-nsf-innovation-corps-hubs-program/506013/nsf22-566/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf25552",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/fuse2-future-semiconductors/506141/nsf24-521/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/PIRE/pire-2015-list.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/505038/nsf22-546"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/PIRE/pire-2017-list.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/505038/nsf22-546"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/PIRE/pire-2012-list.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/505038/nsf22-546"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/PIRE/pire-2010-list.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/505038/nsf22-546"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/PIRE/pire-2007-list.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/505038/nsf22-546"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/PIRE/pire-2005-list.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/505038/nsf22-546"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/information/faq-frequently-asked-questions-faqs-partnerships/nsf14-088",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/505038/nsf22-546"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubs/2006/nsf06204/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/505038/nsf22-546"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_u_l6_PFRQRyEn3-bCD8fMg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-tip-introductory-webinar-ai-ready-america-program"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bpc-broadening-participation-computing/13510/nsf09-534/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bpc-broadening-participation-computing/13510/nsf09-534/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_591NEn5ISHGcc_qTRgKA6w",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/geo-quarterly-webinar"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_iGPmISgITkiiKzZrJIiMyA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/diversity-stem-new-data-ncses"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "resources": 21,
+  "images": 21,
+  "public-interest": 4,
+  "third-party": 8,
+  "link-check": 21,
+  "alfa": 8,
+  "plain-language": 9,
+  "standards": 10,
+  "sustainability": 3,
+  "lighthouse": 1,
+  "tech": 4,
+  "security": 2,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T01:37:57.165Z"
+}
