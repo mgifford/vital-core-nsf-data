@@ -1,0 +1,226 @@
+{
+ "runId": "2026-12-16T14-12-23-772Z-84f9a6",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T14:12:24.186Z",
+ "scanned": [
+  "3e1c8490a8616991",
+  "397d5ed7249f67a4",
+  "80a2eb48be271c28",
+  "fbd2456625a6f97a",
+  "46b455b5217e700c",
+  "69ceb9708e1e7419",
+  "90567309cefd0633",
+  "ecb9e99b052c2cfa",
+  "232f1bca11c198ad",
+  "8e28f8eb5e797d8f",
+  "1533f108fbcab236",
+  "c3e35ec09a94a57e",
+  "d2be3fb3017ebb2a",
+  "6a793318b8949a00",
+  "09b877dd8d6cc8c6",
+  "969e04b71f9712a0",
+  "4476a46604965e21",
+  "59c83958133bb90e",
+  "9695d10e0f5191b9",
+  "60265859f10af76e",
+  "eff2d1ab8c234954",
+  "80f212602c39ed54",
+  "b4c57221492a3c7a",
+  "500406b12e7f7d80"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 285,
+  "checked": 285,
+  "brokenCount": 15,
+  "broken": [
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=(title:15%20section:638%20edition:prelim)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbir-sttr-fast-track-nsf-small-business-innovation-research-small-business/506271/nsf24-582"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter16&edition=prelim",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbir-sttr-fast-track-nsf-small-business-innovation-research-small-business/506271/nsf24-582"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22053/nsf22053.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbir-sttr-fast-track-nsf-small-business-innovation-research-small-business/506271/nsf24-582"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=(title:42%20section:19067%20edition:prelim)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-novel-approaches-critical-minerals-research-geosciences-geo"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_LCkh01NCQUaqX1FBFDjWrA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/webinar-mps-postdoctoral-research-fellowships"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mps-ascend-em-mps-ascend-external-mentoring/505881/nsf22-524/solicitation",
+     "https://www.nsf.gov/funding/opportunities/bd-hubs-big-data-regional-innovation-hubs/505185/nsf15-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mps-ascend-em-mps-ascend-external-mentoring/505881/nsf22-524/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/frp-fundamental-research-program-industryuniversity-cooperative/503434/nsf10-507/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_tSHBSbCKSHOgCrCgSh66Ug",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/egfp-office-hours-future-pis-nsf-epscor-graduate-fellowship/2024-07-30"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/frp-fundamental-research-program-industryuniversity-cooperative/503434/nsf10-507/solicitation",
+     "https://www.nsf.gov/funding/opportunities/bd-hubs-big-data-regional-innovation-hubs/505185/nsf15-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.census.gov/econ/census/help/geography/regions_and_divisions.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bd-hubs-big-data-regional-innovation-hubs/505185/nsf15-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2014/nsf14043/nsf14043.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bd-hubs-big-data-regional-innovation-hubs/505185/nsf15-562/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/microsites/ostp/Data2Action%20Press%20Release.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bd-hubs-big-data-regional-innovation-hubs/505185/nsf15-562/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bd-hubs-big-data-regional-innovation-hubs/505185/nsf15-562/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nij.gov/nij/funding/forthcoming.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-national-science-foundation-national-institute-justice/nsf13-007"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "resources": 22,
+  "images": 22,
+  "standards": 12,
+  "link-check": 22,
+  "alfa": 9,
+  "plain-language": 8,
+  "public-interest": 3,
+  "lighthouse": 3,
+  "tech": 4,
+  "deprecated-html": 2,
+  "third-party": 5,
+  "sustainability": 4,
+  "security": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T14:16:23.198Z"
+}
