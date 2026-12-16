@@ -1,0 +1,148 @@
+{
+ "runId": "2026-12-16T14-12-55-915Z-265745",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T14:12:58.741Z",
+ "scanned": [
+  "2c60791dd2550830",
+  "d972a2ab426c846d",
+  "d680641c73d25bb0",
+  "929325aa57fbb5a6",
+  "6f6b8fae5c9ae467",
+  "a42252ab432a34c5",
+  "0ce68850bf9456d4",
+  "52998c3907aa2017",
+  "6f1dccfcaecdd883",
+  "7f9c8dec1eb7a075",
+  "a1e74452a0f93556",
+  "4c7d003f35c2acfb",
+  "04616309e126d887",
+  "9679eafd81f9682e",
+  "fa954eb1dfeec14f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 1830,
+  "checked": 500,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://www.src.isr.umich.edu/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-10"
+    ]
+   },
+   {
+    "url": "https://www.bea.gov/data/gdp/gross-domestic-product%C2%A0(accessed",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-11"
+    ]
+   },
+   {
+    "url": "https://msiexchange.nasa.gov/institutions",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-11"
+    ]
+   },
+   {
+    "url": "https://msiexchange.nasa.gov/institutions?i=75&qo%5b0%5d=is&qp%5b0%5d=categories__name&qv%5b0%5d=Tribal%20College%20or%20University",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-11"
+    ]
+   },
+   {
+    "url": "https://www.teqsa.gov.au/latest-news/publications/statistics-report-teqsa-registered-higher-education-providers-2018",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-31"
+    ]
+   },
+   {
+    "url": "http://uis.unesco.org/sites/default/files/documents/education-statistics-faqs-2018-en.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-31"
+    ]
+   },
+   {
+    "url": "https://cbie.ca/international-students-surpass-2022-goal/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-31"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 15,
+  "resources": 15,
+  "images": 15,
+  "link-check": 15,
+  "deprecated-html": 2,
+  "standards": 8,
+  "third-party": 4,
+  "alfa": 8,
+  "sustainability": 3,
+  "plain-language": 9,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 15,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 9,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T14:17:31.188Z"
+}
