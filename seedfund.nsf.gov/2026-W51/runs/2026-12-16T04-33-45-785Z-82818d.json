@@ -1,0 +1,145 @@
+{
+ "runId": "2026-12-16T04-33-45-785Z-82818d",
+ "week": "2026-W51",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T04:33:47.544Z",
+ "scanned": [
+  "a930a2cf41f7ba5a",
+  "d1533973442bd890",
+  "7ce60e31fe3e8354",
+  "c626ce2e90c6af91",
+  "666d6ba9b0477409",
+  "f65bca72521c3597",
+  "ec2fb566eba39618",
+  "70eaeb037692fa1b",
+  "8e5096b4e17d744c",
+  "61a6f9710c187706",
+  "9b4292c7ac0d1568",
+  "42d1af039f008e68",
+  "5ce502ca9d431714",
+  "04ec43ebad24b834",
+  "b6b7d0a366ccaafb",
+  "93d76bfe12243816",
+  "904865126051210f",
+  "231772dba2513b21",
+  "c1419cb562831e48",
+  "69c702b4bc152c5f",
+  "0b30eeb9d6104676",
+  "17024ca0e11bf25c",
+  "11558e4fc364456b",
+  "2e857972563ee628",
+  "0ef0a23f4cbfdefb"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 144,
+  "checked": 144,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://18f.gsa.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/images"
+    ]
+   },
+   {
+    "url": "https://guides.18f.gov/accessibility/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/images"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/styleguide/blog",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/images"
+    ]
+   },
+   {
+    "url": "https://digital.bnpengage.com/emagazine-acers-bulletin-october-november-2024/cover-story-usa-markets-intro/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/Membrion"
+    ]
+   },
+   {
+    "url": "https://www.sonera.io/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/sonera"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 12,
+  "deprecated-html": 4,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "sustainability": 5,
+  "security": 3,
+  "third-party": 4,
+  "alfa": 13,
+  "standards": 16,
+  "lighthouse": 5,
+  "public-interest": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T04:37:04.911Z"
+}
