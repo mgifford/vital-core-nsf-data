@@ -1,0 +1,112 @@
+{
+ "runId": "2026-12-16T15-36-18-976Z-5bd83a",
+ "week": "2026-W51",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T15:36:21.179Z",
+ "scanned": [
+  "d2ab737074047bd9",
+  "189ce254e21e3e4c",
+  "ff26bb29cb4ca17d",
+  "92c79dade9f7f8d7",
+  "782df37f3292542b",
+  "0fd9858e91e9abc5",
+  "9fd1a6f09a760a47",
+  "701d3d69c7baebb5",
+  "b7c5a31d997645e9",
+  "5829b1de334f6e7a",
+  "5f315439f599f104",
+  "1cc1c3856b0d4c2f",
+  "f29a939c16f72e84",
+  "4578607d256c0df6",
+  "0663d2966281671c",
+  "1b3dd3ed31d02989",
+  "6da37ce30afcfd88",
+  "ceca9a92a354caae",
+  "7e5aa6688800ff95",
+  "8266179757d05724",
+  "6745a6d9bb1945de",
+  "2891b837f0c965c3",
+  "0cd64e0d11499486",
+  "44f82d3bdd910f66",
+  "0d9090bf68b2e177"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 99,
+  "checked": 99,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/low-cost-nanostructured-catalysts-promise-cleaner-indoor-air"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 18,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "standards": 11,
+  "alfa": 13,
+  "deprecated-html": 3,
+  "public-interest": 5,
+  "sustainability": 2,
+  "third-party": 9,
+  "lighthouse": 5,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T15:39:53.334Z"
+}
