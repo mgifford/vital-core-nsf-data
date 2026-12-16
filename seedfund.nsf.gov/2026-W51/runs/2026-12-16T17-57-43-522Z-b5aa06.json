@@ -1,0 +1,124 @@
+{
+ "runId": "2026-12-16T17-57-43-522Z-b5aa06",
+ "week": "2026-W51",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T17:57:44.121Z",
+ "scanned": [
+  "d5169d80eacbc4fd",
+  "dd0afdbe8aafdafe",
+  "56bea2833609a4ce",
+  "8179060f442ff9bd",
+  "10f6613fa7cb6fde",
+  "9ec4b0cde72a0440",
+  "6a1162639a31f716",
+  "cac2fa9b0ee4d09a",
+  "8189f85643722aad",
+  "c715263ba09e592d",
+  "0d8110eaddb12700",
+  "91d25fe76c9aaebd",
+  "0c77806eedb7e7c0",
+  "7a0fe8f0ad4f88b2",
+  "e17b3906a348bf2b",
+  "9a8608a5d10307eb",
+  "bb7c4fb864ee8da1",
+  "2838571ebf9c7629",
+  "4d8c4d60cbe7d5a8",
+  "1b4cbbc886dc0b5e",
+  "8cff9aa8bdf9a6c8",
+  "ee31fb55dbcdcde4"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 115,
+  "checked": 115,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://betahatch.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/beta-hatch"
+    ]
+   },
+   {
+    "url": "https://valencell.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/valencell"
+    ]
+   },
+   {
+    "url": "https://jaguarswire.usatoday.com/2023/08/11/jaguars-urinals-hydration-test/",
+    "status": 402,
+    "reason": "HTTP 402",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/intake-health"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "axe": 22,
+  "plain-language": 14,
+  "resources": 22,
+  "images": 22,
+  "standards": 10,
+  "link-check": 22,
+  "alfa": 8,
+  "security": 4,
+  "third-party": 5,
+  "lighthouse": 2,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T18:00:26.111Z"
+}
