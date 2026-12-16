@@ -1,0 +1,241 @@
+{
+ "runId": "2026-12-16T04-33-35-487Z-025555",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T04:33:35.957Z",
+ "scanned": [
+  "539b6357d90e7703",
+  "9fd82ac58ccee3a1",
+  "fa8e6460fb47ea8a",
+  "6b0452fdf89436d7",
+  "a9ea541bc506fe68",
+  "e9e5f2688f1e2ef3",
+  "ba7bf136c01d45a6",
+  "d270b8024a982d9b",
+  "2de5ce3432e1ab1f",
+  "fcc05cf42be0babb",
+  "ef7a486e29c8d066",
+  "643c845ee05e9f54",
+  "61afd7aedc2dd35e",
+  "5530db431b68514e",
+  "76728ca13ef42db5",
+  "ec88b976f41430a5",
+  "82a0128ad8d284cc",
+  "615c0b9f92fcae0c",
+  "bdaedc64c810a532",
+  "c9747b05d912f0dd",
+  "110edf5496ae85ae",
+  "ac8b73e86d4fab0e",
+  "6bdb5b61be47cda0",
+  "3f84c9e55c6901d9"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 263,
+  "checked": 263,
+  "brokenCount": 17,
+  "broken": [
+   {
+    "url": "http://dels.nas.edu/Report/Report/18250",
+    "status": 0,
+    "reason": "ECONNREFUSED",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geopaths-pathways-earth-ocean-polar-atmospheric-geospace-sciences/505169/nsf23-540/solicitation"
+    ]
+   },
+   {
+    "url": "http://dels.nas.edu/Report/Preparing-Next-Generation-Earth/18369",
+    "status": 0,
+    "reason": "ECONNREFUSED",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geopaths-pathways-earth-ocean-polar-atmospheric-geospace-sciences/505169/nsf23-540/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.wfm.noaa.gov/pdfs/Strategic_Human_Capital_Management_Plan.pdf",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geopaths-pathways-earth-ocean-polar-atmospheric-geospace-sciences/505169/nsf23-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geopaths-pathways-earth-ocean-polar-atmospheric-geospace-sciences/505169/nsf23-540/solicitation",
+     "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program/nsf20-525/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.americangeosciences.org/sites/default/files/ExitSurvey_2017_Online_041018.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geopaths-pathways-earth-ocean-polar-atmospheric-geospace-sciences/505169/nsf23-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.purdue.edu/research/docs/pdf/2010NSFuser-friendlyhandbookforprojectevaluation.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geopaths-pathways-earth-ocean-polar-atmospheric-geospace-sciences/505169/nsf23-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://carnegieclassifications.acenet.edu/lookup/lookup.php",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geopaths-pathways-earth-ocean-polar-atmospheric-geospace-sciences/505169/nsf23-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_p6Zg9vZET3y3_2flxW6LAw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/office-hours-preparing-your-nsf-sbirsttr-fast-track-proposal/2025-03-27"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_TsJiiOrzSB6fak6bKc6FPg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/frontier-research-earth-sciences-fres-program-webinar-0"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program/nsf20-525/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cps-security-nsfintel-partnership-cyber-physical-systems-security-privacy/505047/nsf14-571/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/quantum/quantum_research_at_nsf.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qis-quantum-information-science"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2020/nsf20525/htts://www.nsf.gov/bfa/dias/policy/outreach.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program/nsf20-525/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2014/nsf14043/nsf14043.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-security-nsfintel-partnership-cyber-physical-systems-security-privacy/505047/nsf14-571/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-security-nsfintel-partnership-cyber-physical-systems-security-privacy/505047/nsf14-571/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cps-security-nsfintel-partnership-cyber-physical-systems-security-privacy/505047/nsf14-571/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubs/2006/nsf06614/nsf06614.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dusel-s4-deep-underground-science-engineering-laboratory/503136/nsf09-500"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2023/nsf23541/nsf23541.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/addressing-systems-challenges-through-engineering-teams"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "resources": 20,
+  "images": 20,
+  "link-check": 20,
+  "plain-language": 10,
+  "standards": 9,
+  "alfa": 10,
+  "third-party": 3,
+  "sustainability": 3,
+  "security": 2,
+  "lighthouse": 5,
+  "public-interest": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 4,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T04:37:35.791Z"
+}
