@@ -1,0 +1,229 @@
+{
+ "runId": "2026-12-16T02-55-10-286Z-aa6aee",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T02:55:12.345Z",
+ "scanned": [
+  "3ae8b776a3fe99b5",
+  "62271bd9b0d05ef2",
+  "3cf9ce94b5811cd5",
+  "8ed73ca5d16139c5",
+  "da65e8c67e64f816",
+  "37620229daddea8c",
+  "acf544f16586105e",
+  "73c5a26350530fe8",
+  "1c339ecf0ea6f8e8",
+  "a0fc798210136641",
+  "d7aeda0dcf435017",
+  "1313742239246c6d",
+  "8136fe2ff3ed89b2",
+  "3c5d195a20cc37ce",
+  "ccd200230289001d",
+  "a52039729ed8df7a",
+  "50d97d7f26598919",
+  "9be42b928408e6e4",
+  "d2a15b51dcf68fb9",
+  "b00aaa2ba85b230b",
+  "34841972eb4cbf8b",
+  "e87ee9e913f8cdc3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 467,
+  "checked": 467,
+  "brokenCount": 16,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsf0137",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf04-516/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf04-516/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf04-516/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf04-516/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf04-516/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf04-516/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf04-516/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf04-516/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/bio/ibn/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/neuroscience/12714/pd04-5500"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf04-516/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/harvard-university-psychologists-seek-unlock",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/inspire-integrated-nsf-support-promoting-interdisciplinary-research/504852/updates/94651"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/unlocking-secrets-childrens-complex-thinking",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/inspire-integrated-nsf-support-promoting-interdisciplinary-research/504852/updates/94651"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/researchers-investigate-remarkable-approach",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/inspire-integrated-nsf-support-promoting-interdisciplinary-research/504852/updates/94651"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/radically-modified-cells-may-stunt-brain-tumor",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/inspire-integrated-nsf-support-promoting-interdisciplinary-research/504852/updates/94651"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/researchers-envision-switching-heart-beat-light",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/inspire-integrated-nsf-support-promoting-interdisciplinary-research/504852/updates/94651"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/hunting-spark-creativity",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/inspire-integrated-nsf-support-promoting-interdisciplinary-research/504852/updates/94651"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 11,
+  "plain-language": 12,
+  "resources": 21,
+  "images": 21,
+  "third-party": 7,
+  "link-check": 21,
+  "sustainability": 3,
+  "standards": 8,
+  "deprecated-html": 3,
+  "tech": 2,
+  "lighthouse": 2,
+  "security": 3
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T02:58:46.656Z"
+}
