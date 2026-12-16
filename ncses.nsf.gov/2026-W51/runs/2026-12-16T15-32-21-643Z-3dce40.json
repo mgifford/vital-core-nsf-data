@@ -1,0 +1,116 @@
+{
+ "runId": "2026-12-16T15-32-21-643Z-3dce40",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T15:32:22.124Z",
+ "scanned": [
+  "5f9253adb5502577",
+  "aebfae7a29d8e557",
+  "b50900284df6a66c",
+  "10bfd9c3c0ed8bba",
+  "63f35ef192cd9ec7",
+  "5ef24c3986673a90",
+  "fa673dd5021ed6ad",
+  "dbc86146e0b5a109",
+  "4d732da6e27c53df",
+  "9b164e3cd2cf70be",
+  "0054f7760ee6a55b",
+  "4855b77d212a4821",
+  "a58ca8cfa82dd9e1",
+  "894cbbd4794391d8",
+  "1ee955a09712e8ce",
+  "0816b4f036024f62",
+  "6564ac102eccb055",
+  "39100f9c2f6e164f",
+  "03f84f54d958ef41",
+  "31cfc6b7026097c9"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2522,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2018/html/gss18-dt-tab002-1.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-11"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/doctoratework/2017/html/sdr2017_dst_42.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-11"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "resources": 20,
+  "images": 20,
+  "public-interest": 2,
+  "third-party": 5,
+  "link-check": 20,
+  "alfa": 9,
+  "standards": 6,
+  "plain-language": 9,
+  "deprecated-html": 4,
+  "tech": 2,
+  "lighthouse": 4,
+  "sustainability": 4,
+  "security": 1
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 13,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T15:37:24.959Z"
+}
