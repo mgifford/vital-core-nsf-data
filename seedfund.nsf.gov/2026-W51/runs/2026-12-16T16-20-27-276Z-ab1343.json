@@ -1,0 +1,121 @@
+{
+ "runId": "2026-12-16T16-20-27-276Z-ab1343",
+ "week": "2026-W51",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T16:20:28.193Z",
+ "scanned": [
+  "2cf3c4959befd870",
+  "9d1062b11ba01fbb",
+  "1981e5a42f234a0b",
+  "9c5d33415d141a88",
+  "2f4cb01e4040a13f",
+  "161ff1caca73a0be",
+  "6b0476c0d0dc86ec",
+  "ee2d0c72d8dbc830",
+  "ae7bde60c769a9b3",
+  "63f7d870dd47bda0",
+  "b6301496243ac12e",
+  "cd73ceb84bc96f23",
+  "012b2aaf0f87860f",
+  "b443d7c691e6a1d7",
+  "86ff29184c5769a3",
+  "5859503de51d24cf",
+  "5b6a65e1543f81e5",
+  "00d0a444547af20a",
+  "2b660c58439c5f36",
+  "3ef7006354d0a407",
+  "19657cb423dfc417",
+  "9dc5120cf29879a9",
+  "2c80490d5e4209f1",
+  "6d3d143b0a0ff0b2",
+  "c52afdb933b4cef5"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 138,
+  "checked": 138,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "http://www.lygos.com/",
+    "status": 402,
+    "reason": "HTTP 402",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=lygos-inc"
+    ]
+   },
+   {
+    "url": "https://www.sam.gov/SAM/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://seedfund.nsf.gov/apply/full-proposal"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 13,
+  "resources": 25,
+  "images": 25,
+  "standards": 11,
+  "link-check": 25,
+  "alfa": 15,
+  "public-interest": 4,
+  "tech": 3,
+  "deprecated-html": 3,
+  "security": 3,
+  "third-party": 7,
+  "lighthouse": 3,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T16:23:54.232Z"
+}
