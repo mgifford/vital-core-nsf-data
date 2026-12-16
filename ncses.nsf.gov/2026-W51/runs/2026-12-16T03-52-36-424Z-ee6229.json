@@ -1,0 +1,112 @@
+{
+ "runId": "2026-12-16T03-52-36-424Z-ee6229",
+ "week": "2026-W51",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T03:52:36.867Z",
+ "scanned": [
+  "b80da5c3bbc6872e",
+  "dc7db7baaa011017",
+  "3fd2a0e8ecb5e4b4",
+  "72a64565fb744c4a",
+  "be26dcdab8a62d4f",
+  "7a9ce672805d1fcc",
+  "afa05d66d12822b2",
+  "700a4f864e42b144",
+  "ff24667a1769587b",
+  "3387c99256364873",
+  "7e4647bb63376727",
+  "36cfc6610d9658c2",
+  "42c9e030c830c5f1",
+  "52e72848133c44e3",
+  "2983b03249c54a7b",
+  "915992cfd69b71d3",
+  "2036aa0ec74b467a",
+  "0f9c25ddf94dbee3",
+  "7241a15cd8b1dc26",
+  "382170d3959810b0",
+  "7b47ac636fe78ac9",
+  "21ca890257be13b3",
+  "aa37cf82f7aacb5a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2481,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf23315/report",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-4",
+     "https://ncses.nsf.gov/pubs/nsb20245/notes"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "alfa": 11,
+  "plain-language": 9,
+  "resources": 23,
+  "images": 23,
+  "standards": 15,
+  "third-party": 7,
+  "link-check": 23,
+  "public-interest": 2,
+  "sustainability": 2,
+  "deprecated-html": 2,
+  "tech": 1,
+  "security": 3,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T03:56:40.971Z"
+}
