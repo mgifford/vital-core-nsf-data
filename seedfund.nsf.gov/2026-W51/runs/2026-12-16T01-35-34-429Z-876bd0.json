@@ -1,0 +1,121 @@
+{
+ "runId": "2026-12-16T01-35-34-429Z-876bd0",
+ "week": "2026-W51",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T01:35:36.760Z",
+ "scanned": [
+  "0316b81adb64e3fd",
+  "74972000bbff3d69",
+  "793379d2b7254c80",
+  "803a495916e4868b",
+  "0f9a115894550c07",
+  "15e94948c08e2182",
+  "77f90900ae8a0a88",
+  "132492c2bdd539b9",
+  "8500a5147a352ce3",
+  "aa0f27016c91c5d4",
+  "76bf1b5518a681c2",
+  "84e00aac85878c65",
+  "bc2813698f6a0dd1",
+  "e4f2b6a6b81b50c0",
+  "17f26dfbf0824691",
+  "b3c24a2fc830124d",
+  "4ffdd8f671caf5f6",
+  "ea1a95a2e088ea14",
+  "4f6ba5ff2cf04e6f",
+  "04795542be6b21c7",
+  "e0296382a385674d",
+  "01847126e3296282",
+  "9a2566b51b1f2fc1",
+  "984ae514f5b743aa",
+  "5613672218c28053"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 111,
+  "checked": 111,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf22053",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/applicants"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/photonic-smart-coatings-unlock-new-efficiencies-in-solar-panels"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 4,
+  "axe": 25,
+  "alfa": 8,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "standards": 14,
+  "lighthouse": 3,
+  "plain-language": 14,
+  "tech": 2,
+  "deprecated-html": 2,
+  "security": 4,
+  "third-party": 4,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T01:38:39.976Z"
+}
