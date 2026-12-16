@@ -1,0 +1,294 @@
+{
+ "runId": "2026-12-16T16-20-56-715Z-8f327b",
+ "week": "2026-W51",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T16:21:00.018Z",
+ "scanned": [
+  "23490807211fb1c1",
+  "31b8281bf6978155",
+  "c416d001f14290a8",
+  "a2879333f233f03b",
+  "ce5d141ab822cf29",
+  "ac4448ceb2ca73cb",
+  "458ff3b7acf6c2cc",
+  "fa86477fbd942a44",
+  "145e1be479fd6004",
+  "817479c3bdc2fad9",
+  "3d2ec7f1ec8289c7",
+  "3e1acfaf40e0c960",
+  "6bb5b5a14989f125",
+  "4308e07dfa2309ba",
+  "d5225b6cd612d6a1",
+  "bae44e029c30feed",
+  "f9b09ee0d66a2aa9",
+  "decc5cdbfc985fb5",
+  "9fa9c0e5a24ff937",
+  "480a179b40203d7e",
+  "33742b9eac9e60a7",
+  "7e71fb57580aff92"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 460,
+  "checked": 460,
+  "brokenCount": 24,
+  "broken": [
+   {
+    "url": "https://go.usa.gov/xRV8Q",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/spectrum-efficiency-energy-efficiency-security-enabling/505311/nsf19-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/spectrum-efficiency-energy-efficiency-security-enabling/505311/nsf19-529/solicitation",
+     "https://www.nsf.gov/funding/opportunities/transitions-transitions-excellence-molecular-cellular-biosciences/505733/nsf20-505/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/spectrum-efficiency-energy-efficiency-security-enabling/505311/nsf19-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/spectrum-efficiency-energy-efficiency-security-enabling/505311/nsf19-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_8eVpSlwXT9yDHgVq9u21wQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/office-hours-hsi-program/2023-01-11"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_Q3-pF0_xSKmGOLLt1ltpoA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/molecular-foundations-biotechnology-new-funding-opportunity"
+    ]
+   },
+   {
+    "url": "http://science360.gov/obj/video/c37d3c55-0f96-4efb-ae5f-73f13cb1f2a1",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://go.usa.gov/dKj",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://bit.ly/taQsQJ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://bit.ly/w16ALZ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://go.usa.gov/pfP",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://bit.ly/rT9kEI",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/mps/dmr/unsolicited_proposals.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "https://arpa-e-foa.energy.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://bit.ly/rIMF0K",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cgi-bin/good-bye?http://www.nih.gov",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/div/index.jsp?div=OISE",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://www.darpa.mil/NewsEvents/Releases/2015/01/07.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "https://community.apan.org/afosr/w/researchareas/7668.low-density-materials.aspx",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "https://community.apan.org/afosr/w/researchareas/7689.aerospace-materials-for-extreme-environments.aspx",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "https://je-s.rcuk.ac.uk/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-mpsdms-epsrc-lead-agency-opportunity-mathematical-sciences/nsf19-082"
+    ]
+   },
+   {
+    "url": "http://nspires.nasaprs.com/external/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf20071",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/transitions-transitions-excellence-molecular-cellular-biosciences/505733/nsf20-505/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/transitions-transitions-excellence-molecular-cellular-biosciences/505733/nsf20-505/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 14,
+  "resources": 21,
+  "images": 21,
+  "link-check": 21,
+  "public-interest": 3,
+  "tech": 3,
+  "plain-language": 12,
+  "standards": 8,
+  "deprecated-html": 2,
+  "third-party": 4,
+  "lighthouse": 2,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T16:25:05.201Z"
+}
