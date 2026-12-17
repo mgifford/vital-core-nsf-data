@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-12-16T06:06:31.553Z",
+ "updatedAt": "2026-12-17T18:02:19.257Z",
  "pages": {
   "https://ncses.nsf.gov/pubs/nsb202333/table/SPBS-45": {
    "pageId": "00abbacd9d4d5dcc",
@@ -40,11 +40,11 @@
   },
   "https://ncses.nsf.gov/pubs/nsf25347": {
    "pageId": "4855b77d212a4821",
-   "lastWeek": "2026-W50",
-   "lastScannedAt": "2026-12-08T14:16:24.250Z",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:34:54.860Z",
    "status": 200,
    "axeViolations": 24,
-   "alfaFailures": 42,
+   "alfaFailures": null,
    "hasIssues": true
   },
   "https://ncses.nsf.gov/pubs/nsb20257/table/SDISC-6": {
@@ -2092,11 +2092,11 @@
   },
   "https://ncses.nsf.gov/surveys/ffrdc-postdocs/2023": {
    "pageId": "5ef24c3986673a90",
-   "lastWeek": "2026-W44",
-   "lastScannedAt": "2026-10-26T10:29:42.176Z",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:33:19.824Z",
    "status": 200,
-   "axeViolations": 23,
-   "alfaFailures": 87,
+   "axeViolations": 26,
+   "alfaFailures": 111,
    "hasIssues": true
   },
   "http://ncses.nsf.gov/pubs/nsb20262/table/STRN-25": {
@@ -6817,10 +6817,10 @@
   },
   "https://ncses.nsf.gov/pubs/nsb20196/student-learning-in-mathematics-and-science": {
    "pageId": "03f84f54d958ef41",
-   "lastWeek": "2026-W50",
-   "lastScannedAt": "2026-12-08T14:15:53.137Z",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:36:41.666Z",
    "status": 200,
-   "axeViolations": 47,
+   "axeViolations": 50,
    "alfaFailures": null,
    "hasIssues": true
   },
@@ -8878,10 +8878,10 @@
   },
   "https://ncses.nsf.gov/pubs/ncses25221": {
    "pageId": "6564ac102eccb055",
-   "lastWeek": "2026-W47",
-   "lastScannedAt": "2026-11-16T18:49:11.984Z",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:36:13.556Z",
    "status": 200,
-   "axeViolations": 34,
+   "axeViolations": 35,
    "alfaFailures": null,
    "hasIssues": true
   },
@@ -9166,10 +9166,10 @@
   },
   "https://ncses.nsf.gov/pubs/nsb20198/immigration-and-the-s-e-workforce": {
    "pageId": "b50900284df6a66c",
-   "lastWeek": "2026-W47",
-   "lastScannedAt": "2026-11-16T17:00:30.868Z",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:33:03.497Z",
    "status": 200,
-   "axeViolations": 41,
+   "axeViolations": 39,
    "alfaFailures": null,
    "hasIssues": true
   },
@@ -12496,11 +12496,11 @@
   },
   "https://ncses.nsf.gov/pubs/nsb20207/interest-information-sources-and-involvement": {
    "pageId": "0816b4f036024f62",
-   "lastWeek": "2026-W47",
-   "lastScannedAt": "2026-11-18T11:35:07.126Z",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:36:08.444Z",
    "status": 200,
-   "axeViolations": 24,
-   "alfaFailures": 157,
+   "axeViolations": 29,
+   "alfaFailures": null,
    "hasIssues": true
   },
   "https://ncses.nsf.gov/pubs/nsb202331": {
@@ -23688,6 +23688,330 @@
    "status": 200,
    "axeViolations": 52,
    "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/browse-library?survey=Annual+Business+Survey+%28ABS%29": {
+   "pageId": "04616309e126d887",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:16:25.169Z",
+   "status": 200,
+   "axeViolations": 24,
+   "alfaFailures": 155,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-A": {
+   "pageId": "0ce68850bf9456d4",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:14:31.458Z",
+   "status": 200,
+   "axeViolations": 23,
+   "alfaFailures": 149,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsf19304/digest/occupation": {
+   "pageId": "10bfd9c3c0ed8bba",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:33:08.616Z",
+   "status": 200,
+   "axeViolations": 18,
+   "alfaFailures": 57,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-16": {
+   "pageId": "18276fd533bbf269",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T16:20:54.408Z",
+   "status": 200,
+   "axeViolations": 20,
+   "alfaFailures": 68,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-7": {
+   "pageId": "1ee955a09712e8ce",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:35:45.652Z",
+   "status": 200,
+   "axeViolations": 22,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-10": {
+   "pageId": "2c60791dd2550830",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:13:07.247Z",
+   "status": 200,
+   "axeViolations": 20,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-16": {
+   "pageId": "31cfc6b7026097c9",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:36:48.128Z",
+   "status": 200,
+   "axeViolations": 20,
+   "alfaFailures": 68,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb202333/figure/PBS-16": {
+   "pageId": "39100f9c2f6e164f",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:36:19.924Z",
+   "status": 200,
+   "axeViolations": 32,
+   "alfaFailures": 65,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20224/figure/INV-3": {
+   "pageId": "4c7d003f35c2acfb",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:16:04.132Z",
+   "status": 200,
+   "axeViolations": 35,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb202331/figure/K12-18": {
+   "pageId": "4d732da6e27c53df",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:34:31.300Z",
+   "status": 200,
+   "axeViolations": 28,
+   "alfaFailures": 77,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsf19301/prior-releases": {
+   "pageId": "52998c3907aa2017",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:14:48.666Z",
+   "status": 200,
+   "axeViolations": 15,
+   "alfaFailures": 46,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/surveys/annual-business-survey/2025": {
+   "pageId": "5f9253adb5502577",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:32:30.853Z",
+   "status": 200,
+   "axeViolations": 23,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsf19301/contact-us": {
+   "pageId": "63f35ef192cd9ec7",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:33:15.870Z",
+   "status": 200,
+   "axeViolations": 13,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20244/figure/PPS-1": {
+   "pageId": "6f1dccfcaecdd883",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:15:00.841Z",
+   "status": 200,
+   "axeViolations": 38,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20206/glossary": {
+   "pageId": "6f6b8fae5c9ae467",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:13:51.525Z",
+   "status": 200,
+   "axeViolations": 21,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-78": {
+   "pageId": "7f9c8dec1eb7a075",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:15:10.891Z",
+   "status": 200,
+   "axeViolations": 22,
+   "alfaFailures": 185,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20211/figure/K12-5": {
+   "pageId": "82a640fa6ed23711",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T16:21:05.846Z",
+   "status": 200,
+   "axeViolations": 40,
+   "alfaFailures": 133,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20224/figure/INV-5": {
+   "pageId": "837b07c518037220",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T16:21:35.641Z",
+   "status": 200,
+   "axeViolations": 32,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20223/table/SHED-12": {
+   "pageId": "894cbbd4794391d8",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:35:39.158Z",
+   "status": 200,
+   "axeViolations": 23,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-A": {
+   "pageId": "929325aa57fbb5a6",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:13:39.044Z",
+   "status": 200,
+   "axeViolations": 24,
+   "alfaFailures": 72,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-12": {
+   "pageId": "9679eafd81f9682e",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:16:33.000Z",
+   "status": 200,
+   "axeViolations": 26,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20214/figure/PBS-7": {
+   "pageId": "9b164e3cd2cf70be",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:34:44.009Z",
+   "status": 200,
+   "axeViolations": 27,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20225/table/RD-16": {
+   "pageId": "a1e74452a0f93556",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:15:35.271Z",
+   "status": 200,
+   "axeViolations": 41,
+   "alfaFailures": 326,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-12": {
+   "pageId": "a42252ab432a34c5",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:13:59.431Z",
+   "status": 200,
+   "axeViolations": 23,
+   "alfaFailures": 433,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-C": {
+   "pageId": "a58ca8cfa82dd9e1",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:35:18.403Z",
+   "status": 200,
+   "axeViolations": 23,
+   "alfaFailures": 138,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-11": {
+   "pageId": "aebfae7a29d8e557",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:32:41.343Z",
+   "status": 200,
+   "axeViolations": 53,
+   "alfaFailures": 331,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsf21308/survey-description": {
+   "pageId": "c353c5ebf685384b",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T16:21:21.428Z",
+   "status": 200,
+   "axeViolations": 30,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-9": {
+   "pageId": "c58a2ac8d7dafb5e",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T16:21:27.048Z",
+   "status": 200,
+   "axeViolations": 22,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-31": {
+   "pageId": "d680641c73d25bb0",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:13:24.490Z",
+   "status": 200,
+   "axeViolations": 39,
+   "alfaFailures": 55,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-11": {
+   "pageId": "d972a2ab426c846d",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:13:16.005Z",
+   "status": 200,
+   "axeViolations": 54,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20212/table/SLBR-3": {
+   "pageId": "daa25b94cf0f6fe4",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T16:21:57.512Z",
+   "status": 200,
+   "axeViolations": 23,
+   "alfaFailures": 204,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/surveys/federal-facilities-research-development/2025": {
+   "pageId": "dbc86146e0b5a109",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:34:05.135Z",
+   "status": 200,
+   "axeViolations": 23,
+   "alfaFailures": 134,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20213/figure/URD-9": {
+   "pageId": "f09f23ab0937ee21",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T16:22:09.460Z",
+   "status": 200,
+   "axeViolations": 48,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20214/data/table/SPBS-44": {
+   "pageId": "fa673dd5021ed6ad",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T15:33:43.686Z",
+   "status": 200,
+   "axeViolations": 22,
+   "alfaFailures": 242,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-12": {
+   "pageId": "fa954eb1dfeec14f",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T14:16:41.417Z",
+   "status": 200,
+   "axeViolations": 41,
+   "alfaFailures": null,
+   "hasIssues": true
+  },
+  "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-3": {
+   "pageId": "fcd52b21e97c5f5d",
+   "lastWeek": "2026-W51",
+   "lastScannedAt": "2026-12-16T16:21:48.837Z",
+   "status": 200,
+   "axeViolations": 20,
+   "alfaFailures": 111,
    "hasIssues": true
   }
  },

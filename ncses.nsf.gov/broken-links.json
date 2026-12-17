@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-12-16T06:06:33.206Z",
+ "updatedAt": "2026-12-17T18:02:20.922Z",
  "links": {
   "http://ncses.nsf.gov/pubs/nsf23300/": {
    "status": 0,
@@ -1560,42 +1560,42 @@
    "status": 0,
    "reason": "ERR_HTTP2_STREAM_ERROR",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20223/table/HED-4",
-    "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-22"
+    "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-31"
    ]
   },
   "https://cbie.ca/international-students-surpass-2022-goal/": {
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20223/table/HED-4",
-    "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-22"
+    "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-31"
    ]
   },
   "http://uis.unesco.org/sites/default/files/documents/education-statistics-faqs-2018-en.pdf": {
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20223/table/HED-4",
-    "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-22"
+    "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-31"
    ]
   },
   "https://ec.europa.eu/eurostat/web/education-and-training/data/database": {
@@ -1671,14 +1671,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W51",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W51"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-8",
-    "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-12"
+    "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-11"
    ]
   },
   "https://ncses.nsf.gov/wmpd": {
@@ -2655,7 +2655,10 @@
     "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-17",
     "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-12",
     "https://ncses.nsf.gov/pubs/nsb20227/data/table/SPPS-17",
-    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-14"
+    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-14",
+    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-10",
+    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-16",
+    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-3"
    ]
   },
   "https://gssdataexplorer.norc.org/variables/3507/vshow": {
@@ -3729,6 +3732,58 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20245/references"
+   ]
+  },
+  "https://msiexchange.nasa.gov/institutions": {
+   "status": 0,
+   "reason": "UND_ERR_CONNECT_TIMEOUT",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-11"
+   ]
+  },
+  "https://msiexchange.nasa.gov/institutions?i=75&qo%5b0%5d=is&qp%5b0%5d=categories__name&qv%5b0%5d=Tribal%20College%20or%20University": {
+   "status": 0,
+   "reason": "UND_ERR_CONNECT_TIMEOUT",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-11"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2018/html/gss18-dt-tab002-1.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-11"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/doctoratework/2017/html/sdr2017_dst_42.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W51",
+   "lastSeen": "2026-W51",
+   "_weeks": [
+    "2026-W51"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-11"
    ]
   }
  }
