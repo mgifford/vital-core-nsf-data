@@ -1,6 +1,6 @@
 {
  "domain": "seedfund.nsf.gov",
- "updatedAt": "2026-12-01T11:15:54.268Z",
+ "updatedAt": "2026-12-18T01:47:02.190Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -717,6 +717,48 @@
    },
    "errors": [
     "lists-warn, "
+   ]
+  },
+  "https://seedfund.nsf.gov/assets/files/awardees/RET_Flyer.pdf": {
+   "checkedAt": "2026-12-18T01:47:02.189Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "8289614b0a57c5f9f0ce98e17485b1ff",
+   "bytes": 550868,
+   "etag": "\"8289614b0a57c5f9f0ce98e17485b1ff\"",
+   "lastModified": "Mon, 24 Oct 2022 20:47:32 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2013-11-26",
+    "title": null,
+    "pages": 2,
+    "words": 194,
+    "images": 4,
+    "category": "Brochure",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=30), headings-none, "
    ]
   }
  }

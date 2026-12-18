@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-17T02:49:55.556Z",
+ "updatedAt": "2026-12-18T01:45:01.367Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -48800,6 +48800,940 @@
    },
    "errors": [
     "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "http://www.nsf.gov/sbe/scisip/bcs_sosp_wkshp_rpt.pdf": {
+   "checkedAt": "2026-12-18T01:44:01.616Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "finalUrl": "https://www.nsf.gov/sbe/scisip/bcs_sosp_wkshp_rpt.pdf",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "http://www.nsf.gov/sbe/scisip/scisip_prospec.pdf": {
+   "checkedAt": "2026-12-18T01:44:03.986Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "finalUrl": "https://www.nsf.gov/sbe/scisip/scisip_prospec.pdf",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "http://www.nsf.gov/sbe/scisip/ses_sosp_wksp_rpt.pdf": {
+   "checkedAt": "2026-12-18T01:44:06.883Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "finalUrl": "https://www.nsf.gov/sbe/scisip/ses_sosp_wksp_rpt.pdf",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "http://www.nsf.gov/sbe/scisip/srs_innov_metrics_wkshp.pdf": {
+   "checkedAt": "2026-12-18T01:44:09.185Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "finalUrl": "https://www.nsf.gov/sbe/scisip/srs_innov_metrics_wkshp.pdf",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/301880/public/S_CCvtt.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.338Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "8203a9303b44fd994ee68de71da125f5",
+   "bytes": 117490,
+   "etag": "W/\"8203a9303b44fd994ee68de71da125f5\"",
+   "lastModified": "Mon, 28 Jul 2025 15:18:30 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-01-21",
+    "title": "file:///C/Users/ehuertas/OneDrive%20-%20National%20Science%20Foundation/Documents/Zoom/2021-01-19%2014.13.21%20Smart%20and%20Connected%20Communities%20(NSF%2021-535)%20Program%20Webinar%201609479319/S",
+    "pages": 32,
+    "words": 10161,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/attachments/301880/public/SCCwebinarfinal.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.338Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "0f97e5a8f13810d3807dc9eff17ce16f",
+   "bytes": 542814,
+   "etag": "W/\"0f97e5a8f13810d3807dc9eff17ce16f\"",
+   "lastModified": "Mon, 28 Jul 2025 15:18:34 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-01-25",
+    "title": "WEBINAR:  2014 Cyber-Physical Systems (CPS) Program",
+    "pages": 29,
+    "words": 2597,
+    "images": 29,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tables-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/JSR-21-10E-Cybersecurity-NSF-Major-Facilities-Executive-Summary.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.339Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "133e28a4f293526658ed9ab00a8c143c",
+   "bytes": 356482,
+   "etag": "W/\"133e28a4f293526658ed9ab00a8c143c\"",
+   "lastModified": "Tue, 25 Mar 2025 17:25:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-11-01",
+    "title": null,
+    "pages": 10,
+    "words": 1793,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/NSF_Game_Maker_Entrant_Toolkit.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.339Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "cf7bff9f0ff473f6fdc6a536acb6e1a5",
+   "bytes": 6898518,
+   "etag": "W/\"cf7bff9f0ff473f6fdc6a536acb6e1a5\"",
+   "lastModified": "Fri, 24 Jan 2025 22:08:39 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-24",
+    "title": "NSF Game Maker Entrant Toolkit",
+    "pages": 23,
+    "words": 4445,
+    "images": 338,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, lists-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/meetings/2023/0420/meeting.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.341Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "00b523253e2cf8dc69a3f5bfb94cec55",
+   "bytes": 153131,
+   "etag": "W/\"00b523253e2cf8dc69a3f5bfb94cec55\"",
+   "lastModified": "Mon, 28 Jul 2025 15:29:11 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-04-12",
+    "title": "Sunshine Meeting Act Notice - National Science Board’s (NSB) Committee on Science and Engineering Policy (SEP) - 4/20/23",
+    "pages": 1,
+    "words": 164,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/meetings/2024/1211/closing.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.341Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "eda0014d39ada3ee36a53efe54be2f76",
+   "bytes": 207906,
+   "etag": "W/\"eda0014d39ada3ee36a53efe54be2f76\"",
+   "lastModified": "Mon, 28 Jul 2025 15:45:04 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-12-04",
+    "title": null,
+    "pages": 1,
+    "words": 255,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": "fail",
+     "taggedForms": "fail",
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, forms-fail, forms-tagging-fail, headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/meetings/2024/1211/meeting.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.341Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "bf86d9c81f45c7fe07ce177efa06ffdd",
+   "bytes": 105283,
+   "etag": "W/\"bf86d9c81f45c7fe07ce177efa06ffdd\"",
+   "lastModified": "Mon, 28 Jul 2025 15:45:03 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-12-04",
+    "title": "Sunshine Meeting Act Notice - National Science Board/National Science Foundation Commission on Merit Review (MRX) Teleconference",
+    "pages": 1,
+    "words": 158,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/gc1/sbiri_jan10.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.342Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "d3e80254fecb67b1456e2c0927619f85",
+   "bytes": 132666,
+   "etag": "W/\"d3e80254fecb67b1456e2c0927619f85\"",
+   "lastModified": "Fri, 13 Dec 2024 15:18:50 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2010-05-19",
+    "title": "Microsoft Word - SBIR Phase I 01-4-10",
+    "pages": 20,
+    "words": 9209,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2008/nsf08515/nsf08515.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.342Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "f1362e15abe81b315d25c4e1547abee5",
+   "bytes": 773088,
+   "etag": "W/\"f1362e15abe81b315d25c4e1547abee5\"",
+   "lastModified": "Sat, 27 Jan 2024 02:24:58 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-09-18",
+    "title": "Assembling the Tree of Life (ATOL) nsf08515",
+    "pages": 12,
+    "words": 6232,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "fail",
+     "headings": null,
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lang, figures missing alt text (count=3), headings-warn, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2010/nsf10507/nsf10507.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.342Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "c0438482823cf2b1b2557a2ed45ef5bc",
+   "bytes": 321349,
+   "etag": "W/\"c0438482823cf2b1b2557a2ed45ef5bc\"",
+   "lastModified": "Sat, 27 Jan 2024 02:21:39 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-09-22",
+    "title": "Fundamental Research Program for Industry/University Cooperative Research Centers (FRP) nsf10507",
+    "pages": 9,
+    "words": 4762,
+    "images": 4,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lists-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2015/nsf15562/nsf15562.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.343Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "ee8b614aaa895370d23b898781c9014c",
+   "bytes": 580022,
+   "etag": "W/\"ee8b614aaa895370d23b898781c9014c\"",
+   "lastModified": "Sat, 27 Jan 2024 02:09:10 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2018-09-21",
+    "title": "Big Data Regional Innovation Hubs (BD Hubs) (nsf15562) | NSF – National Science Foundation",
+    "pages": 11,
+    "words": 8439,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2020/nsf20505/nsf20505.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.343Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "7bcb3af57945588379c2b607902e2aa7",
+   "bytes": 716805,
+   "etag": "W/\"7bcb3af57945588379c2b607902e2aa7\"",
+   "lastModified": "Sat, 27 Jan 2024 02:00:48 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2020-10-08",
+    "title": "Transitions to Excellence in Molecular and Cellular Biosciences Research (Transitions) (nsf20505) | NSF - National Science Foundation",
+    "pages": 10,
+    "words": 6593,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22510/nsf22510.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.343Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "121874bb67cf49bdd745962ffbf148c4",
+   "bytes": 824251,
+   "etag": "W/\"121874bb67cf49bdd745962ffbf148c4\"",
+   "lastModified": "Sat, 27 Jan 2024 01:56:27 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-10-15",
+    "title": "Dark Dimensions of the RNA Regulome (D2R2) (nsf22510) | NSF - National Science Foundation",
+    "pages": 12,
+    "words": 9012,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22524/nsf22524.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.343Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "4e7dd46b1b6ef8555b2e4c8748f4ddb1",
+   "bytes": 815043,
+   "etag": "W/\"4e7dd46b1b6ef8555b2e4c8748f4ddb1\"",
+   "lastModified": "Sat, 27 Jan 2024 01:56:13 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-11-05",
+    "title": "MPS-Ascend External Mentoring (MPS-Ascend EM) (nsf22524) | NSF - National Science Foundation",
+    "pages": 10,
+    "words": 6585,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22556/nsf22556.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.344Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "7d564b1307b9606b0e147a8fc3a69471",
+   "bytes": 803107,
+   "etag": "W/\"7d564b1307b9606b0e147a8fc3a69471\"",
+   "lastModified": "Sat, 27 Jan 2024 01:55:42 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-01-19",
+    "title": "Advancing Informal STEM Learning (AISL) Equity Resource Center (AISL-ERC) (nsf22556) | NSF - National Science Foundation",
+    "pages": 12,
+    "words": 8092,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22557/nsf22557.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.344Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "fc58a0083f511c23a3fece526d5dc60a",
+   "bytes": 882950,
+   "etag": "W/\"fc58a0083f511c23a3fece526d5dc60a\"",
+   "lastModified": "Tue, 21 Jan 2025 22:00:09 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-21",
+    "title": "Semiconductor Synthetic Biology Circuits and Communications for Information Storage (SemiSynBio-III) (nsf22557) | NSF - National Science Foundation",
+    "pages": 11,
+    "words": 8239,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22566/nsf22566.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.344Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "15da7853558f93dc4ca03e20d27855c9",
+   "bytes": 837292,
+   "etag": "W/\"15da7853558f93dc4ca03e20d27855c9\"",
+   "lastModified": "Sat, 27 Jan 2024 01:55:28 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-04-01",
+    "title": "NSF Innovation Corps Hubs Program (I-Corps™ Hubs) (nsf22566) | NSF - National Science Foundation",
+    "pages": 16,
+    "words": 12907,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22637/nsf22637.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.344Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "70bccad03d01ce9dcfc243e802452d86",
+   "bytes": 766405,
+   "etag": "W/\"70bccad03d01ce9dcfc243e802452d86\"",
+   "lastModified": "Sat, 27 Jan 2024 01:54:14 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-01-17",
+    "title": "Mid-scale Research Infrastructure-1 (Mid-scale RI-1) (nsf22637) | NSF - National Science Foundation",
+    "pages": 20,
+    "words": 15855,
+    "images": 6,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "fail",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, headings-none, lists-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23540/nsf23540.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.344Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "6ccd1c9dff6d468c556f194ba90ecf7a",
+   "bytes": 1154482,
+   "etag": "W/\"6ccd1c9dff6d468c556f194ba90ecf7a\"",
+   "lastModified": "Sat, 27 Jan 2024 01:53:27 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-09-08",
+    "title": "Pathways into the Earth, Ocean, Polar and Atmospheric & Geospace Sciences (GEOPAths) (nsf23540) | NSF - National Science Foundation",
+    "pages": 15,
+    "words": 12068,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23551/nsf23551.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.344Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "990a47f0d6aa6668b80694115b4d98e7",
+   "bytes": 965333,
+   "etag": "W/\"990a47f0d6aa6668b80694115b4d98e7\"",
+   "lastModified": "Sat, 27 Jan 2024 01:53:14 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-01-03",
+    "title": "Expanding Capacity in Quantum Information Science and Engineering (ExpandQISE) (nsf23551) | NSF - National Science Foundation",
+    "pages": 15,
+    "words": 10449,
+    "images": 6,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2024/nsf24521/nsf24521.pdf": {
+   "checkedAt": "2026-12-18T01:45:01.345Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "ed9e02918f948fd724a5ffa6a53553b1",
+   "bytes": 856013,
+   "etag": "W/\"ed9e02918f948fd724a5ffa6a53553b1\"",
+   "lastModified": "Thu, 23 Jan 2025 21:41:58 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-23",
+    "title": "National Science Foundation - Future of Semiconductors (FuSe2) (nsf24521) | NSF - U.S. National Science Foundation",
+    "pages": 20,
+    "words": 12683,
+    "images": 14,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "fail",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, headings-skip, lists-warn, tables-fail, annotations-tagging-fail, "
    ]
   }
  }
