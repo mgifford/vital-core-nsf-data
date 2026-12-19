@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-18T01:45:01.367Z",
+ "updatedAt": "2026-12-19T01:41:27.785Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -49734,6 +49734,727 @@
    },
    "errors": [
     "tagged-content-fail, headings-skip, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://www.nsf.gov/ehr/Pubs/AC_ReEnvisioning_Report_Sept_2014_01.pdf": {
+   "checkedAt": "2026-12-19T01:39:58.040Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/geo/ear/2010EAR_data_policy_9_28_10.pdf": {
+   "checkedAt": "2026-12-19T01:39:59.559Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oia/activities/ceose/reports/2006_Biennial_Report_Print.pdf": {
+   "checkedAt": "2026-12-19T01:40:33.453Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oia/activities/ceose/reports/CEOSE_ReportToCongress_RP_FVmp_508.pdf": {
+   "checkedAt": "2026-12-19T01:40:35.812Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/pubs/2022/nsf22603/nsf22603.pdf": {
+   "checkedAt": "2026-12-19T01:40:37.314Z",
+   "week": "2026-W51",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/pubs/policydocs/pappg22_1/nsf22_1.pdf": {
+   "checkedAt": "2026-12-19T01:40:38.816Z",
+   "week": "2026-W51",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/sbe/scisip/Challenges_and_Opportunities_Business_School_Research_Grants.pdf": {
+   "checkedAt": "2026-12-19T01:40:56.858Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/sbe/scisip/SoBP_Symposium_report_final.pdf": {
+   "checkedAt": "2026-12-19T01:40:59.329Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/sbe/scisip/University_entrepreneurship_programs.pdf": {
+   "checkedAt": "2026-12-19T01:41:01.469Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/sbe/scisip/Using_Narrative_and_Data_workshop_summary.pdf": {
+   "checkedAt": "2026-12-19T01:41:03.671Z",
+   "week": "2026-W51",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/attachments/306630/public/ASCENT-webinar-FY23-NSF23-541_For-Posting.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.765Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "f737dc57089c11ec15c06c571319b04b",
+   "bytes": 1022395,
+   "etag": "W/\"f737dc57089c11ec15c06c571319b04b\"",
+   "lastModified": "Mon, 28 Jul 2025 15:28:23 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/attachments/306630/public/ASCENT-webinar-FY23-NSF23-541_For-Posting.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-02-09",
+    "title": "NSF 21-521 ASCENT Webinar  Division of Electrical, Communications and Cyber Systems (ECCS)",
+    "pages": 24,
+    "words": 1901,
+    "images": 78,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": null,
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, figures missing alt text (count=1), lists-warn, annotations-tagging-fail, "
+   ]
+  },
+  "https://www.nsf.gov/bfa/lfo/docs/Exhibit%201%20-%20Major%20Facilities%20Guide%20May%202019_Final%20Draft.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.766Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "7a2dcdbbd9d21a085f44215875fe336c",
+   "bytes": 58809,
+   "etag": "\"1797629878-gzip\"",
+   "lastModified": "Fri, 18 Dec 2026 21:37:58 GMT",
+   "finalUrl": "https://www.nsf.gov/policies/document/research-infrastructure-guide-rig-december-2021/nsf21-107",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
+   ]
+  },
+  "https://www.nsf.gov/mps/broadening_participation/MPS-Ascend_Webinar_Sept_2023.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.766Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "e14b61fc0f7642f734d6c2d746121cba",
+   "bytes": 405061,
+   "etag": "W/\"e14b61fc0f7642f734d6c2d746121cba\"",
+   "lastModified": "Mon, 06 Jan 2025 22:37:47 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/files/MPS-Ascend-Webinar-Sept-2023-r.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-06",
+    "title": "MPS ASCEND Webinar Sept 2023",
+    "pages": 11,
+    "words": 1029,
+    "images": 12,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/meetings/2023/0509/closing.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.766Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "fbdc8c88e782647be97227a1e293951f",
+   "bytes": 253108,
+   "etag": "W/\"fbdc8c88e782647be97227a1e293951f\"",
+   "lastModified": "Mon, 28 Jul 2025 15:34:48 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-05-02",
+    "title": null,
+    "pages": 2,
+    "words": 587,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": "fail",
+     "taggedForms": "fail",
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, forms-fail, forms-tagging-fail, headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/meetings/2023/0509/meeting.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.766Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "da3a934225a3be3b5e193b8b185c3917",
+   "bytes": 168852,
+   "etag": "W/\"da3a934225a3be3b5e193b8b185c3917\"",
+   "lastModified": "Mon, 28 Jul 2025 15:34:47 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-05-02",
+    "title": "Sunshine Meeting Act Notice - National Science Board (NSB) and the NSB Committee on Strategy (CS)",
+    "pages": 4,
+    "words": 868,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22583/nsf22583.pdf?VersionId=hcRqNuHMqCe6.MkIpKp48nT.3c5rOKBU": {
+   "checkedAt": "2026-12-19T01:41:27.766Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "6a3c7f53b6a1591362e904288aa892a9",
+   "bytes": 906046,
+   "etag": "W/\"6a3c7f53b6a1591362e904288aa892a9\"",
+   "lastModified": "Fri, 31 Jan 2025 01:00:58 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-31",
+    "title": "NSF Convergence Accelerator Phases 1 and 2 for the 2022 Cohort - Tracks H, I, J (nsf22583) | NSF - National Science Foundation",
+    "pages": 24,
+    "words": 21346,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/34a_fy2020.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.767Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "93102d8fc7af51ee63c6e31a85ad598a",
+   "bytes": 187427,
+   "etag": "W/\"93102d8fc7af51ee63c6e31a85ad598a\"",
+   "lastModified": "Fri, 25 Aug 2023 13:36:51 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 Budget",
+    "pages": 4,
+    "words": 1662,
+    "images": 1,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=1), "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/34b_fy2020.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.767Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "7f601e69c18f217b4311d21bb74a8f86",
+   "bytes": 49155,
+   "etag": "W/\"7f601e69c18f217b4311d21bb74a8f86\"",
+   "lastModified": "Fri, 25 Aug 2023 13:36:51 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 Budget",
+    "pages": 4,
+    "words": 1886,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/34c_fy2020.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.767Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "0b2f350f30bd8f3da13dcd2f5fa70487",
+   "bytes": 294142,
+   "etag": "W/\"0b2f350f30bd8f3da13dcd2f5fa70487\"",
+   "lastModified": "Fri, 25 Aug 2023 13:36:51 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 Budget",
+    "pages": 6,
+    "words": 2733,
+    "images": 4,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=3), "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/34d_fy2020.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.767Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "ce3e44a5aa55bdbbb896d5ecd238a0a6",
+   "bytes": 66561,
+   "etag": "W/\"ce3e44a5aa55bdbbb896d5ecd238a0a6\"",
+   "lastModified": "Fri, 25 Aug 2023 13:36:52 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 Budget",
+    "pages": 6,
+    "words": 2965,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/34e_fy2020.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.767Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "708c5c1d2d959f9f327cf35599ea0158",
+   "bytes": 167976,
+   "etag": "W/\"708c5c1d2d959f9f327cf35599ea0158\"",
+   "lastModified": "Fri, 25 Aug 2023 13:36:52 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 Budget",
+    "pages": 6,
+    "words": 2631,
+    "images": 2,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=2), "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/34f_fy2020.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.767Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "1324f6ea8b6dab289ce5082b6c665a54",
+   "bytes": 458365,
+   "etag": "W/\"1324f6ea8b6dab289ce5082b6c665a54\"",
+   "lastModified": "Fri, 25 Aug 2023 13:36:52 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 Budget",
+    "pages": 6,
+    "words": 2179,
+    "images": 1,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=1), "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/35_fy2020.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.767Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "2412d26ea70dcd9ae8f24b97969fa8b5",
+   "bytes": 550439,
+   "etag": "W/\"2412d26ea70dcd9ae8f24b97969fa8b5\"",
+   "lastModified": "Fri, 25 Aug 2023 13:36:52 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 OMB Submission",
+    "pages": 10,
+    "words": 2988,
+    "images": 1,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=1), "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/36_fy2020.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.767Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "1e0c7afaea3851ea01e882838a603cf4",
+   "bytes": 63494,
+   "etag": "W/\"1e0c7afaea3851ea01e882838a603cf4\"",
+   "lastModified": "Fri, 25 Aug 2023 13:36:52 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 OMB Budget Submission",
+    "pages": 8,
+    "words": 2994,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "fail",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-skip, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/37_fy2020.pdf": {
+   "checkedAt": "2026-12-19T01:41:27.767Z",
+   "week": "2026-W51",
+   "httpStatus": 200,
+   "md5": "98bae5f7bba930133e55ab918f9ee6e6",
+   "bytes": 96507,
+   "etag": "W/\"98bae5f7bba930133e55ab918f9ee6e6\"",
+   "lastModified": "Fri, 25 Aug 2023 13:36:52 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 OMB Budget Submission",
+    "pages": 12,
+    "words": 4657,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, "
    ]
   }
  }
