@@ -1,0 +1,141 @@
+{
+ "runId": "2026-12-21T13-34-43-783Z-89ef3c",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T13:34:44.671Z",
+ "scanned": [
+  "9baab5dd52f3cc8a",
+  "7a076ae4b4d3f943",
+  "3aeeac50d55e1728",
+  "d06dd520906793fb",
+  "94c9384c3a5444e8",
+  "5a4eb5e9feb46991",
+  "36db20d2aad2cb66",
+  "971501870d6c9ae0",
+  "fa73e7add0ec499c",
+  "036e462b662eef82",
+  "bfb213dc843f7785",
+  "8025a17a75046587",
+  "ad35eb98d76a57d1",
+  "ab11771d0f02245f",
+  "d9e18402e963069a",
+  "7132e83347936369",
+  "073a04e91ef478e4",
+  "b0f9877d6d00a949",
+  "371dffd73ba0cb4d",
+  "9fc78310abd72c3a",
+  "185a4121c2925f2f",
+  "3edbb4fb828a4f9f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2813,
+  "checked": 500,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2023/03/ap_6_research_fy2024.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf24322/figure/1"
+    ]
+   },
+   {
+    "url": "https://extsharepoint.nsf.gov/sites/ncses/sei/_layouts/15/WopiFrame.aspx?sourcedoc=%7b7470A892-1954-4C81-87B8-032077D8A120%7d&file=Figure_LBR-7.xlsx&action=default",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-7"
+    ]
+   },
+   {
+    "url": "https://extsharepoint.nsf.gov/sites/ncses/sei/_layouts/15/WopiFrame.aspx?sourcedoc=%7b2AC88D1C-052C-4253-8E23-3448BE7E3FA9%7d&file=Table_LBR-2.xlsx&action=default",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-7"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/surveys/federal-funds-research-development/2024-2025",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://ncses.nsf.gov/pow?redirect=%2Fsearch%3Faois%3DResearch%2Band%2BDevelopment%2BFunding%2Band%2BPerformance%26query%3D%26topics%3DR%2526D%2BCost%2BType"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20262/production-patterns-of-knowledge-and-technology-intensive-industries",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20262/executive-summary"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "resources": 22,
+  "images": 22,
+  "standards": 10,
+  "link-check": 22,
+  "third-party": 6,
+  "plain-language": 14,
+  "public-interest": 2,
+  "sustainability": 2,
+  "alfa": 9,
+  "deprecated-html": 1,
+  "tech": 3,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 8,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T13:39:49.984Z"
+}
