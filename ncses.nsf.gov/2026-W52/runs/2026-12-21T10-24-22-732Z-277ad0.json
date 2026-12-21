@@ -1,0 +1,184 @@
+{
+ "runId": "2026-12-21T10-24-22-732Z-277ad0",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T10:24:23.600Z",
+ "scanned": [
+  "593969cfbc0543a0",
+  "b50900284df6a66c",
+  "8c0ff2b4d11b64ce",
+  "41e8792d36027c2f",
+  "14c594226172f51b",
+  "e2dccef3c40ea16f",
+  "8ee6fb3813cabc80",
+  "911e735bcdd75a48",
+  "b54676f0f0641b8c",
+  "586a4e89d1a7d3e2",
+  "09089a601f622afa",
+  "3a4c534b76f491d3",
+  "6564ac102eccb055",
+  "c90d2d14c688ebcb",
+  "c2effd175f616bcb",
+  "bf58a94554ba9e96",
+  "368ecab0be99cf6d",
+  "12431d42b8ec5212",
+  "4beb93d0b3b4b21c",
+  "9c5228ab7a39d593",
+  "c9c40b77818133e1",
+  "e1fa912947120b6e",
+  "2765386c43f22e47",
+  "03f84f54d958ef41",
+  "b130d9753580220d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3057,
+  "checked": 500,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://ncsesdata.nsf.gov/indicators/states",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/doctorate-recipients/2023",
+     "https://ncses.nsf.gov/archived?url=https%3A%2F%2Fwww.nsf.gov%2Fstatistics%2Fquestionnaires.cfm",
+     "https://ncses.nsf.gov/pubs/ncses25221",
+     "https://ncses.nsf.gov/pubs/nsf21314/table/34",
+     "https://ncses.nsf.gov/surveys/earned-doctorates/2024",
+     "https://ncses.nsf.gov/surveys/business-enterprise-research-development/2023",
+     "https://ncses.nsf.gov/surveys/state-government-research-development/2023"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf23315/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/doctorate-recipients/2023",
+     "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-32",
+     "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-4"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/indicators/states",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/immigration-and-the-s-e-workforce",
+     "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-32",
+     "https://ncses.nsf.gov/pubs/nsb20204/table/8-1",
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/lbr-18",
+     "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-15",
+     "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-4",
+     "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-4",
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables",
+     "https://ncses.nsf.gov/pubs/nsb20261/notes",
+     "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-1",
+     "https://ncses.nsf.gov/pubs/nsb20205",
+     "https://ncses.nsf.gov/pubs/nsb20246/data/table/SRD-2",
+     "https://ncses.nsf.gov/pubs/nsb20203/recent-trends-in-u-s-r-d-performance",
+     "https://ncses.nsf.gov/pubs/nsb202333/references",
+     "https://ncses.nsf.gov/pubs/nsb20196/student-learning-in-mathematics-and-science",
+     "https://ncses.nsf.gov/pubs/nsb20203/technical-appendix"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nsb/publications/2019/nsb201923.pdf",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/immigration-and-the-s-e-workforce",
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/lbr-18",
+     "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-4"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nsb",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/immigration-and-the-s-e-workforce",
+     "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-32",
+     "https://ncses.nsf.gov/pubs/nsb20204/table/8-1",
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/lbr-18",
+     "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-15",
+     "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-4",
+     "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-4",
+     "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables",
+     "https://ncses.nsf.gov/pubs/nsb20261/notes",
+     "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-1",
+     "https://ncses.nsf.gov/pubs/nsb20205",
+     "https://ncses.nsf.gov/pubs/nsb20246/data/table/SRD-2",
+     "https://ncses.nsf.gov/pubs/nsb20203/recent-trends-in-u-s-r-d-performance",
+     "https://ncses.nsf.gov/pubs/nsb202333/references",
+     "https://ncses.nsf.gov/pubs/nsb20196/student-learning-in-mathematics-and-science",
+     "https://ncses.nsf.gov/pubs/nsb20203/technical-appendix"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "standards": 14,
+  "link-check": 24,
+  "alfa": 17,
+  "plain-language": 15,
+  "lighthouse": 6,
+  "deprecated-html": 5,
+  "public-interest": 3,
+  "security": 1,
+  "third-party": 2,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 10,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T10:31:56.671Z"
+}
