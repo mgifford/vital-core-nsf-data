@@ -1,0 +1,140 @@
+{
+ "runId": "2026-12-21T12-09-11-151Z-82e408",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T12:09:11.852Z",
+ "scanned": [
+  "bc3a823d65958e74",
+  "a373e0a25efa9ac7",
+  "bc02dc4768bc32bc",
+  "2a11891bf0d85703",
+  "5419e0d4cfed173c",
+  "ed973e77541479f9",
+  "78a50452e0a56fe7",
+  "0a3c1198bdebef4f",
+  "655af67c18315d37",
+  "4e870677a5640072",
+  "a9cad9dd0c00d8f3",
+  "06354e7f40fa6c45",
+  "1ad9f651524aa8b6",
+  "1325636c823879a0",
+  "1d0ed47707c70015",
+  "3a34e181adfa8d6d",
+  "527b10dc977bcc30",
+  "8082735956992959",
+  "b9ab826ca8244349",
+  "74d0adf43380d705",
+  "c464e7714807bc67",
+  "d25b5f7cbebfe65f",
+  "45a6c1432ead404d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3671,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://ncses.nsf.gov/indicators/states",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/table/INV-A",
+     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-73",
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-3",
+     "https://ncses.nsf.gov/pubs/nsb20211/table/K12-1",
+     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-36",
+     "https://ncses.nsf.gov/pubs/nsb20204/innovation-indicators-united-states-and-other-major-economies",
+     "https://ncses.nsf.gov/pubs/nsb20257",
+     "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-13",
+     "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-7",
+     "https://ncses.nsf.gov/pubs/nsb20206/supplemental-tables",
+     "https://ncses.nsf.gov/pubs/nsb20262",
+     "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-27",
+     "https://ncses.nsf.gov/pubs/nsb20202/academic-r-d-in-the-united-states",
+     "https://ncses.nsf.gov/pubs/nsb20247/table/KTI-2",
+     "https://ncses.nsf.gov/pubs/nsb20214/data/table/SPBS-9",
+     "https://ncses.nsf.gov/pubs/nsb20226/data/table/SKTI-2",
+     "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-24",
+     "https://ncses.nsf.gov/pubs/nsb20211/figure/K12-17"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/sbirsearch/award/all",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-73",
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-3",
+     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-36",
+     "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-13",
+     "https://ncses.nsf.gov/pubs/nsb20262"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "resources": 21,
+  "images": 21,
+  "link-check": 21,
+  "plain-language": 6,
+  "standards": 7,
+  "tech": 3,
+  "third-party": 6,
+  "sustainability": 3,
+  "alfa": 11,
+  "public-interest": 5,
+  "lighthouse": 2,
+  "deprecated-html": 1,
+  "security": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 9,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T12:15:43.098Z"
+}
