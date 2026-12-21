@@ -1,0 +1,117 @@
+{
+ "runId": "2026-12-21T16-48-43-031Z-5002ee",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T16:48:43.363Z",
+ "scanned": [
+  "5e9bac04aaf1e6ae",
+  "25c30bca49004cbd",
+  "3a9443ed3b55fa18",
+  "0a52cbb62932b0ad",
+  "1c0cfdaf730951e6",
+  "34d87e109c2a583c",
+  "fedfe3c6ee548fbd",
+  "fe187ec689e99010",
+  "c3cd743fdd0a01fb",
+  "bcccf995b4cb2f50",
+  "1a03f3861459fe8f",
+  "7682dfd264e79598",
+  "1a370f67dc38ee98",
+  "e1d609426ed5c8c3",
+  "97887fdc9213283b",
+  "5d055eeb7f12cdd9",
+  "ef011be33bbdb0df",
+  "db460dcd19a10fa2",
+  "3076379c2f3fad6b",
+  "9d636c49a98441b7",
+  "91dab5d1b0d18837"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2186,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.investopedia.com/terms/1/501c3-organizations.asp",
+    "status": 402,
+    "reason": "HTTP 402",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/federal-funds-research-development/2024-2025"
+    ]
+   },
+   {
+    "url": "https://www.src.isr.umich.edu/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-3"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "resources": 21,
+  "images": 21,
+  "public-interest": 2,
+  "third-party": 8,
+  "link-check": 21,
+  "plain-language": 14,
+  "standards": 14,
+  "security": 2,
+  "alfa": 11,
+  "tech": 1,
+  "lighthouse": 4,
+  "sustainability": 1,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 10,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T16:52:49.141Z"
+}
