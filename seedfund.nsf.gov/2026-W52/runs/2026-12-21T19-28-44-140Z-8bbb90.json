@@ -1,0 +1,145 @@
+{
+ "runId": "2026-12-21T19-28-44-140Z-8bbb90",
+ "week": "2026-W52",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T19:28:44.586Z",
+ "scanned": [
+  "63484d4c63eea06b",
+  "2885181a4600863e",
+  "9595064e62ffe149",
+  "0f6bad653899e38e",
+  "27d81d744853bc63",
+  "c5b4764853216100",
+  "dc04a80f9874869c",
+  "11b83b3337b2d25f",
+  "2909c75b350c9846",
+  "c38db61459292a97",
+  "ee2d0c72d8dbc830",
+  "76cf397f588580a6",
+  "68aaa414f02345c8",
+  "f7bacefb68d6c59c",
+  "a656769f9cc8f72f",
+  "8934bf1f667b4f76",
+  "4c121bafda388f40",
+  "5d31ef9b20adf3f7",
+  "7e6b9cd0cc2139f1",
+  "2615d68b2a1cc5ec",
+  "303913559ec96458",
+  "c53a05f9fede1214",
+  "1d4bb1f2210d9752",
+  "38e7b759357ca70f",
+  "0e9983bce1edcb34"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 249,
+  "checked": 249,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://pages.18f.gov/brand/color-palette/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/colors"
+    ]
+   },
+   {
+    "url": "https://github.com/18F/18f.gsa.gov/blob/master/_sass/_libs/wds/stylesheets/core/_variables.scss",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/colors"
+    ]
+   },
+   {
+    "url": "http://betahatch.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase"
+    ]
+   },
+   {
+    "url": "https://captionhealth.com/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase"
+    ]
+   },
+   {
+    "url": "http://www.imagenenergy.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=imagen-energy-llc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "plain-language": 13,
+  "deprecated-html": 3,
+  "resources": 24,
+  "images": 24,
+  "security": 2,
+  "link-check": 24,
+  "alfa": 15,
+  "standards": 11,
+  "sustainability": 3,
+  "third-party": 4,
+  "public-interest": 1,
+  "lighthouse": 2,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T19:31:41.167Z"
+}
