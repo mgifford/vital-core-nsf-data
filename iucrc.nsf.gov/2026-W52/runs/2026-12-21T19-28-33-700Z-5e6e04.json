@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-21T19-28-33-700Z-5e6e04",
+ "week": "2026-W52",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T19:28:34.325Z",
+ "scanned": [
+  "ed854310377f66f4",
+  "cca2f520c8377229",
+  "89a60b496be41404",
+  "1de555a04b0a8378",
+  "9abd8d598ecf78ab",
+  "7f03914e5c868060",
+  "420e3a390cda9835",
+  "92aabf4e9fbe1ad5",
+  "1bb13e7e8794ec0e",
+  "3ce256bbb85ff714",
+  "f46db172fb9bdf9b",
+  "3ce1d8da3b2f7243",
+  "b316c4fe06fe4692",
+  "4ee7f78f50c84454",
+  "af7132aeafa60245",
+  "f481df78f0fca5d0",
+  "a0d39f043cb71f24",
+  "1290634836381462",
+  "609ac19d67117aa5",
+  "d7b1500ed1920743",
+  "72f70afcec7651cc",
+  "91607c5617604add",
+  "132bd42e74987681",
+  "aec13f12aba374a4",
+  "e660082b7b357ab8"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 242,
+  "checked": 242,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://www.lanl.gov/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-non-ferrous-structural-alloy"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/sites/default/files/2020-04/annual-costs.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation/annual-costs-archive"
+    ]
+   },
+   {
+    "url": "https://usdairy.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-research-in-drying"
+    ]
+   },
+   {
+    "url": "http://www.clarkson.edu/citer",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-identification-technology-research"
+    ]
+   },
+   {
+    "url": "https://devel.private.id/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-identification-technology-research"
+    ]
+   },
+   {
+    "url": "http://fiwin.ece.gatech.edu/Index.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/fiber-wireless-integration-and-networking-for-heterogeneous-mobile-data-communications"
+    ]
+   },
+   {
+    "url": "http://www.chotnsf.org/",
+    "status": 520,
+    "reason": "HTTP 520",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-health-organization-and-transformation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "standards": 8,
+  "link-check": 24,
+  "alfa": 9,
+  "plain-language": 13,
+  "security": 5,
+  "third-party": 7,
+  "tech": 3,
+  "public-interest": 3,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T19:31:15.486Z"
+}
