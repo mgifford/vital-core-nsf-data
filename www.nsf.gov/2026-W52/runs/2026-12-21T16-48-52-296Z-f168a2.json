@@ -1,0 +1,289 @@
+{
+ "runId": "2026-12-21T16-48-52-296Z-f168a2",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T16:48:52.791Z",
+ "scanned": [
+  "bd1034b49eba4dde",
+  "69b7c3e4c9cc51c4",
+  "c6bce790e33ecb8d",
+  "b21c1765334873d9",
+  "e8a678495960b409",
+  "dc399371a1f93be8",
+  "8003ab2872877277",
+  "cc48954c7c3ab848",
+  "53140ef6a6d1b8d2",
+  "10186e55f9778cee",
+  "5a0a4ef70710f2a6",
+  "926fc1e73bb86380",
+  "5c5176595533874f",
+  "42d02f4f1217bea4",
+  "5d6c93669fa31b31",
+  "ef140532e0068af8",
+  "2c9605e54b41380e",
+  "ed0d3ab6bb3dc8ba",
+  "f10a8d468182072b",
+  "bf795698e8add621"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 316,
+  "checked": 316,
+  "brokenCount": 23,
+  "broken": [
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cyberinfrastructure-training-education-advancement-mentoring/12782/nsf05-560/solicitation",
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cyberinfrastructure-training-education-advancement-mentoring/12782/nsf05-560/solicitation",
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cyberinfrastructure-training-education-advancement-mentoring/12782/nsf05-560/solicitation",
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cyberinfrastructure-training-education-advancement-mentoring/12782/nsf05-560/solicitation",
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cyberinfrastructure-training-education-advancement-mentoring/12782/nsf05-560/solicitation",
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cyberinfrastructure-training-education-advancement-mentoring/12782/nsf05-560/solicitation",
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_56OlrHxHT0CBLZxMvqVpFA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/information-intelligent-systems-iis-office-hours-19"
+    ]
+   },
+   {
+    "url": "http://books.nap.edu/html/howpeople1",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/books/0309072778/html/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.greaterexpectations.org/",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/books/0309082919/html/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.cise.nsf.gov/sci/reports/atkins.pdf",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cyberinfrastructure-training-education-advancement-mentoring/12782/nsf05-560/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/books/0309089298/html/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_GDUveT2ZTBG4c-tNxaODoA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/pathways-enable-open-source-ecosystems-pose-webinar"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf22062",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/pathways-enable-open-source-ecosystems-pose-webinar"
+    ]
+   },
+   {
+    "url": "http://www.ict-fireworks.eu/events/fire-events/4th-fire-geni-workshop.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geni-global-environment-networking-innovations/501055/pd07-023f"
+    ]
+   },
+   {
+    "url": "http://www.ict-fireworks.eu/events/fire-events/geni-fire-workshop.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geni-global-environment-networking-innovations/501055/pd07-023f"
+    ]
+   },
+   {
+    "url": "http://us-ignite.org/what-is-us-ignite/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geni-global-environment-networking-innovations/501055/pd07-023f"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/cns/geni/EAGER/index.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geni-global-environment-networking-innovations/501055/pd07-023f"
+    ]
+   },
+   {
+    "url": "http://www.pkal.org/documents/ReportonReports.pdf",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/tues-transforming-undergraduate-education-science-technology/5741/nsf05-559/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.onelab.eu/index.php/media-centre/news/302-1st-fire-geni-workshop.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/geni-global-environment-networking-innovations/501055/pd07-023f"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_51zdPpMHR0SO7aQd5n_TEg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/webinars-introduction-breaking-low-ideas-lab/2024-03-08"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_Xvb3i75BSk2EhADwIOVYEw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/webinars-introduction-breaking-low-ideas-lab/2024-03-08"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 3,
+  "axe": 19,
+  "alfa": 14,
+  "plain-language": 6,
+  "resources": 19,
+  "images": 19,
+  "standards": 9,
+  "link-check": 19,
+  "public-interest": 3,
+  "lighthouse": 4,
+  "tech": 2,
+  "third-party": 7,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 19,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T16:52:06.828Z"
+}
