@@ -1,0 +1,138 @@
+{
+ "runId": "2026-12-21T18-07-07-972Z-4bfef0",
+ "week": "2026-W52",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T18:07:09.870Z",
+ "scanned": [
+  "5917512e020abbec",
+  "8da37a7b0875a26e",
+  "3ad78267446e8799",
+  "b78d21630edb2acc",
+  "ba7a25a80f4487a4",
+  "cec83c2b7bcc3db1",
+  "a8c2bba5974cfa78",
+  "bee365b4398b4981",
+  "133b1c33eaf2c712",
+  "bf72588c17844bc9",
+  "38468354b72e05af",
+  "675bd0f705d85ad8",
+  "002fef63abed1048",
+  "ec5a166cec524733",
+  "530f658744e31525",
+  "4b178a1251662af9",
+  "25e1eab0b5fe277b",
+  "fd3793de8ca957a1",
+  "aae5682a223b2c9a",
+  "5c20e8c690445650",
+  "af0a446423d7aaa7",
+  "c4c0f4f61b09a8b5",
+  "ecbf06e1359c4235",
+  "3e51345c637ceb65",
+  "33ddf92e53c69627"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 260,
+  "checked": 260,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.amd.com/en.html",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-intelligent-distributed-embedded-applications-and-systems-ideas"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-research-in-systems-and-storage-crss",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers?foc=&prifoc=0&sta=&uni="
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-soil-technologies-soiltech",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers?foc=&prifoc=0&sta=&uni=",
+     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/2"
+    ]
+   },
+   {
+    "url": "https://www.fau.edu/engineering/eecs/research/cake/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-knowledge-enablement"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 3,
+  "axe": 22,
+  "plain-language": 13,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "lighthouse": 3,
+  "alfa": 12,
+  "deprecated-html": 1,
+  "standards": 8,
+  "public-interest": 3,
+  "tech": 2,
+  "security": 2,
+  "third-party": 6
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T18:10:28.782Z"
+}
