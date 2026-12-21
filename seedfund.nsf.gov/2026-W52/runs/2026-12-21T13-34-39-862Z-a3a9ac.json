@@ -1,0 +1,129 @@
+{
+ "runId": "2026-12-21T13-34-39-862Z-a3a9ac",
+ "week": "2026-W52",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T13:34:40.517Z",
+ "scanned": [
+  "77acf5e798e8aa1f",
+  "3d0ccfe37afa0281",
+  "96dd42a022a526ed",
+  "77588d37b08f7cc1",
+  "8a6d5825a8889497",
+  "dee8d801dc16dac5",
+  "3bf9949228a9e71e",
+  "5317d9055fff29ea",
+  "25a5c3437b9cc05b",
+  "0644cab8727bde89",
+  "c49623d06c81dd6e",
+  "ad9d4bbb6aff097a",
+  "e17b3906a348bf2b",
+  "d17c7a7c0ae5bd7f",
+  "a9a956f473725e49",
+  "eecac24ab7b78684",
+  "70b9a1d8c1c5c216",
+  "a6a00abbd620d326",
+  "2f762a437ea2a394",
+  "dda28b6df4a82bd9",
+  "0eba893ab3226161",
+  "daaa3a151c317116",
+  "c3b234a25296b91d",
+  "96c056da43189648",
+  "e2c79eabbe6d02b6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 103,
+  "checked": 103,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://jaguarswire.usatoday.com/2023/08/11/jaguars-urinals-hydration-test/",
+    "status": 402,
+    "reason": "HTTP 402",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/intake-health"
+    ]
+   },
+   {
+    "url": "https://clearflame.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/clearflame"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/recycling-waste-coal-ash-promises-more-sustainable-concrete-materials"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 13,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "deprecated-html": 3,
+  "standards": 12,
+  "tech": 3,
+  "third-party": 7,
+  "sustainability": 2,
+  "plain-language": 10,
+  "lighthouse": 2,
+  "public-interest": 1,
+  "security": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T13:37:33.268Z"
+}
