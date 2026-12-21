@@ -1,0 +1,393 @@
+{
+ "runId": "2026-12-21T13-34-43-574Z-3af6aa",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T13:34:44.031Z",
+ "scanned": [
+  "490ba7e6bd7ea70a",
+  "511b68bc9c39e7f2",
+  "161f16607e589f30",
+  "67939c25bd83f7fa",
+  "c5d0ef99a349e53b",
+  "1424fcda83f41984",
+  "b4a7e571ee36f21e",
+  "12326996a85f4673",
+  "a51d3b24fb34ae6e",
+  "7028b54d4e0dc8e9",
+  "a34c077e33ae71de",
+  "01e0a92001304d1c",
+  "0ff8598ffc278574",
+  "b0d06f24687a8e50",
+  "642eaa8aee726698",
+  "9b7069090c9e81df",
+  "cf907e4354f04854",
+  "ba71bab59025b61f",
+  "6a16b75e4aba6d38",
+  "2ae9cb52b4739b81",
+  "a5ebfbcffc12b87b",
+  "7ef41c1086b7d8fe"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 363,
+  "checked": 363,
+  "brokenCount": 36,
+  "broken": [
+   {
+    "url": "http://www.nsf.gov/eng/iip/sbir/Sample_Postdoc_Mentoring_Plan.doc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-mps-agep-grs/nsf13-071"
+    ]
+   },
+   {
+    "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery"
+    ]
+   },
+   {
+    "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery"
+    ]
+   },
+   {
+    "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery"
+    ]
+   },
+   {
+    "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery"
+    ]
+   },
+   {
+    "url": "http://www/nsf/gov/pubsys/ods/getpub.cfm?iin127",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/global-environment-networking-innovations-geni-project/13658/nsf06-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/global-environment-networking-innovations-geni-project/13658/nsf06-551/solicitation",
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf14-515/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/global-environment-networking-innovations-geni-project/13658/nsf06-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/geni/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/global-environment-networking-innovations-geni-project/13658/nsf06-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/global-environment-networking-innovations-geni-project/13658/nsf06-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/global-environment-networking-innovations-geni-project/13658/nsf06-551/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/global-environment-networking-innovations-geni-project/13658/nsf06-551/solicitation",
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/global-environment-networking-innovations-geni-project/13658/nsf06-551/solicitation",
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.arcus.org/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/od/opp/arc/arctic-community-engagement"
+    ]
+   },
+   {
+    "url": "https://journals.ametsoc.org/view/journals/bams/104/11/BAMS-D-22-0030.1.xml",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.nsf.gov/news/studying-cold-fog-mountainous-terrains"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/advisory.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-mpsast-portfolio-divestment-options/nsf14-022"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/omb/memoranda/2013/m-13-17.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf14-515/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/omb/memoranda/2012/m-12-14.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf14-515/solicitation"
+    ]
+   },
+   {
+    "url": "http://www7.nationalacademies.org/bose/Promising%20Practices_Homepage.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf14-515/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/omb/memoranda/2010/m10-32.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf14-515/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf14-515/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/prime-promoting-research-innovation-methodologies-evaluation/504995/nsf14-515/solicitation"
+    ]
+   },
+   {
+    "url": "http://go.usa.gov/cTBwC",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/drrg-disaster-resilience-research-grants/505790/nsf22-593/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_cSO1ybkkQtGUwIufBo--Tg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/geo-virtual-office-hours/2020-12-02"
+    ]
+   },
+   {
+    "url": "https://beta.nsf.gov/careers/openings/od/oia/oia-2022-31357",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-epscor-rotator-program-officer-recruitment-webinar/2022-11-07"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/crssprgm/reu/contacts.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/ses/sdest/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.onlineethics.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/int/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2003/nsf03041/5.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf03-577/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 4,
+  "axe": 22,
+  "plain-language": 13,
+  "resources": 22,
+  "images": 22,
+  "standards": 9,
+  "lighthouse": 3,
+  "link-check": 22,
+  "alfa": 7,
+  "public-interest": 2,
+  "third-party": 7,
+  "security": 2,
+  "deprecated-html": 2,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T13:37:50.732Z"
+}
