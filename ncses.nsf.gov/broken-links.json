@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-12-17T18:02:20.922Z",
+ "updatedAt": "2026-12-21T21:17:00.388Z",
  "links": {
   "http://ncses.nsf.gov/pubs/nsf23300/": {
    "status": 0,
@@ -989,7 +989,7 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W44",
     "2026-W45",
@@ -998,15 +998,19 @@
     "2026-W48",
     "2026-W49",
     "2026-W50",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "weeksBroken": 8,
+   "weeksBroken": 9,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-13",
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-26",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-72",
-    "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables",
-    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-H"
+    "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-73",
+    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-3",
+    "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-36",
+    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-13",
+    "https://ncses.nsf.gov/pubs/nsb20262",
+    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-32",
+    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-14",
+    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-20"
    ]
   },
   "http://ncses.nsf.gov/search?aois=STEM+Education&query=&topics=Family+Characteristics": {
@@ -2491,14 +2495,14 @@
    "status": 502,
    "reason": "HTTP 502",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W52",
    "_weeks": [
-    "2026-W47"
+    "2026-W47",
+    "2026-W52"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsf22300/table/30",
-    "https://ncses.nsf.gov/pubs/nsf22300/survey-description"
+    "https://ncses.nsf.gov/pubs/nsf22300/table/26"
    ]
   },
   "https://www.ice.gov/doclib/sevis/pdf/sevisBTN2022.pdf": {
@@ -2557,14 +2561,17 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W47",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20245/references"
+    "https://ncses.nsf.gov/surveys/doctorate-recipients/2023",
+    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-32",
+    "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-4"
    ]
   },
   "https://ncses.nsf.gov/pubs/nsf24311/assets/data-tables/tables/nsf24311-tab030.pdf": {
@@ -2623,42 +2630,35 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables",
-    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-H"
+    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-32",
+    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-14"
    ]
   },
   "https://www.src.isr.umich.edu/": {
    "status": 0,
    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-6",
-    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-2",
-    "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables",
-    "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-17",
-    "https://ncses.nsf.gov/pubs/nsb20227/table/SPPS-12",
-    "https://ncses.nsf.gov/pubs/nsb20227/data/table/SPPS-17",
-    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-14",
-    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-10",
-    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-16",
-    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-3"
+    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-3"
    ]
   },
   "https://gssdataexplorer.norc.org/variables/3507/vshow": {
@@ -3084,19 +3084,15 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W49",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20245/figure/LBR-10",
-    "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-17",
-    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-22",
-    "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-4",
-    "https://ncses.nsf.gov/pubs/nsb20245/notes",
-    "https://ncses.nsf.gov/pubs/nsb20245/references"
+    "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-24"
    ]
   },
   "https://ncses.nsf.gov/wmpd/": {
@@ -3784,6 +3780,175 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-11"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/indicators/states": {
+   "status": 500,
+   "reason": "HTTP 500",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/surveys/doctorate-recipients/2023",
+    "https://ncses.nsf.gov/archived?url=https%3A%2F%2Fwww.nsf.gov%2Fstatistics%2Fquestionnaires.cfm",
+    "https://ncses.nsf.gov/pubs/ncses25221",
+    "https://ncses.nsf.gov/pubs/nsf21314/table/34",
+    "https://ncses.nsf.gov/surveys/earned-doctorates/2024",
+    "https://ncses.nsf.gov/surveys/business-enterprise-research-development/2023",
+    "https://ncses.nsf.gov/surveys/state-government-research-development/2023"
+   ]
+  },
+  "https://ncses.nsf.gov/indicators/states": {
+   "status": 500,
+   "reason": "HTTP 500",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20198/immigration-and-the-s-e-workforce",
+    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-32",
+    "https://ncses.nsf.gov/pubs/nsb20204/table/8-1",
+    "https://ncses.nsf.gov/pubs/nsb20212/figure/lbr-18",
+    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-15",
+    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-4",
+    "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-4",
+    "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables",
+    "https://ncses.nsf.gov/pubs/nsb20261/notes",
+    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-1"
+   ]
+  },
+  "https://www.nsf.gov/nsb/publications/2019/nsb201923.pdf": {
+   "status": 500,
+   "reason": "HTTP 500",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20198/immigration-and-the-s-e-workforce",
+    "https://ncses.nsf.gov/pubs/nsb20212/figure/lbr-18",
+    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-4"
+   ]
+  },
+  "https://www.nsf.gov/nsb": {
+   "status": 500,
+   "reason": "HTTP 500",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20198/immigration-and-the-s-e-workforce",
+    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-32",
+    "https://ncses.nsf.gov/pubs/nsb20204/table/8-1",
+    "https://ncses.nsf.gov/pubs/nsb20212/figure/lbr-18",
+    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-15",
+    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-4",
+    "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-4",
+    "https://ncses.nsf.gov/pubs/nsb20207/supplemental-tables",
+    "https://ncses.nsf.gov/pubs/nsb20261/notes",
+    "https://ncses.nsf.gov/pubs/nsb20244/table/SPPS-1"
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2023/03/ap_6_research_fy2024.pdf": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf24322/figure/1"
+   ]
+  },
+  "https://extsharepoint.nsf.gov/sites/ncses/sei/_layouts/15/WopiFrame.aspx?sourcedoc=%7b7470A892-1954-4C81-87B8-032077D8A120%7d&file=Figure_LBR-7.xlsx&action=default": {
+   "status": 0,
+   "reason": "ENOTFOUND",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-7"
+   ]
+  },
+  "https://extsharepoint.nsf.gov/sites/ncses/sei/_layouts/15/WopiFrame.aspx?sourcedoc=%7b2AC88D1C-052C-4253-8E23-3448BE7E3FA9%7d&file=Table_LBR-2.xlsx&action=default": {
+   "status": 0,
+   "reason": "ENOTFOUND",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20212/figure/LBR-7"
+   ]
+  },
+  "https://ncses.nsf.gov/surveys/federal-funds-research-development/2024-2025": {
+   "status": 0,
+   "reason": "UND_ERR_CONNECT_TIMEOUT",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pow?redirect=%2Fsearch%3Faois%3DResearch%2Band%2BDevelopment%2BFunding%2Band%2BPerformance%26query%3D%26topics%3DR%2526D%2BCost%2BType"
+   ]
+  },
+  "https://ncses.nsf.gov/pubs/nsb20262/production-patterns-of-knowledge-and-technology-intensive-industries": {
+   "status": 0,
+   "reason": "UND_ERR_CONNECT_TIMEOUT",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20262/executive-summary"
+   ]
+  },
+  "https://www.investopedia.com/terms/1/501c3-organizations.asp": {
+   "status": 402,
+   "reason": "HTTP 402",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/surveys/federal-funds-research-development/2024-2025"
+   ]
+  },
+  "http://ncses.nsf.gov/pubs/nsf22343": {
+   "status": 0,
+   "reason": "ECONNRESET",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf23320/figure/2"
    ]
   }
  }

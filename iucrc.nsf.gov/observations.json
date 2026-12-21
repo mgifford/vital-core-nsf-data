@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "domain": "iucrc.nsf.gov",
- "updated_at": "2026-12-21T19:31:15.498Z",
+ "updated_at": "2026-12-21T21:17:01.825Z",
  "urls": {
   "002fef63abed1048": {
    "page_id": "002fef63abed1048",
@@ -2233,11 +2233,11 @@
    "page_id": "b05a23dd9f789690",
    "url": "https://iucrc.nsf.gov/centers",
    "first_discovered_at": "2026-10-26T11:47:31.645Z",
-   "last_attempt_at": "2026-12-21T18:08:10.870Z",
+   "last_attempt_at": "2026-10-26T11:47:31.645Z",
    "last_success_at": "2026-10-26T11:47:31.645Z",
-   "last_status": "redirect",
-   "last_week": "2026-W52",
-   "outcome": "failed",
+   "last_status": 200,
+   "last_week": "2026-W44",
+   "outcome": "success",
    "fail_count": 0,
    "clean": false,
    "first_finding_at": "2026-10-26T11:47:31.645Z",
@@ -2601,8 +2601,9 @@
    "last_week": "2026-W52",
    "outcome": "success",
    "fail_count": 0,
-   "clean": null,
-   "last_failed_week": null
+   "clean": false,
+   "last_failed_week": null,
+   "first_finding_at": "2026-12-21T16:50:30.478Z"
   },
   "c907094144528796": {
    "page_id": "c907094144528796",

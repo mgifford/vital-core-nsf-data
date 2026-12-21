@@ -1,6 +1,6 @@
 {
  "domain": "par.nsf.gov",
- "updatedAt": "2026-12-01T03:06:14.455Z",
+ "updatedAt": "2026-12-21T21:16:54.169Z",
  "links": {
   "https://par.nsf.gov/services": {
    "status": 0,
@@ -65,6 +65,134 @@
     "https://par.nsf.gov/contact",
     "https://par.nsf.gov/",
     "https://par.nsf.gov/services"
+   ]
+  },
+  "https://www.nsf.gov/policies/": {
+   "status": 500,
+   "reason": "HTTP 500",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://par.nsf.gov/services",
+    "https://par.nsf.gov/faq",
+    "https://par.nsf.gov/contact",
+    "https://par.nsf.gov/"
+   ]
+  },
+  "https://www.nsf.gov/about/performance/": {
+   "status": 500,
+   "reason": "HTTP 500",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://par.nsf.gov/services",
+    "https://par.nsf.gov/faq",
+    "https://par.nsf.gov/contact",
+    "https://par.nsf.gov/"
+   ]
+  },
+  "https://www.nsf.gov/policies/privacy.jsp": {
+   "status": 500,
+   "reason": "HTTP 500",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://par.nsf.gov/services",
+    "https://par.nsf.gov/faq",
+    "https://par.nsf.gov/contact",
+    "https://par.nsf.gov/"
+   ]
+  },
+  "https://www.nsf.gov/policies/foia.jsp": {
+   "status": 0,
+   "reason": "timeout",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://par.nsf.gov/services",
+    "https://par.nsf.gov/faq",
+    "https://par.nsf.gov/contact",
+    "https://par.nsf.gov/"
+   ]
+  },
+  "https://www.nsf.gov/od/odi/notice.jsp": {
+   "status": 0,
+   "reason": "timeout",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://par.nsf.gov/services",
+    "https://par.nsf.gov/faq",
+    "https://par.nsf.gov/contact",
+    "https://par.nsf.gov/"
+   ]
+  },
+  "https://www.nsf.gov/policies/access.jsp": {
+   "status": 0,
+   "reason": "timeout",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://par.nsf.gov/services",
+    "https://par.nsf.gov/faq",
+    "https://par.nsf.gov/contact",
+    "https://par.nsf.gov/"
+   ]
+  },
+  "https://www.nsf.gov/help/contact.jsp": {
+   "status": 0,
+   "reason": "timeout",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://par.nsf.gov/services",
+    "https://par.nsf.gov/faq",
+    "https://par.nsf.gov/contact",
+    "https://par.nsf.gov/"
+   ]
+  },
+  "https://nsf.gov/help/": {
+   "status": 0,
+   "reason": "timeout",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://par.nsf.gov/services",
+    "https://par.nsf.gov/faq",
+    "https://par.nsf.gov/contact",
+    "https://par.nsf.gov/"
    ]
   }
  }

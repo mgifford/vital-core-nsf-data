@@ -1,20 +1,20 @@
 {
  "domain": "par.nsf.gov",
- "updatedAt": "2026-12-14T03:58:33.660Z",
+ "updatedAt": "2026-12-21T21:16:53.918Z",
  "pages": {
   "https://par.nsf.gov/services": {
    "pageId": "399fb195bc15a6e7",
-   "lastWeek": "2026-W51",
-   "lastScannedAt": "2026-12-14T00:13:50.355Z",
+   "lastWeek": "2026-W52",
+   "lastScannedAt": "2026-12-21T10:24:59.491Z",
    "status": 200,
    "axeViolations": 3,
-   "alfaFailures": null,
+   "alfaFailures": 17,
    "hasIssues": true
   },
   "https://par.nsf.gov/faq": {
    "pageId": "5e519069901e876c",
-   "lastWeek": "2026-W51",
-   "lastScannedAt": "2026-12-14T00:13:41.173Z",
+   "lastWeek": "2026-W52",
+   "lastScannedAt": "2026-12-21T10:25:04.497Z",
    "status": 200,
    "axeViolations": 2,
    "alfaFailures": null,
@@ -22,8 +22,8 @@
   },
   "https://par.nsf.gov/contact": {
    "pageId": "da7b13ee31d434d9",
-   "lastWeek": "2026-W51",
-   "lastScannedAt": "2026-12-14T00:13:54.690Z",
+   "lastWeek": "2026-W52",
+   "lastScannedAt": "2026-12-21T10:25:08.761Z",
    "status": 200,
    "axeViolations": 2,
    "alfaFailures": null,
@@ -31,11 +31,11 @@
   },
   "https://par.nsf.gov/": {
    "pageId": "ede606c6e2d93f43",
-   "lastWeek": "2026-W51",
-   "lastScannedAt": "2026-12-14T00:13:27.209Z",
+   "lastWeek": "2026-W52",
+   "lastScannedAt": "2026-12-21T10:25:12.929Z",
    "status": 200,
    "axeViolations": 3,
-   "alfaFailures": null,
+   "alfaFailures": 13,
    "hasIssues": true
   }
  },
@@ -49,6 +49,7 @@
   "2026-W48",
   "2026-W49",
   "2026-W50",
-  "2026-W51"
+  "2026-W51",
+  "2026-W52"
  ]
 }
