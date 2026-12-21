@@ -1,0 +1,294 @@
+{
+ "runId": "2026-12-21T19-28-44-501Z-b17bfb",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T19:28:45.170Z",
+ "scanned": [
+  "258b6feaf04852f0",
+  "51743c2fe16a4a9f",
+  "bec4d5217fb9cf81",
+  "72c9111b40f2fe90",
+  "da2150b4c3c36650",
+  "c0168e6ea73e7f10",
+  "70c26e2205ae7461",
+  "fc6efef3dcb6c9fb",
+  "1b5bf4db84e03bda",
+  "4394ef37f34ba33d",
+  "2d1762e2eb95a6a3",
+  "ce7cc9c7aaf3996b",
+  "ea32a0152fe0503b",
+  "621b4f33b667b1b9",
+  "19ea39e70bda6a67",
+  "362139a7a20c89d7",
+  "e5ff88ac8d62ae02",
+  "7b0da441de9deb4e",
+  "09b5d82511b071f9",
+  "be51e714c4e5228b",
+  "e43144abb59b7569",
+  "b09916b1720afcac"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 351,
+  "checked": 351,
+  "brokenCount": 24,
+  "broken": [
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title31-section6302&num=0&edition=prelim",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbirsttr-phase-i-nsf-small-business-innovation-research-small-business/505960/nsf24-579/solicitation"
+    ]
+   },
+   {
+    "url": "https://www..nsf.gov/funding/opportunities/technical-business-assistance-taba-supplement-0",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbirsttr-phase-i-nsf-small-business-innovation-research-small-business/505960/nsf24-579/solicitation"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=(title:15%20section:638%20edition:prelim)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbirsttr-phase-i-nsf-small-business-innovation-research-small-business/505960/nsf24-579/solicitation"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-1999-title42-section1861&num=0&edition=1999",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbirsttr-phase-i-nsf-small-business-innovation-research-small-business/505960/nsf24-579/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/registration/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbirsttr-phase-i-nsf-small-business-innovation-research-small-business/505960/nsf24-579/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_GPBZldEXSB6_BS5Zwxa8DA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/expandai-2024-webinar"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2023/nsf23506/nsf23506.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/expandai-2024-webinar"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/opportunities/microbial-observatories-mo-microbial-interactions-processes",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/microbial-observatories-mo-microbial-interactions-processes/6166/updates"
+    ]
+   },
+   {
+    "url": "https://pbskids.org/apps/cyberchase-3d-builder.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/focus-areas/mathematics/educational-resources"
+    ]
+   },
+   {
+    "url": "http://www.census.gov/srd/www/GRIP.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/grip-graduate-research-internship-program/505127/pd16-7172"
+    ]
+   },
+   {
+    "url": "https://www.epa.gov/research-grants/graduate-research-internship-program-grip-opportunities-epa",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/grip-graduate-research-internship-program/505127/pd16-7172"
+    ]
+   },
+   {
+    "url": "http://www.smithsonianofi.com/grip-si/",
+    "status": 0,
+    "reason": "ECONNREFUSED",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/grip-graduate-research-internship-program/505127/pd16-7172"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf16024",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/grip-graduate-research-internship-program/505127/pd16-7172"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/opportunities/grow-graduate-research-opportunities-worldwide/504876",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/grip-graduate-research-internship-program/505127/pd16-7172"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItc-qqrj8rGCjdjTTZ-3h2TimjOPN82lY%20",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/updates/105684"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItd-CuqjotG0j27nVd0crNNjwe6bZ251I%20",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/updates/105684"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsduCsqTwrH737ig-4sR-hRC7TfjQt3dk%20",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/updates/105684"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItfuquqzIvGVazHE7PaGdEN71z8DTbG1U%20",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/updates/105684"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIscu-rqzojEg0a9KF6TR4upkKanRE2DTE%20",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/updates/105684"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsfdoe-partnership-basic-plasma-science-engineering/5602/nsf15-601/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsfdoe-partnership-basic-plasma-science-engineering/5602/nsf15-601/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsfdoe-partnership-basic-plasma-science-engineering/5602/nsf15-601/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsfdoe-partnership-basic-plasma-science-engineering/5602/nsf15-601/solicitation"
+    ]
+   },
+   {
+    "url": "https://pamspublic.science.energy.gov/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsfdoe-partnership-basic-plasma-science-engineering/5602/nsf15-601/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "resources": 20,
+  "images": 20,
+  "link-check": 20,
+  "alfa": 9,
+  "standards": 12,
+  "public-interest": 2,
+  "third-party": 4,
+  "lighthouse": 3,
+  "plain-language": 8,
+  "tech": 2,
+  "deprecated-html": 3,
+  "security": 3,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T19:31:54.838Z"
+}
