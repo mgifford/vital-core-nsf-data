@@ -1,0 +1,216 @@
+{
+ "runId": "2026-12-21T16-49-17-178Z-6cf97f",
+ "week": "2026-W52",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T16:49:20.596Z",
+ "scanned": [
+  "d0c61de1d01302cf",
+  "bae1d3973065408b",
+  "2a4bf47cd1d4243b",
+  "308e0488f8896ccc",
+  "b6a909f18c16548e",
+  "7391fce832cf4516",
+  "4dde3ff038aa5b63",
+  "72a6d2305f31edf9",
+  "783090f53a4af8fc",
+  "a2a6e3792e818890",
+  "b7edaba4fd0950e5",
+  "6fb1400e2198563c",
+  "c785d7f65011bc19",
+  "662f6d4953cd1c8a",
+  "aa2bb65a27d91da0",
+  "77bf8a894b2b50e6",
+  "c3b54239ed1d3919",
+  "ec1d56132b4ae10e",
+  "b8cc7a0997ef8184",
+  "3681aec2dae9fcce",
+  "164e830557062c08",
+  "5bebca62896e5dd1",
+  "6445828a57a60e5f",
+  "b2f05717ce6432c1",
+  "b59c09ecf5355ffb"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 293,
+  "checked": 293,
+  "brokenCount": 14,
+  "broken": [
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-research-in-systems-and-storage-crss",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/information-communication-and-computing"
+    ]
+   },
+   {
+    "url": "https://www.wright.edu/center-for-surveillance-research",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-surveillance-research"
+    ]
+   },
+   {
+    "url": "https://www.sigmaaldrich.com/US/en?srsltid=AfmBOorxuVrt2gplXvKgtqsNaKj2qbU-M0pvX3CwheKIseugrfy6IVon",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology-center"
+    ]
+   },
+   {
+    "url": "https://www.usdairy.com/about-us/dmi",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology-center"
+    ]
+   },
+   {
+    "url": "http://www.netcentric.cse.unt.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/net-centric-and-cloud-software-and-system"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-electric-connected-and-autonomous-technologies-for-mobility-ecat/www.epowertechnologyllc.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-electric-connected-and-autonomous-technologies-for-mobility-ecat"
+    ]
+   },
+   {
+    "url": "http://sttwebos.com/id2.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-electric-connected-and-autonomous-technologies-for-mobility-ecat"
+    ]
+   },
+   {
+    "url": "https://www.usaa.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms"
+    ]
+   },
+   {
+    "url": "https://www.usbr.gov/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology-center"
+    ]
+   },
+   {
+    "url": "https://www.raytheon.com/cyber",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2020/nsf20080/nsf20080.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/pubs/2020/nsf20570/nsf20570.htm?org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation"
+    ]
+   },
+   {
+    "url": "https://cites.iti.illinois.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-infrastructure-trustworthiness-in-energy-systems-cites"
+    ]
+   },
+   {
+    "url": "http://www.analog.com/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "plain-language": 12,
+  "resources": 24,
+  "images": 24,
+  "link-check": 24,
+  "deprecated-html": 2,
+  "standards": 10,
+  "third-party": 8,
+  "alfa": 8,
+  "sustainability": 2,
+  "public-interest": 1,
+  "lighthouse": 4,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T16:52:30.667Z"
+}
