@@ -1,0 +1,447 @@
+{
+ "runId": "2026-12-21T12-09-11-970Z-ee9934",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T12:09:13.036Z",
+ "scanned": [
+  "734f022ba5d33696",
+  "041d8d1357c4fe8c",
+  "ddb00c56890de1f2",
+  "e087e7618673ed19",
+  "97a1aa12e8bdd055",
+  "77c3bb69f9c4feee",
+  "bb0d5fc735416d05",
+  "fa92344298567db7",
+  "4a86107b56341297",
+  "484ca4f8d9ce60da",
+  "bea2384dafa058b9",
+  "ffc63345503f7206",
+  "704226798cbef4a1",
+  "f2851e1b9334dc6b",
+  "26c8b4ee6ae65423",
+  "e6469f7997d920e1",
+  "36b498df6bfc9a3e",
+  "fb2c4b91ac8876a3",
+  "1657c8659af68b2f",
+  "fd89da62f2747ae5",
+  "306c5629f3cdf736",
+  "6122e4ec694db964",
+  "08b2a5504c0e6c19",
+  "0348adbfef6186fd"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 333,
+  "checked": 333,
+  "brokenCount": 42,
+  "broken": [
+   {
+    "url": "http://dels.nas.edu/us-ipy",
+    "status": 0,
+    "reason": "ECONNREFUSED",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.homepage.montana.edu/~lkbonney/DOCS/Winter%20Workshop%20Final%2027%20Feb%2001%20w_covers.pdf",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://books.nap.edu/catalog/10623.html",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/staff/sub_div.jsp?org=OPP&orgId=287",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/antarct/nofldwrk.doc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.polar.umd.edu/ago.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.polar.org/science/marine/index.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.earth.nasa.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nicl-smo.sr.unh.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nmnh.si.edu/iz/usap/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/servlet/showaward?award=9509761",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.coldregions.org/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://nsidc.org/usadcc/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/antarct/aca/nsf01151/start.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/antarct/meteorite_regs.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/antarct/aca/aca.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/antarct/workshop/nsf0432.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/staff/sub_div.jsp?org=ANT&orgId=287",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation",
+     "https://www.nsf.gov/funding/opportunities/planning-partnership-model-giant-segmented-mirror-telescope/503613/nsf12-526/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ddig-doctoral-dissertation-improvement-grants-directorate/5234/nsf13-568/solicitation",
+     "https://www.nsf.gov/funding/opportunities/snm-scalable-nanomanufacturing-integrated-systems/505265/nsf16-513/solicitation"
+    ]
+   },
+   {
+    "url": "http://ice.ssec.wisc.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://dels.nas.edu/us-ipy/",
+    "status": 0,
+    "reason": "ECONNREFUSED",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/opp_advisory/oaccrit2.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/aawr.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.arf.fsu.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www-curator.jsc.nasa.gov/curator/antmet/antmet.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.coldregions.org/submit.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/opportun.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf05-567/solicitation"
+    ]
+   },
+   {
+    "url": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnew.nsf.gov%2Fnews%2Fnsf-expands-nsf-convergence-accelerator-10-regions&data=05%7C02%7Ckevin.karp%40aptiveresources.com%7Cc9ee0ad780f04c5eb1f008dcad7ba0c9%7Cae5354d96fa5483194393fbd1fe66920%7C0%7C0%7C638575993744765727%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=9Iyng99l670cdZzCZSkFXc7f9jbV69ujr0lDaofIAA4%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-convergence-accelerator-midwest-regional-anchor-funding/2024-08-08"
+    ]
+   },
+   {
+    "url": "http://sites.nationalacademies.org/bpa/BPA_049810",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/planning-partnership-model-giant-segmented-mirror-telescope/503613/nsf12-526/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/planning-partnership-model-giant-segmented-mirror-telescope/503613/nsf12-526/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ddig-doctoral-dissertation-improvement-grants-directorate/5234/nsf13-568/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/planning-partnership-model-giant-segmented-mirror-telescope/503613/nsf12-526/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ddig-doctoral-dissertation-improvement-grants-directorate/5234/nsf13-568/solicitation",
+     "https://www.nsf.gov/funding/opportunities/snm-scalable-nanomanufacturing-integrated-systems/505265/nsf16-513/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ddig-doctoral-dissertation-improvement-grants-directorate/5234/nsf13-568/solicitation",
+     "https://www.nsf.gov/funding/opportunities/snm-scalable-nanomanufacturing-integrated-systems/505265/nsf16-513/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/pubs/BIODMP061511.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ddig-doctoral-dissertation-improvement-grants-directorate/5234/nsf13-568/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=/nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/snm-scalable-nanomanufacturing-integrated-systems/505265/nsf16-513/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/microsites/ostp/pcast-nano-report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/snm-scalable-nanomanufacturing-integrated-systems/505265/nsf16-513/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nano",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/snm-scalable-nanomanufacturing-integrated-systems/505265/nsf16-513/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_MU37OAOKT8exiFB_pDApNw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-vines-informational-webinar-india-us-collaborations/2025-07-08"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "alfa": 13,
+  "resources": 23,
+  "images": 23,
+  "standards": 8,
+  "link-check": 23,
+  "tech": 3,
+  "sustainability": 2,
+  "plain-language": 8,
+  "deprecated-html": 2,
+  "security": 2,
+  "third-party": 3,
+  "lighthouse": 4,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T12:13:13.621Z"
+}
