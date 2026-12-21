@@ -1,0 +1,166 @@
+{
+ "runId": "2026-12-21T10-24-43-892Z-804f85",
+ "week": "2026-W52",
+ "domain": "par.nsf.gov",
+ "canonical": {
+  "origin": "https://par.nsf.gov",
+  "configured": "https://par.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T10:24:46.287Z",
+ "scanned": [
+  "399fb195bc15a6e7",
+  "5e519069901e876c",
+  "da7b13ee31d434d9",
+  "ede606c6e2d93f43"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 22,
+  "checked": 22,
+  "brokenCount": 8,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/policies/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/about/performance/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/privacy.jsp",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/foia.jsp",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/odi/notice.jsp",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/access.jsp",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/help/contact.jsp",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/help/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://par.nsf.gov/services",
+     "https://par.nsf.gov/faq",
+     "https://par.nsf.gov/contact",
+     "https://par.nsf.gov/"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 4,
+  "alfa": 2,
+  "plain-language": 2,
+  "resources": 4,
+  "images": 4,
+  "standards": 2,
+  "link-check": 4,
+  "third-party": 1
+ },
+ "tally": {
+  "ok": 4,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T10:26:16.602Z"
+}
