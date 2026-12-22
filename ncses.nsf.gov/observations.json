@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "domain": "ncses.nsf.gov",
- "updated_at": "2026-12-22T13:05:09.279Z",
+ "updated_at": "2026-12-22T15:01:03.117Z",
  "urls": {
   "00024c6c18bda83f": {
    "page_id": "00024c6c18bda83f",
@@ -310,6 +310,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "00ca5f63e1c82ec7": {
+   "page_id": "00ca5f63e1c82ec7",
+   "url": "https://ncses.nsf.gov/pubs/nsf23328/section/15020",
+   "first_discovered_at": "2026-12-22T15:00:17.189Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "00ce728bc34712d3": {
    "page_id": "00ce728bc34712d3",
    "url": "https://ncses.nsf.gov/pubs/nsb20204/nsb20204figure-link/8-9",
@@ -349,6 +362,19 @@
    "clean": false,
    "last_failed_week": null,
    "first_finding_at": "2026-12-14T19:00:41.657Z"
+  },
+  "00f1a632a8eceb76": {
+   "page_id": "00f1a632a8eceb76",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/nsb20197figure-link/2-19",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
   },
   "00f4abe83f0a14e2": {
    "page_id": "00f4abe83f0a14e2",
@@ -502,11 +528,11 @@
    "page_id": "019a4eb4899b6e25",
    "url": "https://ncses.nsf.gov/pubs/nsb20201/nsb20201figure-link/3",
    "first_discovered_at": "2026-10-29T11:47:45.765Z",
-   "last_attempt_at": null,
+   "last_attempt_at": "2026-12-22T15:00:20.249Z",
    "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_status": "redirect",
+   "last_week": "2026-W52",
+   "outcome": "failed",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -1673,6 +1699,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-11-24T15:09:51.834Z"
   },
+  "05b83fca68ed87ce": {
+   "page_id": "05b83fca68ed87ce",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/nsb20197table-link/T2-1",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "05b96fe5df0665a5": {
    "page_id": "05b96fe5df0665a5",
    "url": "https://ncses.nsf.gov/pubs/nsb20203/references",
@@ -1990,11 +2029,11 @@
    "page_id": "0689baac75d3fc5b",
    "url": "https://ncses.nsf.gov/pubs/nsf19318",
    "first_discovered_at": "2026-10-24T02:17:30.654Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:56:49.695Z",
+   "last_success_at": "2026-12-22T14:56:49.695Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -2507,6 +2546,19 @@
    "last_status": 200,
    "last_week": "2026-W43",
    "outcome": "success",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "086d64a6b317ed6f": {
+   "page_id": "086d64a6b317ed6f",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-6",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -4432,6 +4484,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "0ebf9e3b09493cae": {
+   "page_id": "0ebf9e3b09493cae",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-15",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "0eceae472e042380": {
    "page_id": "0eceae472e042380",
    "url": "https://ncses.nsf.gov/pubs/nsb20257/table/SDISC-37",
@@ -5604,11 +5669,11 @@
    "page_id": "13e1513758f53bf5",
    "url": "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-56",
    "first_discovered_at": "2026-12-16T03:53:57.577Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:58:54.615Z",
+   "last_success_at": "2026-12-22T14:58:54.615Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -6340,6 +6405,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "1703caea94cb7fb6": {
+   "page_id": "1703caea94cb7fb6",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-1",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "171dd2e0828abf6b": {
    "page_id": "171dd2e0828abf6b",
    "url": "https://ncses.nsf.gov/pubs/nsb20226/figure/KTI-27",
@@ -6705,6 +6783,19 @@
    "page_id": "186c5060e813e278",
    "url": "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-B",
    "first_discovered_at": "2026-12-07T23:24:06.732Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "1874be7d41f4aa5a": {
+   "page_id": "1874be7d41f4aa5a",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-10",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
    "last_attempt_at": null,
    "last_success_at": null,
    "last_status": null,
@@ -7194,6 +7285,19 @@
    "last_status": 200,
    "last_week": "2026-W43",
    "outcome": "success",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "1a7d1301ecabfc91": {
+   "page_id": "1a7d1301ecabfc91",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/T2-2",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -7971,11 +8075,11 @@
    "page_id": "1d0fb7c894cbc69c",
    "url": "https://ncses.nsf.gov/pubs/nsb20201/figure-link/5",
    "first_discovered_at": "2026-10-29T11:47:45.765Z",
-   "last_attempt_at": null,
+   "last_attempt_at": "2026-12-22T15:00:08.250Z",
    "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_status": "redirect",
+   "last_week": "2026-W52",
+   "outcome": "failed",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -8347,11 +8451,11 @@
    "page_id": "1e47e5d90432764b",
    "url": "https://ncses.nsf.gov/pubs/nsb20221/figure/15",
    "first_discovered_at": "2026-12-22T11:57:23.386Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:57:54.809Z",
+   "last_success_at": "2026-12-22T14:57:54.809Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -9110,6 +9214,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "216fce694db1a65d": {
+   "page_id": "216fce694db1a65d",
+   "url": "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-10",
+   "first_discovered_at": "2026-12-22T15:00:04.025Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "2170c0cc06fd9520": {
    "page_id": "2170c0cc06fd9520",
    "url": "https://ncses.nsf.gov/pubs/nsb20241/supplemental-tables",
@@ -9424,6 +9541,19 @@
    "page_id": "22abdbdc06102bf2",
    "url": "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-74",
    "first_discovered_at": "2026-11-02T12:46:30.240Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "22bdedd63d3f7527": {
+   "page_id": "22bdedd63d3f7527",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/2-2",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
    "last_attempt_at": null,
    "last_success_at": null,
    "last_status": null,
@@ -10920,6 +11050,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-12-15T22:59:46.962Z"
   },
+  "28865a805500c306": {
+   "page_id": "28865a805500c306",
+   "url": "https://ncses.nsf.gov/pubs/nsf23322/section/14072",
+   "first_discovered_at": "2026-12-22T15:00:17.189Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "28a052604dbaf7eb": {
    "page_id": "28a052604dbaf7eb",
    "url": "https://ncses.nsf.gov/pubs/nsf25320/section/22974",
@@ -10951,11 +11094,11 @@
    "page_id": "28a935f4a13c84d6",
    "url": "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-60",
    "first_discovered_at": "2026-11-23T15:13:54.193Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:56:55.475Z",
+   "last_success_at": "2026-12-22T14:56:55.475Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -12400,6 +12543,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "2d80fffca33bed4b": {
+   "page_id": "2d80fffca33bed4b",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-8",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "2d971f731a24267d": {
    "page_id": "2d971f731a24267d",
    "url": "https://ncses.nsf.gov/pubs/nsb20207/figure-link/7-11",
@@ -12471,11 +12627,11 @@
    "page_id": "2dc30227fd7dd847",
    "url": "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-5",
    "first_discovered_at": "2026-12-22T13:03:58.879Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:56:23.698Z",
+   "last_success_at": "2026-12-22T14:56:23.698Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -12701,6 +12857,19 @@
    "last_status": "redirect",
    "last_week": "2026-W48",
    "outcome": "failed",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "2e529a2e8ff44c50": {
+   "page_id": "2e529a2e8ff44c50",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/nsb20197table-link/S2-16",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -13948,6 +14117,19 @@
    "first_finding_at": "2026-10-27T13:17:57.958Z",
    "last_failed_week": null
   },
+  "33113df912dd406e": {
+   "page_id": "33113df912dd406e",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-4",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "3332d886c92b66f2": {
    "page_id": "3332d886c92b66f2",
    "url": "https://ncses.nsf.gov/pubs/nsb20247/data/table/SKTI-4",
@@ -13993,6 +14175,19 @@
    "page_id": "336ccdc7542e89e3",
    "url": "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-34",
    "first_discovered_at": "2026-12-08T20:46:15.903Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "336d0f758f8bcfbc": {
+   "page_id": "336d0f758f8bcfbc",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-11",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
    "last_attempt_at": null,
    "last_success_at": null,
    "last_status": null,
@@ -17264,6 +17459,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "3f8b6b5fad0f6c9f": {
+   "page_id": "3f8b6b5fad0f6c9f",
+   "url": "https://ncses.nsf.gov/pubs/nsf23322/section/14076",
+   "first_discovered_at": "2026-12-22T15:00:17.189Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "3f97c4768da9678a": {
    "page_id": "3f97c4768da9678a",
    "url": "https://ncses.nsf.gov/pubs/nsb20198/executive-summary",
@@ -17734,6 +17942,19 @@
    "last_status": "redirect",
    "last_week": "2026-W46",
    "outcome": "failed",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "415e85c3fff0785f": {
+   "page_id": "415e85c3fff0785f",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-14",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -18790,11 +19011,11 @@
    "page_id": "457c2f68ebdadb12",
    "url": "https://ncses.nsf.gov/pubs/nsb20261/table/TAL-17",
    "first_discovered_at": "2026-10-24T07:35:12.331Z",
-   "last_attempt_at": null,
+   "last_attempt_at": "2026-12-22T14:57:59.916Z",
    "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_status": "redirect",
+   "last_week": "2026-W52",
+   "outcome": "failed",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -20256,11 +20477,11 @@
    "page_id": "4aa1a6161f34cc39",
    "url": "https://ncses.nsf.gov/pubs/nsb20214/data/table/SPBS-78",
    "first_discovered_at": "2026-12-16T03:55:53.997Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:57:02.902Z",
+   "last_success_at": "2026-12-22T14:57:02.902Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -21281,6 +21502,32 @@
    "last_failed_week": null,
    "first_finding_at": "2026-12-16T15:34:31.300Z"
   },
+  "4d8308240792790f": {
+   "page_id": "4d8308240792790f",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-11",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "4da206b573f22ed5": {
+   "page_id": "4da206b573f22ed5",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-23",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "4dbee20fdec73d03": {
    "page_id": "4dbee20fdec73d03",
    "url": "https://ncses.nsf.gov/pubs/nsb20204/figure-link/8-31",
@@ -21832,6 +22079,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "4f80ef9bb1422391": {
+   "page_id": "4f80ef9bb1422391",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/2-3",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "4f84d7698740d702": {
    "page_id": "4f84d7698740d702",
    "url": "https://ncses.nsf.gov/pubs/nsb20202/contact-us",
@@ -22037,6 +22297,19 @@
    "page_id": "502d143e15fa3808",
    "url": "https://ncses.nsf.gov/pubs/nsb20211/figure/K12-10",
    "first_discovered_at": "2026-11-30T22:58:17.731Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "503734f48e386d2e": {
+   "page_id": "503734f48e386d2e",
+   "url": "https://ncses.nsf.gov/pubs/nsb20212/data/table/SLBR-1",
+   "first_discovered_at": "2026-12-22T14:57:47.696Z",
    "last_attempt_at": null,
    "last_success_at": null,
    "last_status": null,
@@ -22532,6 +22805,19 @@
    "clean": false,
    "last_failed_week": null,
    "first_finding_at": "2026-12-14T21:27:18.626Z"
+  },
+  "51d82f42e780b0d0": {
+   "page_id": "51d82f42e780b0d0",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/nsb20197figure-link/2-8",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
   },
   "51e0f8afb1efbeee": {
    "page_id": "51e0f8afb1efbeee",
@@ -25338,6 +25624,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-12-08T20:48:37.131Z"
   },
+  "5b94d5c0396bc65e": {
+   "page_id": "5b94d5c0396bc65e",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/nsb20197table-link/S2-15",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "5b960904b6874967": {
    "page_id": "5b960904b6874967",
    "url": "https://ncses.nsf.gov/pubs/nsb20206/table-link/S5a-35",
@@ -25368,11 +25667,11 @@
    "page_id": "5bd0785f7478d37b",
    "url": "https://ncses.nsf.gov/pubs/nsb20197/supplemental-tables",
    "first_discovered_at": "2026-12-08T16:06:30.393Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:58:40.023Z",
+   "last_success_at": "2026-12-22T14:58:40.023Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -25527,6 +25826,19 @@
    "fail_count": 0,
    "clean": false,
    "first_finding_at": "2026-10-28T14:00:12.809Z"
+  },
+  "5c34a81e10ebb008": {
+   "page_id": "5c34a81e10ebb008",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-8",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
   },
   "5c4750e45e30b9c8": {
    "page_id": "5c4750e45e30b9c8",
@@ -25933,6 +26245,19 @@
    "clean": false,
    "last_failed_week": null,
    "first_finding_at": "2026-12-07T16:01:24.863Z"
+  },
+  "5d86ef0112af0a4a": {
+   "page_id": "5d86ef0112af0a4a",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-22",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
   },
   "5d8758649b12d0df": {
    "page_id": "5d8758649b12d0df",
@@ -26759,6 +27084,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-12-08T19:37:34.352Z"
   },
+  "60519993036e05ba": {
+   "page_id": "60519993036e05ba",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-14",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "6065f4c10461fc58": {
    "page_id": "6065f4c10461fc58",
    "url": "https://ncses.nsf.gov/pubs/nsb20257/table/SDISC-75",
@@ -26816,11 +27154,11 @@
    "page_id": "6078a3c63f5f73b4",
    "url": "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-36",
    "first_discovered_at": "2026-12-21T12:10:40.953Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:59:39.235Z",
+   "last_success_at": "2026-12-22T14:59:39.235Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -27364,6 +27702,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-12-15T05:31:50.014Z"
   },
+  "62b46fca639dbb12": {
+   "page_id": "62b46fca639dbb12",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/T2-1",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "62bedc2c6dc25a92": {
    "page_id": "62bedc2c6dc25a92",
    "url": "https://ncses.nsf.gov/pubs/nsf26310/section/27162",
@@ -27618,6 +27969,19 @@
    "last_status": "redirect",
    "last_week": "2026-W47",
    "outcome": "failed",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "638ae588a9b503fd": {
+   "page_id": "638ae588a9b503fd",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/nsb20197figure-link/2-22",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -27908,11 +28272,11 @@
    "page_id": "648d76a2b8caf8a6",
    "url": "https://ncses.nsf.gov/pubs/nsf26314/figure/4",
    "first_discovered_at": "2026-11-30T16:00:51.034Z",
-   "last_attempt_at": null,
+   "last_attempt_at": "2026-12-22T14:57:37.687Z",
    "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_status": "redirect",
+   "last_week": "2026-W52",
+   "outcome": "failed",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -32260,6 +32624,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-12-15T07:09:57.057Z"
   },
+  "73c33eab46e88c7a": {
+   "page_id": "73c33eab46e88c7a",
+   "url": "https://ncses.nsf.gov/pubs/nsb20227/executive-summary",
+   "first_discovered_at": "2026-12-22T14:56:44.676Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "73c6572eeb77e696": {
    "page_id": "73c6572eeb77e696",
    "url": "https://ncses.nsf.gov/pubs/nsf24330",
@@ -34311,6 +34688,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "7bb813f538346d16": {
+   "page_id": "7bb813f538346d16",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-1",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "7bcc9db91317c10f": {
    "page_id": "7bcc9db91317c10f",
    "url": "https://ncses.nsf.gov/pubs/nsb20207/executive-summary",
@@ -34833,11 +35223,11 @@
    "page_id": "7dc763c9ae566915",
    "url": "https://ncses.nsf.gov/pubs/nsb202333/data/table/SPBS-98",
    "first_discovered_at": "2026-11-23T19:13:10.986Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:56:39.008Z",
+   "last_success_at": "2026-12-22T14:56:39.008Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -35399,11 +35789,11 @@
    "page_id": "7f9bf40ca5237fa4",
    "url": "https://ncses.nsf.gov/search?aois=Science+and+Engineering+Workforce&query=&topics=Business+R%26D",
    "first_discovered_at": "2026-10-24T02:18:49.014Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T15:00:13.992Z",
+   "last_success_at": "2026-12-22T15:00:13.992Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -35853,6 +36243,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "811ec4bf90c80734": {
+   "page_id": "811ec4bf90c80734",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-6",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "8120f3f1544b8206": {
    "page_id": "8120f3f1544b8206",
    "url": "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-16",
@@ -35889,6 +36292,19 @@
    "last_status": "redirect",
    "last_week": "2026-W49",
    "outcome": "failed",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "815d680790489053": {
+   "page_id": "815d680790489053",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-12",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -37293,6 +37709,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "86269d61a8028679": {
+   "page_id": "86269d61a8028679",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/2-4",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "864b76217c32099a": {
    "page_id": "864b76217c32099a",
    "url": "https://ncses.nsf.gov/search?aois=Research+and+Development+Funding+and+Performance&query=&topics=R%26D+Publications+%26+Articles",
@@ -37384,6 +37813,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "86b79224cc44b14a": {
+   "page_id": "86b79224cc44b14a",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/2-1",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "86ccb0f685837325": {
    "page_id": "86ccb0f685837325",
    "url": "https://ncses.nsf.gov/pubs/nsf21314/table/32",
@@ -37466,6 +37908,19 @@
    "clean": false,
    "last_failed_week": null,
    "first_finding_at": "2026-11-23T12:20:48.080Z"
+  },
+  "871f0c1e5caff9dd": {
+   "page_id": "871f0c1e5caff9dd",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-20",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
   },
   "8729406366bfaa46": {
    "page_id": "8729406366bfaa46",
@@ -37657,15 +38112,28 @@
    "clean": null,
    "last_failed_week": null
   },
-  "87af79fc8b4aabe3": {
-   "page_id": "87af79fc8b4aabe3",
-   "url": "https://ncses.nsf.gov/pubs/nsb20261/table/TAL-10",
-   "first_discovered_at": "2026-10-24T07:35:12.331Z",
+  "87ae8b61f79a5f0a": {
+   "page_id": "87ae8b61f79a5f0a",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-21",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
    "last_attempt_at": null,
    "last_success_at": null,
    "last_status": null,
    "last_week": null,
    "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "87af79fc8b4aabe3": {
+   "page_id": "87af79fc8b4aabe3",
+   "url": "https://ncses.nsf.gov/pubs/nsb20261/table/TAL-10",
+   "first_discovered_at": "2026-10-24T07:35:12.331Z",
+   "last_attempt_at": "2026-12-22T14:58:49.674Z",
+   "last_success_at": null,
+   "last_status": "redirect",
+   "last_week": "2026-W52",
+   "outcome": "failed",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -37966,6 +38434,19 @@
    "clean": false,
    "last_failed_week": null,
    "first_finding_at": "2026-12-09T19:31:29.677Z"
+  },
+  "88af8d0405b29d77": {
+   "page_id": "88af8d0405b29d77",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-2",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
   },
   "88b2f973e613817e": {
    "page_id": "88b2f973e613817e",
@@ -38531,6 +39012,19 @@
    "last_status": 200,
    "last_week": "2026-W43",
    "outcome": "success",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "8b0eaa351b0d8d75": {
+   "page_id": "8b0eaa351b0d8d75",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-13",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -39720,6 +40214,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "8f0c78a5a8eb5312": {
+   "page_id": "8f0c78a5a8eb5312",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/nsb20197figure-link/2-21",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "8f12c063beb008a9": {
    "page_id": "8f12c063beb008a9",
    "url": "https://ncses.nsf.gov/pubs/nsf25354/surveypage/table/14965",
@@ -40203,6 +40710,19 @@
    "fail_count": 0,
    "clean": false,
    "first_finding_at": "2026-10-28T10:48:16.912Z",
+   "last_failed_week": null
+  },
+  "9084e569c0cd978f": {
+   "page_id": "9084e569c0cd978f",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-2",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
    "last_failed_week": null
   },
   "90923ccf516fc91d": {
@@ -40829,6 +41349,19 @@
    "first_finding_at": "2026-11-02T19:50:29.130Z",
    "last_failed_week": null
   },
+  "92d903d18b7caf95": {
+   "page_id": "92d903d18b7caf95",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-18",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "92fdaece7224c29f": {
    "page_id": "92fdaece7224c29f",
    "url": "https://ncses.nsf.gov/pubs/nsb20211/data/table/SK12-5",
@@ -41086,6 +41619,19 @@
    "first_finding_at": "2026-10-28T16:18:01.335Z",
    "last_failed_week": null
   },
+  "93a6da7097ed0617": {
+   "page_id": "93a6da7097ed0617",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-16",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "93b2b557b9c74682": {
    "page_id": "93b2b557b9c74682",
    "url": "https://ncses.nsf.gov/pubs/nsb20214/table/SPBS-31",
@@ -41174,6 +41720,19 @@
    "last_status": "redirect",
    "last_week": "2026-W52",
    "outcome": "failed",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "941c274dab97a381": {
+   "page_id": "941c274dab97a381",
+   "url": "https://ncses.nsf.gov/pubs/nsf25312/section/22852",
+   "first_discovered_at": "2026-12-22T15:00:17.189Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -46706,6 +47265,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "a94b60f0e10550dc": {
+   "page_id": "a94b60f0e10550dc",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-3",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "a95b3245db48479b": {
    "page_id": "a95b3245db48479b",
    "url": "https://ncses.nsf.gov/pubs/ncses25012",
@@ -46935,6 +47507,19 @@
    "clean": false,
    "last_failed_week": null,
    "first_finding_at": "2026-12-16T03:56:00.186Z"
+  },
+  "aa40df3cece44cbd": {
+   "page_id": "aa40df3cece44cbd",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-10",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
   },
   "aa4d75cd401bf62f": {
    "page_id": "aa4d75cd401bf62f",
@@ -48461,6 +49046,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "af20842358a5b688": {
+   "page_id": "af20842358a5b688",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-17",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "af250c6e597349f5": {
    "page_id": "af250c6e597349f5",
    "url": "https://ncses.nsf.gov/pubs/nsb20246/conclusion",
@@ -48668,11 +49266,11 @@
    "page_id": "afdd35d1f32fc49c",
    "url": "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-10",
    "first_discovered_at": "2026-11-30T13:25:19.665Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:59:58.474Z",
+   "last_success_at": "2026-12-22T14:59:58.474Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -48694,6 +49292,19 @@
    "page_id": "afea4978ce7ff3a9",
    "url": "https://ncses.nsf.gov/pubs/nsf23306",
    "first_discovered_at": "2026-10-25T09:49:07.168Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "aff02e4342dd9d6c": {
+   "page_id": "aff02e4342dd9d6c",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-9",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
    "last_attempt_at": null,
    "last_success_at": null,
    "last_status": null,
@@ -49477,6 +50088,19 @@
    "last_status": 200,
    "last_week": "2026-W43",
    "outcome": "success",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "b2e13821fef342c9": {
+   "page_id": "b2e13821fef342c9",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/nsb20197figure-link/2-20",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -50797,6 +51421,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-11-16T11:06:03.933Z"
   },
+  "b7e80be8c54c0905": {
+   "page_id": "b7e80be8c54c0905",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-13",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "b7ef41e76fafaab4": {
    "page_id": "b7ef41e76fafaab4",
    "url": "https://ncses.nsf.gov/search?aois=Science+and+Engineering+Workforce&query=&topics=Non-faculty+Research+Personnel",
@@ -51976,6 +52613,19 @@
    "clean": false,
    "last_failed_week": null,
    "first_finding_at": "2026-12-21T12:09:41.332Z"
+  },
+  "bc046e4dc26cd010": {
+   "page_id": "bc046e4dc26cd010",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-7",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
   },
   "bc04cf46418b3211": {
    "page_id": "bc04cf46418b3211",
@@ -53404,6 +54054,19 @@
    "fail_count": 0,
    "clean": false,
    "first_finding_at": "2026-11-12T10:57:32.186Z",
+   "last_failed_week": null
+  },
+  "c0b47c9f9023ab3e": {
+   "page_id": "c0b47c9f9023ab3e",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-5",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
    "last_failed_week": null
   },
   "c0b67176a36dc224": {
@@ -57070,6 +57733,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-12-09T22:25:18.725Z"
   },
+  "ce352d4655bf9a1d": {
+   "page_id": "ce352d4655bf9a1d",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-5",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "ce40ba42ff302c29": {
    "page_id": "ce40ba42ff302c29",
    "url": "https://ncses.nsf.gov/pow?redirect=%2Fsearch%3Faois%3DScience%2Band%2BEngineering%2BWorkforce%26query%3D%26topics%3DEmployment%2BSector",
@@ -58100,6 +58776,19 @@
    "first_finding_at": "2026-11-10T11:04:26.724Z",
    "last_failed_week": null
   },
+  "d1cdc02b8c0328b6": {
+   "page_id": "d1cdc02b8c0328b6",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-3",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "d1efd3e95887f9b3": {
    "page_id": "d1efd3e95887f9b3",
    "url": "https://ncses.nsf.gov/pubs/nsf23310/figure/3",
@@ -58408,6 +59097,19 @@
    "first_finding_at": "2026-11-02T10:56:57.430Z",
    "last_failed_week": null
   },
+  "d369cc10adb53c6e": {
+   "page_id": "d369cc10adb53c6e",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-4",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "d36ed3bc03229a74": {
    "page_id": "d36ed3bc03229a74",
    "url": "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-40",
@@ -58698,6 +59400,19 @@
    "last_status": "redirect",
    "last_week": "2026-W46",
    "outcome": "failed",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "d4877a6ad27f0e4c": {
+   "page_id": "d4877a6ad27f0e4c",
+   "url": "https://ncses.nsf.gov/pubs/nsf23322/figure/4",
+   "first_discovered_at": "2026-12-22T15:00:17.189Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -59729,6 +60444,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "d8a0a2496e7cdd97": {
+   "page_id": "d8a0a2496e7cdd97",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-19",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "d8a539b2dc9be534": {
    "page_id": "d8a539b2dc9be534",
    "url": "https://ncses.nsf.gov/search?aois=Science+and+Engineering+Workforce&query=&topics=R%26D+Employment",
@@ -59899,6 +60627,19 @@
    "clean": false,
    "last_failed_week": null,
    "first_finding_at": "2026-12-21T19:30:56.981Z"
+  },
+  "d9135551757089bc": {
+   "page_id": "d9135551757089bc",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-7",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
   },
   "d923a41e3a91d7c7": {
    "page_id": "d923a41e3a91d7c7",
@@ -60295,6 +61036,19 @@
    "clean": null,
    "last_failed_week": null
   },
+  "da2f6c552b27b711": {
+   "page_id": "da2f6c552b27b711",
+   "url": "https://ncses.nsf.gov/pubs/nsf23322/section/14074",
+   "first_discovered_at": "2026-12-22T15:00:17.189Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "da374485b4d270fe": {
    "page_id": "da374485b4d270fe",
    "url": "https://ncses.nsf.gov/pubs/nsb20257/table/SDISC-3",
@@ -60304,6 +61058,19 @@
    "last_status": "redirect",
    "last_week": "2026-W52",
    "outcome": "failed",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "da4c492e644dff75": {
+   "page_id": "da4c492e644dff75",
+   "url": "https://ncses.nsf.gov/pubs/nsf23322/section/14073",
+   "first_discovered_at": "2026-12-22T15:00:17.189Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -60351,11 +61118,11 @@
    "page_id": "da6e105b9703211f",
    "url": "https://ncses.nsf.gov/pubs/nsb20243/figure/5",
    "first_discovered_at": "2026-10-29T11:48:22.869Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:58:08.518Z",
+   "last_success_at": "2026-12-22T14:58:08.518Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -61514,6 +62281,19 @@
    "first_finding_at": "2026-10-28T09:37:09.799Z",
    "last_failed_week": null
   },
+  "dea1b118a4d55b6d": {
+   "page_id": "dea1b118a4d55b6d",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-12",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "deaff3c006ee8030": {
    "page_id": "deaff3c006ee8030",
    "url": "https://ncses.nsf.gov/pubs/nsb20227/data/table/SPPS-3",
@@ -61737,6 +62517,19 @@
    "last_status": "redirect",
    "last_week": "2026-W46",
    "outcome": "failed",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "dff7a043bea03bdf": {
+   "page_id": "dff7a043bea03bdf",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-9",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -62099,6 +62892,19 @@
    "last_status": "redirect",
    "last_week": "2026-W46",
    "outcome": "failed",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
+  "e135daf33d08fc6c": {
+   "page_id": "e135daf33d08fc6c",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/nsb20197figure-link/2-1",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -62832,6 +63638,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-12-07T23:18:51.648Z"
   },
+  "e377f93fef3be9bc": {
+   "page_id": "e377f93fef3be9bc",
+   "url": "https://ncses.nsf.gov/pubs/nsf23328/figure/1",
+   "first_discovered_at": "2026-12-22T15:00:17.189Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "e37c577aa97810cb": {
    "page_id": "e37c577aa97810cb",
    "url": "https://ncses.nsf.gov/browse-library?contentType=Data+Tables&dataCollection=SESTAT%3A+Characteristics+of+Scientists+and+Engineers+in+the+United+States",
@@ -62914,6 +63733,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-12-21T19:29:31.746Z"
   },
+  "e3b17713275f3fe5": {
+   "page_id": "e3b17713275f3fe5",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/table-link/S2-16",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "e3b9dc8081fdac33": {
    "page_id": "e3b9dc8081fdac33",
    "url": "https://ncses.nsf.gov/pubs/nsb20214/table/SPBS-65",
@@ -62981,6 +63813,19 @@
    "fail_count": 0,
    "clean": false,
    "first_finding_at": "2026-11-11T10:48:05.428Z",
+   "last_failed_week": null
+  },
+  "e3e08d05f065274a": {
+   "page_id": "e3e08d05f065274a",
+   "url": "https://ncses.nsf.gov/pubs/nsb20211/data/table/SK12-33",
+   "first_discovered_at": "2026-12-22T14:58:27.870Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
    "last_failed_week": null
   },
   "e3ea21a132840615": {
@@ -63703,11 +64548,11 @@
    "page_id": "e668a98f7b35a1f2",
    "url": "https://ncses.nsf.gov/pubs/nsb20227/introduction",
    "first_discovered_at": "2026-11-16T14:03:25.073Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:56:44.201Z",
+   "last_success_at": "2026-12-22T14:56:44.201Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -63716,11 +64561,11 @@
    "page_id": "e66dd847b6437b95",
    "url": "https://ncses.nsf.gov/pubs/nsb20211/table/SK12-33",
    "first_discovered_at": "2026-11-30T22:58:17.732Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:58:21.947Z",
+   "last_success_at": "2026-12-22T14:58:21.947Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -65498,6 +66343,19 @@
    "last_failed_week": null,
    "first_finding_at": "2026-11-25T14:47:58.212Z"
   },
+  "edcaeea75a6d86e7": {
+   "page_id": "edcaeea75a6d86e7",
+   "url": "https://ncses.nsf.gov/pubs/nsb20197/figure-link/2-15",
+   "first_discovered_at": "2026-12-22T14:58:44.096Z",
+   "last_attempt_at": null,
+   "last_success_at": null,
+   "last_status": null,
+   "last_week": null,
+   "outcome": "never_scanned",
+   "fail_count": 0,
+   "clean": null,
+   "last_failed_week": null
+  },
   "edcff824ba40a81d": {
    "page_id": "edcff824ba40a81d",
    "url": "https://ncses.nsf.gov/indicators/states/help",
@@ -66733,11 +67591,11 @@
    "page_id": "f1e77b19f82f6965",
    "url": "https://ncses.nsf.gov/pubs/nsb20225/table/RD-18",
    "first_discovered_at": "2026-11-15T07:48:56.082Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:59:15.835Z",
+   "last_success_at": "2026-12-22T14:59:15.835Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -67179,11 +68037,11 @@
    "page_id": "f36670b003fca5da",
    "url": "https://ncses.nsf.gov/pubs/nsb20257/table/SDISC-13",
    "first_discovered_at": "2026-10-24T12:57:49.758Z",
-   "last_attempt_at": null,
+   "last_attempt_at": "2026-12-22T14:58:03.346Z",
    "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_status": "redirect",
+   "last_week": "2026-W52",
+   "outcome": "failed",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -68264,11 +69122,11 @@
    "page_id": "f7eaf324f13f1b3a",
    "url": "https://ncses.nsf.gov/pubs/nsf25330/section/23928",
    "first_discovered_at": "2026-12-22T12:00:50.490Z",
-   "last_attempt_at": null,
+   "last_attempt_at": "2026-12-22T14:59:11.177Z",
    "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_status": "redirect",
+   "last_week": "2026-W52",
+   "outcome": "failed",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -68358,11 +69216,11 @@
    "page_id": "f852b5c602d55672",
    "url": "https://ncses.nsf.gov/pubs/nsb20212/table/SLBR-1",
    "first_discovered_at": "2026-10-24T14:56:16.377Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:57:44.418Z",
+   "last_success_at": "2026-12-22T14:57:44.418Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -69326,11 +70184,11 @@
    "page_id": "fb3f18c9f09bc432",
    "url": "https://ncses.nsf.gov/pubs/nsb20214/data/table/SPBS-47",
    "first_discovered_at": "2026-12-03T08:59:22.667Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:58:32.617Z",
+   "last_success_at": "2026-12-22T14:58:32.617Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
@@ -69393,11 +70251,11 @@
    "page_id": "fbaffa58a61b7d79",
    "url": "https://ncses.nsf.gov/pubs/nsb20221/figure/8",
    "first_discovered_at": "2026-12-22T11:57:23.386Z",
-   "last_attempt_at": null,
-   "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_attempt_at": "2026-12-22T14:56:31.442Z",
+   "last_success_at": "2026-12-22T14:56:31.442Z",
+   "last_status": 200,
+   "last_week": "2026-W52",
+   "outcome": "success",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null

@@ -1,0 +1,106 @@
+{
+ "runId": "2026-12-22T14-56-16-558Z-105e2f",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T14:56:17.220Z",
+ "scanned": [
+  "2dc30227fd7dd847",
+  "fbaffa58a61b7d79",
+  "7dc763c9ae566915",
+  "e668a98f7b35a1f2",
+  "0689baac75d3fc5b",
+  "28a935f4a13c84d6",
+  "4aa1a6161f34cc39",
+  "f852b5c602d55672",
+  "1e47e5d90432764b",
+  "da6e105b9703211f",
+  "e66dd847b6437b95",
+  "fb3f18c9f09bc432",
+  "5bd0785f7478d37b",
+  "13e1513758f53bf5",
+  "f1e77b19f82f6965",
+  "6078a3c63f5f73b4",
+  "afdd35d1f32fc49c",
+  "7f9bf40ca5237fa4"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2906,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.src.isr.umich.edu/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-5"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 18,
+  "resources": 18,
+  "images": 18,
+  "standards": 6,
+  "link-check": 18,
+  "deprecated-html": 2,
+  "security": 2,
+  "plain-language": 10,
+  "third-party": 5,
+  "tech": 2,
+  "alfa": 8,
+  "public-interest": 2,
+  "sustainability": 2,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 18,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 7,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T15:01:03.026Z"
+}
