@@ -1,0 +1,233 @@
+{
+ "runId": "2026-12-22T12-59-43-485Z-937fcd",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T12:59:44.132Z",
+ "scanned": [
+  "9f5ac2c62cafec2c",
+  "08a233213b7aa297",
+  "b88b29d6d02b4351",
+  "63690ebe7cd91097",
+  "20f79b09c407bcf6",
+  "03515341586eb45d",
+  "54c3d80f76f4db0a",
+  "d514acaf0795b57f",
+  "5ea47780ffd152f6",
+  "591344e0d7a60d90",
+  "b8f2a63e4ab13423",
+  "312527100722be1b",
+  "abd49104ac58bbba",
+  "eccd5e45c5ee6bd8",
+  "9cc62f463cd264d6",
+  "0ef8243f57734cd3",
+  "b403550ac4602bb9",
+  "04dd81715803c74d",
+  "66273cc92bc89295",
+  "0a17e7c90b2338a8",
+  "efc960bf20cd65a9",
+  "fc085646eb56c28c",
+  "53be717556c30391",
+  "21319d4451cb4cce"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 314,
+  "checked": 314,
+  "brokenCount": 16,
+  "broken": [
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/idbr-instrument-development-biological-research/9187/nsf07-568/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf14-521/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/idbr-instrument-development-biological-research/9187/nsf07-568/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf14-521/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/funding/cpath_faq.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpath-cise-pathways-revitalized-undergraduate-computing-education/500025/nsf09-528"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/funding/CPATH2007awardsfinal.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpath-cise-pathways-revitalized-undergraduate-computing-education/500025/nsf09-528"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/funding/CPATH2008awardsfinal.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpath-cise-pathways-revitalized-undergraduate-computing-education/500025/nsf09-528"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cise/funding/CPATH2009awards.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cpath-cise-pathways-revitalized-undergraduate-computing-education/500025/nsf09-528"
+    ]
+   },
+   {
+    "url": "http://spoofer.cmand.org/index.php",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf14-521/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf14-521/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oci/taskforces/TaskForceReport_CampusBridging.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf14-521/solicitation"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-priorities-opportunities"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_I9e2L_TMRbmu9NNXJ9H1Jg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-priorities-opportunities"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2021/nsf21509/nsf21509.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-priorities-opportunities"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_zuWAky4AR7SBTv_MX_wCCA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/chip-design-hub-program-webinar/2024-01-22"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_h5TX11w8TIiZ4wwW_GNTTQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/chat-live-researchers-aboard-antarctic-icebreaker"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2022/08/08-2022-OSTP-Public-Access-Memo.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-supporting-open-polar-research-software/nsf23-053"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/geo-ci/index.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-supporting-open-polar-research-software/nsf23-053"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 17,
+  "plain-language": 15,
+  "resources": 24,
+  "images": 24,
+  "standards": 8,
+  "link-check": 24,
+  "tech": 2,
+  "lighthouse": 5,
+  "public-interest": 4,
+  "deprecated-html": 2,
+  "third-party": 2,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T13:04:18.874Z"
+}
