@@ -1,0 +1,135 @@
+{
+ "runId": "2026-12-22T11-55-54-263Z-440b8b",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T11:55:56.565Z",
+ "scanned": [
+  "3c24483a4306ff84",
+  "f9bb46bfcbb330e5",
+  "e09c06034a7d26f0",
+  "93fac5975fea3eba",
+  "a0d5a9616d0e4612",
+  "a5069d6c77dc544b",
+  "a27ed1730195a7af",
+  "7fea22c234c5b7c3",
+  "10868a0a5e530bb6",
+  "39d0a28bdbf46d47",
+  "3481710b570aab7a",
+  "cb5882c4a18a49dc",
+  "56151087783cd480",
+  "06ef2e4277d6ecb3",
+  "2dba7e7fffa644f0",
+  "b1b900cbf8325594",
+  "d9da2b40678203c4",
+  "612e049b06a16867",
+  "2510fe44ceb458d7",
+  "87c6218e475a7ce2",
+  "33f0d6a472265363",
+  "a403c67421a29b9c",
+  "34a45dfaa702f1c5"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2400,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "http://www.crsp.org.cn/pdf/csi_2018.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/references"
+    ]
+   },
+   {
+    "url": "https://www.pewresearch.org/fact-tank/2019/03/22/public-confidence-in-scientists-has-remained-stable-for-decades/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/references"
+    ]
+   },
+   {
+    "url": "https://nas-sites.org/americasclimatechoices/more-resources-on-climate-change/climate-change-evidence-and-causes/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/references"
+    ]
+   },
+   {
+    "url": "https://www.wissenschaft-im-dialog.de/en/our-projects/science-barometer/science-barometer-2018/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20207/references"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "plain-language": 11,
+  "resources": 23,
+  "images": 23,
+  "link-check": 23,
+  "alfa": 12,
+  "standards": 11,
+  "security": 2,
+  "third-party": 5,
+  "lighthouse": 4,
+  "deprecated-html": 2,
+  "public-interest": 4,
+  "sustainability": 2,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 7,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T12:02:38.997Z"
+}
