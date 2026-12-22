@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-12-21T21:17:00.388Z",
+ "updatedAt": "2026-12-22T19:37:48.666Z",
  "links": {
   "http://ncses.nsf.gov/pubs/nsf23300/": {
    "status": 0,
@@ -958,12 +958,13 @@
    "status": 0,
    "reason": "ECONNRESET",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W44",
-    "2026-W45"
+    "2026-W45",
+    "2026-W52"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://ncses.nsf.gov/surveys/earned-doctorates/2023"
    ]
@@ -1010,7 +1011,9 @@
     "https://ncses.nsf.gov/pubs/nsb20262",
     "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-32",
     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-14",
-    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-20"
+    "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-20",
+    "https://ncses.nsf.gov/pubs/nsb20224/supplemental-tables",
+    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-30"
    ]
   },
   "http://ncses.nsf.gov/search?aois=STEM+Education&query=&topics=Family+Characteristics": {
@@ -1589,17 +1592,18 @@
    ]
   },
   "http://uis.unesco.org/sites/default/files/documents/education-statistics-faqs-2018-en.pdf": {
-   "status": 404,
-   "reason": "HTTP 404",
+   "status": 0,
+   "reason": "ECONNRESET",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W45",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20223/figure/HED-31"
+    "https://ncses.nsf.gov/pubs/nsb20197/international-s-e-higher-education"
    ]
   },
   "https://ec.europa.eu/eurostat/web/education-and-training/data/database": {
@@ -1689,14 +1693,15 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W45",
-    "2026-W49"
+    "2026-W49",
+    "2026-W52"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
-    "https://ncses.nsf.gov/surveys/early-career-doctorates/2017"
+    "https://ncses.nsf.gov/surveys/earned-doctorates/2023"
    ]
   },
   "https://ncsesdata.nsf.gov/herd/2015/html/HERD2015_DST_13.html": {
@@ -2502,7 +2507,8 @@
    ],
    "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsf22300/table/26"
+    "https://ncses.nsf.gov/pubs/nsf22300/table/26",
+    "https://ncses.nsf.gov/surveys/earned-doctorates/2023"
    ]
   },
   "https://www.ice.gov/doclib/sevis/pdf/sevisBTN2022.pdf": {
@@ -2658,7 +2664,8 @@
    ],
    "weeksBroken": 5,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-3"
+    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-3",
+    "https://ncses.nsf.gov/pubs/nsb20244/data/table/SPPS-5"
    ]
   },
   "https://gssdataexplorer.norc.org/variables/3507/vshow": {
@@ -3948,7 +3955,229 @@
    ],
    "weeksBroken": 1,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsf23320/figure/2"
+    "https://ncses.nsf.gov/pubs/nsf23320/figure/2",
+    "https://ncses.nsf.gov/pubs/nsf23322"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/rdas": {
+   "status": 502,
+   "reason": "HTTP 502",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/surveys/earned-doctorates/2023"
+   ]
+  },
+  "http://www.crsp.org.cn/pdf/csi_2018.pdf": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20207/references"
+   ]
+  },
+  "https://www.pewresearch.org/fact-tank/2019/03/22/public-confidence-in-scientists-has-remained-stable-for-decades/": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20207/references"
+   ]
+  },
+  "https://nas-sites.org/americasclimatechoices/more-resources-on-climate-change/climate-change-evidence-and-causes/": {
+   "status": 0,
+   "reason": "ECONNRESET",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20207/references"
+   ]
+  },
+  "https://www.wissenschaft-im-dialog.de/en/our-projects/science-barometer/science-barometer-2018/": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20207/references"
+   ]
+  },
+  "https://beta.bls.gov/dataViewer/view/timeseries/CMU2010000000000D": {
+   "status": 0,
+   "reason": "ENOTFOUND",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsf23322"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab003-1.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab003-5.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab001-6.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab001-7.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab003-3.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+   ]
+  },
+  "https://ncses.nsf.gov/pubs/nsb20197/GSS%202017": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/international-s-e-higher-education"
+   ]
+  },
+  "https://www.nap.edu/read/25257/chapter/5": {
+   "status": 503,
+   "reason": "HTTP 503",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab004-5.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/trends-in-undergraduate-and-graduate-s-e-degree-awards"
+   ]
+  },
+  "https://nces.ed.gov/programs/coe/indicator_tta.asp": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/trends-in-undergraduate-and-graduate-s-e-degree-awards"
+   ]
+  },
+  "https://www.nap.edu/catalog/25257/minority-serving-institutions-americas-underutilized-resource-for-strengthening-the-stem": {
+   "status": 0,
+   "reason": "timeout",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+   ]
+  },
+  "https://www.aplu.org/about-us/history-of-aplu/what-is-a-land-grant-university/index.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20197/trends-in-undergraduate-and-graduate-s-e-degree-awards"
    ]
   }
  }
