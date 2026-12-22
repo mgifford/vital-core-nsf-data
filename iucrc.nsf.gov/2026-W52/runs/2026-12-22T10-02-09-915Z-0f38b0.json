@@ -1,0 +1,161 @@
+{
+ "runId": "2026-12-22T10-02-09-915Z-0f38b0",
+ "week": "2026-W52",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T10:02:10.587Z",
+ "scanned": [
+  "2cfa44ab869bef19",
+  "789090050aa8462a",
+  "9212677a4fa1fea1",
+  "f0aaac923ca168e3",
+  "1969de495e88916a",
+  "669039965070489c",
+  "bdf32fd9a1ccfa86",
+  "51be754c54945aeb",
+  "53afd17962d23421",
+  "681e71c352c6327d",
+  "07a649197d8cebed",
+  "e09249c1fb565a55",
+  "715b37bb5a97e96d",
+  "bf2665a589266a3b",
+  "1e875ad20189815f",
+  "38a755bc087a46e3",
+  "12d33aa143cda61d",
+  "203d82ff99d62ae4",
+  "3d60f0b7dd49562d",
+  "8567f6dd7035b14f",
+  "01ff38c2a829ed27",
+  "6dfaa349496a376a",
+  "a84a4674073a0d29",
+  "47fb30f3fb860e81",
+  "ce39adf7089f18e6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 202,
+  "checked": 202,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://info.bwc.ohio.gov/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-disruptive-musculoskeletal-innovations"
+    ]
+   },
+   {
+    "url": "http://www.janssen.com/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/advanced-mammalian-biomanufacturing-innovation-center"
+    ]
+   },
+   {
+    "url": "https://www.analog.com/en/index.html",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/integrated-power-management-circuits-and-systems---power-one-ic"
+    ]
+   },
+   {
+    "url": "https://ops.fhwa.dot.gov/weather/q1_roadimpact.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/achievements/test-helps-rubber-meet-the-road"
+    ]
+   },
+   {
+    "url": "https://www.keurigdrpepper.com/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-bioplastics-and-biocomposites"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies"
+    ]
+   },
+   {
+    "url": "http://www.ststnett.no/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-cybersecurity-analytics-and-automation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "alfa": 13,
+  "resources": 23,
+  "images": 23,
+  "public-interest": 5,
+  "link-check": 23,
+  "standards": 13,
+  "tech": 4,
+  "plain-language": 13,
+  "security": 3,
+  "third-party": 3,
+  "sustainability": 2,
+  "lighthouse": 1,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T10:04:39.844Z"
+}
