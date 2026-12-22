@@ -1,0 +1,308 @@
+{
+ "runId": "2026-12-22T16-04-44-395Z-6fe30c",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T16:04:47.632Z",
+ "scanned": [
+  "c2c6018c1bcd5320",
+  "ffc7d1b64060aa2b",
+  "5872c2accb5785b6",
+  "a8cd7a2925ce3f0b",
+  "afd5d6d473e84df7",
+  "080e419886eebf5b",
+  "2c8bdfdc5c65420f",
+  "b0770b57c7448eb9",
+  "2f480719eb6c3474",
+  "9c5acb86e838d096",
+  "0cbbe061375e36db",
+  "ac784bdc165715b5",
+  "73e346e24b68e410",
+  "134a9f755a1e7360",
+  "1c452d8e3256983e",
+  "93a8c591d7d30fd7",
+  "e16f02af3daca8fc",
+  "9670ceb53c6e90d7",
+  "f1d5cac3775272b4",
+  "6aa9ff0aabb8d1c2",
+  "16d80612555b1ec7",
+  "21a8e87fdf876cbd",
+  "467feebd9bffad90",
+  "556d1cda55420d83",
+  "e94045fbf34f1eb3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 309,
+  "checked": 309,
+  "brokenCount": 25,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_ICy042ZyTtylN3bhME58MQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/astronomy-astrophysics-advisory-committee-november-2024"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf12070",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf12-499/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf12-499/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ice-coring-drilling-services-office-polar-programs/503228/nsf08-555/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.niaid.nih.gov/researchfunding/grant/Pages/aag.aspx",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf12-499/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.neonscience.org/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-research-coordination-networks-rcns-driving-convergent/nsf19-031"
+    ]
+   },
+   {
+    "url": "http://nih.gov/",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf12-499/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf12-499/solicitation",
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/12819/nsf09-505/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ice-coring-drilling-services-office-polar-programs/503228/nsf08-555/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf12-499/solicitation",
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/12819/nsf09-505/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.cdc.gov/tuskegee/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/camden-south-carolina-chelsea-massachusetts-behavioral"
+    ]
+   },
+   {
+    "url": "http://www07.grants.gov/applicants/app_help_reso.jsp",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/bigdata-critical-techniques-technologies-methodologies-advancing/504767/nsf12-499/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/pire-2006-se-docs-by-inst.xls",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/12819/nsf09-505/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/12819/nsf09-505/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2006/nsf06204/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/12819/nsf09-505/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/1997/nsf97153/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/12819/nsf09-505/solicitation"
+    ]
+   },
+   {
+    "url": "http://aoprals.state.gov/content.asp?content_id=184",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pire-partnerships-international-research-education/12819/nsf09-505/solicitation"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-priorities-opportunities/2021-01-13"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_I9e2L_TMRbmu9NNXJ9H1Jg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-priorities-opportunities/2021-01-13"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_TwZ02aYuQMCGvojc5M5sDA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/edu-core-research-program-10th-anniversary-speaker-series/2023-09-14"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2021/nsf21509/nsf21509.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-priorities-opportunities/2021-01-13"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2022/08/09/fact-sheet-chips-and-science-act-will-lower-costs-create-jobs-strengthen-supply-chains-and-counter-china/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-rise-centers-research-excellence-science-technology-research/nsf23-565/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2022/04/04-2022-OSTP_IOTF_Report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-rise-centers-research-excellence-science-technology-research/nsf23-565/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.energy.gov/policy/energy-earthshots-initiative",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/crest-rise-centers-research-excellence-science-technology-research/nsf23-565/solicitation"
+    ]
+   },
+   {
+    "url": "http://scarsale.tamu.edu/archives/workshops/FASTDRILL.pdf/view",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ice-coring-drilling-services-office-polar-programs/503228/nsf08-555/solicitation"
+    ]
+   },
+   {
+    "url": "http://salegos-scar.montana.edu/docs/Literaturedocs/access_drill_2col.pdf",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ice-coring-drilling-services-office-polar-programs/503228/nsf08-555/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nationalacademies.org/our-work/societal-experts-action-network",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/camden-south-carolina-chelsea-massachusetts-behavioral"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "resources": 25,
+  "images": 25,
+  "standards": 9,
+  "link-check": 25,
+  "sustainability": 2,
+  "deprecated-html": 3,
+  "lighthouse": 5,
+  "alfa": 13,
+  "plain-language": 10,
+  "third-party": 3,
+  "security": 5,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T16:09:32.409Z"
+}
