@@ -1,0 +1,103 @@
+{
+ "runId": "2026-12-22T12-59-51-072Z-488571",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T12:59:52.280Z",
+ "scanned": [
+  "bdadb23c3ed8f7fc",
+  "5014882be08856dd",
+  "d2cd44b5ae0f8072",
+  "b19d2052a57dd391",
+  "0b3a1ce9f93cb371",
+  "202454995beef2a9",
+  "9f413bf69cea836b",
+  "546d5bae4d4695b4",
+  "5b77e654c6cb84da",
+  "fb97408d411475d9",
+  "d00848ff5b07d8d8",
+  "76bc66a405d8163e",
+  "3f2db69b9c8db54a",
+  "1cf3f387683b2639",
+  "87a29a7a3038728d",
+  "3332d886c92b66f2",
+  "2de1512f0b2b2e99",
+  "478a973986cadeb5",
+  "29590482866e48f3",
+  "0094d9d9b04201bd",
+  "6d1b5988714a22b8",
+  "60316c7020f985df",
+  "08c9405a4eb00d30",
+  "ed28e21ce5644a99",
+  "cd488e2cd1ba7292"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2674,
+  "checked": 500,
+  "brokenCount": 0,
+  "broken": []
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "axe": 25,
+  "plain-language": 14,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "deprecated-html": 4,
+  "standards": 11,
+  "third-party": 11,
+  "alfa": 16,
+  "tech": 7,
+  "security": 3,
+  "lighthouse": 3
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T13:05:09.187Z"
+}
