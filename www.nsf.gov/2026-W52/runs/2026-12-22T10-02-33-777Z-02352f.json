@@ -1,0 +1,231 @@
+{
+ "runId": "2026-12-22T10-02-33-777Z-02352f",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T10:02:34.288Z",
+ "scanned": [
+  "d70397167c12f6eb",
+  "e2040903e6a78c58",
+  "eb144ef40f4c89fb",
+  "16c0b452b634315b",
+  "91514acfa80b7436",
+  "0212653929699d1d",
+  "85b5960e7c254b23",
+  "46a65d00f5d128e2",
+  "0b957019a394cec5",
+  "cb54f821e214a801",
+  "e4fd94e0717b8c97",
+  "ee6602ab3f75ea94",
+  "32ae112f8f5f508e",
+  "fa101f52c47cfb2b",
+  "5d1f1eb432938f36",
+  "d598cc0910081ba2",
+  "a28a183c126a806e",
+  "7b14f453a41561f4",
+  "114bce5a3050ffbf",
+  "9058f61ad604b0bc",
+  "66fed27c9ef16b18",
+  "9c0e2ced50ef5746",
+  "e5fc5da9efa99296",
+  "545601362cf18c83",
+  "50a1ff2ee40e110b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 339,
+  "checked": 339,
+  "brokenCount": 16,
+  "broken": [
+   {
+    "url": "https://research.gatech.edu/new-framework-measuring-stability-during-walking",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/researchers-develop-integrated-method-measure-stability"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_gaIuuXQMRfySDw1TFZ4Myw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/design-sustainability-computing-webinar"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf13-539/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf13-539/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf13-539/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2018/12/STEM-Education-Strategic-Plan-2018.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-convergence-accelerator-pilot-nsf-c-accel/nsf19-050"
+    ]
+   },
+   {
+    "url": "https://www.performance.gov/CAP/CAP_goals.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-convergence-accelerator-pilot-nsf-c-accel/nsf19-050"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/briefings-statements/cea-report-addressing-americas-reskilling-challenge",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-convergence-accelerator-pilot-nsf-c-accel/nsf19-050"
+    ]
+   },
+   {
+    "url": "http://www07.grants.gov/applicants/app_help_reso.jsp",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf13-539/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/ear/resubmission_policy.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hydrologic-sciences/13684/nsf22-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://egis.hud.gov/TDAT/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hydrologic-sciences/13684/nsf22-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.gida-global.org/care",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hydrologic-sciences/13684/nsf22-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.saferfederalworkforce.gov/contractors/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hydrologic-sciences/13684/nsf22-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hydrologic-sciences/13684/nsf22-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItdOGppj8uHM04dhIgKp1bCgthGtaaF94",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/january-7-2025-ear-postdoctoral-fellowship-office-hours/2025-01-07"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_ihbu7M8uTYG1GQjf0F6YHw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/postponed-astronomy-astrophysics-advisory-committee-january/2025-01-31"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "deprecated-html": 4,
+  "resources": 23,
+  "images": 23,
+  "lighthouse": 2,
+  "link-check": 23,
+  "alfa": 11,
+  "plain-language": 11,
+  "standards": 9,
+  "third-party": 5,
+  "public-interest": 1,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T10:06:42.440Z"
+}
