@@ -1,0 +1,480 @@
+{
+ "runId": "2026-12-22T11-55-23-660Z-0a1a9b",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T11:55:24.723Z",
+ "scanned": [
+  "e185b4e27918763a",
+  "05eab8364b04a141",
+  "7b684431cc54f3b3",
+  "bed20ba331751e44",
+  "31b8281bf6978155",
+  "a098f4ac53b4db79",
+  "5626261e8902c2d4",
+  "7aa7890eb6931520",
+  "baf6c3e29b994a43",
+  "44461fee94cd25a7",
+  "d115274be27901af",
+  "2e3f8fd5e81c595b",
+  "ee1c109512ed7ec2",
+  "6d0aae94da79a086",
+  "2e83e4cf1a02b1cf",
+  "56f89fabf51b63be",
+  "5e9cc09584950a7e",
+  "07630704937fe285",
+  "9fffd57b77504ce7",
+  "4d762f1629afc0d3",
+  "436be18a61061c51",
+  "e6fe625407e13ea3",
+  "42fef47de1b426b1",
+  "039474405cb4ab71",
+  "45c58d9198d6eb3f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 343,
+  "checked": 343,
+  "brokenCount": 47,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/sbe/sbe_2020/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-interdisciplinary-research-across-sbe-sciences/nsf12-123"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_JBI9nvj0RAOnNBCyYMkzVA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/astronomy-astrophysics-advisory-committee-meeting/2025-08-15"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/eapsi/2017/2017_australia_eapsi_handbook.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/eapsi/2017/2017_eapsi_program_dates.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/eapsi/2017/2017_japan_eapsi_handbook.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/eapsi/2017/2017_china_eapsi_handbook.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/eapsi/2017/2017_korea_eapsi_handbook.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/eapsi/2017/2017_taiwan_eapsi_handbook.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/eapsi/2017/2017_new_zealand_eapsi_handbook.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oise/eapsi/2017/2017%20Singapore%20EAPSI%20Handbook.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "http://eapsi.kusco.org/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "https://www.science.org.au/east-asia-and-pacific-summer-institutes-eapsi-program-us-graduate-students",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eapsi-east-asia-pacific-summer-institutes-us-graduate-students/5284/nsf13-593"
+    ]
+   },
+   {
+    "url": "http://www.informalscience.org/research/what-important-gaps-informal-stem-education-research",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf17-573/solicitation"
+    ]
+   },
+   {
+    "url": "http://informalscience.org/evaluation/evaluation-resources/pi-guide",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf17-573/solicitation"
+    ]
+   },
+   {
+    "url": "http://informalscience.org/documents/Eval_Framework.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf17-573/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf13127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf17-573/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf17-573/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf17-573/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/aisl-advancing-informal-stem-learning/504793/nsf17-573/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/funding/initiatives/regional-innovation-engines/funding-opportunity-deadlines",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-engines-office-hours-resume-today"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_KmorC00OTia_R7PsyLDc5Q",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-sbirsttr-dynamic-discussion-awardee-lessons-translation/2026-05-11"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/Definitions/definitions.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/Phase_II/phase_ii.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/Phase_II/Cooperative_Agreement/cooperative_agreement.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/EL/el.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/BT/bt.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/IT/it.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/AM/am.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_MeDjgvWWTkWTBLY6yFiWHA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/office-hours-intro-nsf-exlent"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_eucLXWphSu6S1aOsPCtSdQ?",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/office-hours-intro-nsf-exlent"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/nsci/)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-software-infrastructure-sustained-innovation-si2-program/nsf17-126"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/about/congress/reports/nsf_big_ideas.pdf)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-software-infrastructure-sustained-innovation-si2-program/nsf17-126"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/oac/advisory.jsp)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-software-infrastructure-sustained-innovation-si2-program/nsf17-126"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/oac/ci2030/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-software-infrastructure-sustained-innovation-si2-program/nsf17-126"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_kBSE3vBfQtK_29BH3DBdqw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/smart-health-frontiers-precision-medicine-through/2024-07-16"
+    ]
+   },
+   {
+    "url": "https://ezone.iitp.kr/main/main",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-special-guidelines-submitting-collaborative-proposals-under"
+    ]
+   },
+   {
+    "url": "http://www.eng.nsf.gov/sbirspecs/Award_Req/award_req.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer-program-fy-2011/5527/nsf03-535/solicitation"
+    ]
+   },
+   {
+    "url": "http://gsaxcess.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/policies/pappg/23-1/ch-9-recipient-standards"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 2,
+  "axe": 23,
+  "alfa": 10,
+  "resources": 23,
+  "images": 23,
+  "security": 5,
+  "link-check": 23,
+  "plain-language": 11,
+  "third-party": 5,
+  "tech": 2,
+  "lighthouse": 1,
+  "standards": 12,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T11:59:34.788Z"
+}
