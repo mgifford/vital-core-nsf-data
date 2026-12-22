@@ -1,0 +1,460 @@
+{
+ "runId": "2026-12-22T17-16-06-242Z-3c3dbf",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T17:16:09.328Z",
+ "scanned": [
+  "cc770c71ad4c0275",
+  "a3b741337e7073d8",
+  "f810d996dcb67a6b",
+  "32f513cd0fd8bf59",
+  "085b93bc2903a454",
+  "c323fa44f8fc6426",
+  "ab4578caf9856763",
+  "e23b96bb75f4023a",
+  "01003ae711ec7a70",
+  "760bf08e69dffcec",
+  "1f4b34a9092a520e",
+  "944c9676d921acef",
+  "90f4fc183fa18f5d",
+  "5c9821e2b17b6693",
+  "5a4f9f86a17c86f2",
+  "4fda901e2b834690",
+  "f2e421827dd781ed",
+  "cb631b20024e0cbd",
+  "81baf637bc4a6caf",
+  "94915541c91e6b44",
+  "819aede19fae8145",
+  "09e219cc564bd273",
+  "edaf3429b5aef747",
+  "66f15c70b55d0a5f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 421,
+  "checked": 421,
+  "brokenCount": 44,
+  "broken": [
+   {
+    "url": "http://sbi.utk.edu./",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation"
+    ]
+   },
+   {
+    "url": "http://arcss.colorado.edu/arcss/protocol/protocol.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/arctic/res_log_sup.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation",
+     "https://www.nsf.gov/funding/opportunities/arch-ddrig-archaeology-program-doctoral-dissertation-research/505076/nsf15-554/solicitation",
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf20-591/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/arctic/conduct.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation"
+    ]
+   },
+   {
+    "url": "http://gcmd.gsfc.nasa.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation",
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/opp/ipy/ipyinfo.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.us-ipy.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/initiative/committee-on-the-organization-and-management-of-research-in-astronomy-and-astrophysics",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/events/astronomy-astrophysics-advisory-committee-meeting-january/2026-01-29"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/bcs/arch/SAA_Data_Management_Plan_Guidance.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/arch-ddrig-archaeology-program-doctoral-dissertation-research/505076/nsf15-554/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.saa.org/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/arch-ddrig-archaeology-program-doctoral-dissertation-research/505076/nsf15-554/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2015/nsf15554/htts://www.grants.gov/web/grants/applicants.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/arch-ddrig-archaeology-program-doctoral-dissertation-research/505076/nsf15-554/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/arch-ddrig-archaeology-program-doctoral-dissertation-research/505076/nsf15-554/solicitation",
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf20-591/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.arcus.org/ARCSS",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/arch-ddrig-archaeology-program-doctoral-dissertation-research/505076/nsf15-554/solicitation",
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.arcus.org/guidelines",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbi-western-arctic-shelf-basin-interactions-iii/501012/nsf07-532/solicitation"
+    ]
+   },
+   {
+    "url": "https://cecas.clemson.edu/airqualitylab/instruments/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/geo/research-infrastructure"
+    ]
+   },
+   {
+    "url": "https://projectreporter.nih.gov/Reporter_Viewsh.cfm?sl=14E8C00D468AC0D67598B8961CAA4A01A2FFCEB861BF",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eeid-ecology-evolution-infectious-diseases/5269/nsf23-616"
+    ]
+   },
+   {
+    "url": "https://cris.nifa.usda.gov/cgi-bin/starfinder/0?path=fastlink1.txt&id=anon&pass=&search=(GC=A1222)&format=WEBTITLESGIY",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eeid-ecology-evolution-infectious-diseases/5269/nsf23-616"
+    ]
+   },
+   {
+    "url": "https://haarp.gi.alaska.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/geo/research-infrastructure"
+    ]
+   },
+   {
+    "url": "https://www.sam.gov/portal/public/SAM",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/Webinar/SBIR-STTR.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/n1/N1AddInst.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.sbir.gov/registration",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.sbir.gov/registration/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/topicshome.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2015/nsf15545/finalView.do?dispatch=display&pubID=106157",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/definitions.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/phase_I.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/documents/PhaseI_Budget_Guide.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/Sample_Postdoc_Mentoring_Plan.doc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/CommercialHistoryTemplate.xls",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2014/nsf14043/nsf14043.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.oig.nsf.gov/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/oig/hotline_form.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIscuGorjMuE3vKEyUAYUEUsn0bdFzrDxY",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cope-coastlines-people-hubs-research-broadening-participation/updates/94713"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIscOivqz4rGTv7mSEHktrqd7hTb6Lf2SM",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cope-coastlines-people-hubs-research-broadening-participation/updates/94713"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsc-2tqzwqE_vjc77W70HTj0e04U5LKKs",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cope-coastlines-people-hubs-research-broadening-participation/updates/94713"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsdumsrD4jHmmSPkjcIMnF9w-R5Niv4CI",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cope-coastlines-people-hubs-research-broadening-participation/updates/94713"
+    ]
+   },
+   {
+    "url": "https://iupdate.dnb.com/iUpdate/getUserInfo.htm",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sttr-small-business-technology-transfer/505195/nsf15-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/cise/bpc/White_Paper.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf20-591/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/bpc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf20-591/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 8,
+  "resources": 21,
+  "images": 21,
+  "standards": 11,
+  "link-check": 21,
+  "third-party": 5,
+  "plain-language": 9,
+  "deprecated-html": 2,
+  "security": 4,
+  "public-interest": 2,
+  "tech": 1,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T17:19:34.119Z"
+}
