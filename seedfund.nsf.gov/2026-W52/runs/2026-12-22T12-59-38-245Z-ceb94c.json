@@ -1,0 +1,154 @@
+{
+ "runId": "2026-12-22T12-59-38-245Z-ceb94c",
+ "week": "2026-W52",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T12:59:39.086Z",
+ "scanned": [
+  "df4c49e4e02409fc",
+  "54f9cd34d6025623",
+  "9e9149ba05457633",
+  "66515e808046f31e",
+  "0d062ee67a13c2c6",
+  "9f6db4a81e8a6029",
+  "36943d8239c6ba84",
+  "d44c55dc1049c075",
+  "0daaac2d67ee5f59",
+  "2e857972563ee628",
+  "58e25d814936e7db",
+  "60760dcb854f706b",
+  "cd4015458a64e550",
+  "541c8aadf146ca2e",
+  "92c79dade9f7f8d7",
+  "5b79f2f0c445cfaa",
+  "6487905d26daeaaf",
+  "1dc9ae04ca97d9ac",
+  "798861582ec30de2",
+  "37289e6b87c5c8f3",
+  "6b826b421dfd6e41",
+  "0f7693675bd86d29",
+  "88447f3cfd524b61",
+  "bec232ab46fb226d",
+  "32d2d57341030653"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 107,
+  "checked": 107,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "http://www.cyprismaterials.com/",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=cypris-materials-inc"
+    ]
+   },
+   {
+    "url": "https://ascendelements.com/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/ascend-elements"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/ultra-cool-metal-roofing-material-is-poised-to-reduce-energy-needs",
+     "https://seedfund.nsf.gov/centers/ceps/clean-low-energy-method-for-primary-magnesium-metal-production"
+    ]
+   },
+   {
+    "url": "http://www.pcka.com/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/ultra-cool-metal-roofing-material-is-poised-to-reduce-energy-needs"
+    ]
+   },
+   {
+    "url": "http://www.medeciphersolutions.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/history/details?company=medecipher-inc"
+    ]
+   },
+   {
+    "url": "https://www.auganix.org/xr-news-zinn-labs-announces-event-based-gaze-tracking-system-for-ai-enabled-smart-frames-and-vr-mr-systems/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/zinn-labs"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 11,
+  "deprecated-html": 5,
+  "resources": 25,
+  "images": 25,
+  "standards": 18,
+  "public-interest": 3,
+  "link-check": 25,
+  "plain-language": 13,
+  "third-party": 5,
+  "lighthouse": 3,
+  "sustainability": 2,
+  "tech": 1,
+  "security": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T13:02:22.732Z"
+}
