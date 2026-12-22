@@ -1,0 +1,198 @@
+{
+ "runId": "2026-12-22T16-04-39-413Z-f9619f",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T16:04:43.098Z",
+ "scanned": [
+  "8f840ceaa4649974",
+  "04837346f61aeae1",
+  "73c33eab46e88c7a",
+  "79ba68804e67850e",
+  "6bf4f64851ee51e2",
+  "90bbfec15d1b5c7c",
+  "7c1f61bcb9028d2e",
+  "9cbaacfd67a86561",
+  "bba59b0c903c6455"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 503,
+  "checked": 500,
+  "brokenCount": 14,
+  "broken": [
+   {
+    "url": "https://beta.bls.gov/dataViewer/view/timeseries/CMU2010000000000D",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf23322"
+    ]
+   },
+   {
+    "url": "http://ncses.nsf.gov/pubs/nsf22343",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf23322"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab003-1.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab003-5.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab001-6.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab001-7.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab003-3.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsb20197/GSS%202017",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/international-s-e-higher-education"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/25257/chapter/5",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+    ]
+   },
+   {
+    "url": "http://uis.unesco.org/sites/default/files/documents/education-statistics-faqs-2018-en.pdf",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/international-s-e-higher-education"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-tab004-5.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/trends-in-undergraduate-and-graduate-s-e-degree-awards"
+    ]
+   },
+   {
+    "url": "https://nces.ed.gov/programs/coe/indicator_tta.asp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/trends-in-undergraduate-and-graduate-s-e-degree-awards"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/catalog/25257/minority-serving-institutions-americas-underutilized-resource-for-strengthening-the-stem",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/u-s-institutions-providing-s-e-higher-education"
+    ]
+   },
+   {
+    "url": "https://www.aplu.org/about-us/history-of-aplu/what-is-a-land-grant-university/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20197/trends-in-undergraduate-and-graduate-s-e-degree-awards"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 9,
+  "alfa": 5,
+  "plain-language": 8,
+  "resources": 9,
+  "images": 9,
+  "link-check": 9,
+  "deprecated-html": 2,
+  "public-interest": 2,
+  "third-party": 2,
+  "sustainability": 2,
+  "standards": 2
+ },
+ "tally": {
+  "ok": 9,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 21,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T16:07:10.819Z"
+}
