@@ -1,0 +1,209 @@
+{
+ "runId": "2026-12-22T13-00-00-245Z-5bbadd",
+ "week": "2026-W52",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T13:00:02.892Z",
+ "scanned": [
+  "fcf1fe3418cefe2b",
+  "7bd6a306f40142ef",
+  "03c01f86d677fbd6",
+  "dd2ba41ebe1c0a4d",
+  "4f01deb779cf6e3d",
+  "d02babcf0e4bc563",
+  "4e68ab7eb740f12e",
+  "9a643f971dbcdee9",
+  "6482386a4c1660a4",
+  "c72f3a1d04ca72a4",
+  "5fa8a82255c752a0",
+  "ba33937b4efe3f34",
+  "c907094144528796",
+  "a565d36ae70a47eb",
+  "ad034b126e9a66e5",
+  "9de9dab646bde450",
+  "7908ce9ecebc45bd",
+  "6bf8a9f2bfcd421f",
+  "b36c2ef821ca30d5",
+  "0f3dbacf5c96e38e",
+  "73c4d8fa77c40f86",
+  "e0923ae76e0412ad",
+  "af76da9b0cea54d6",
+  "15da606d5e971918",
+  "5b0feb90a723e240"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 203,
+  "checked": 203,
+  "brokenCount": 13,
+  "broken": [
+   {
+    "url": "https://www.avangrid.com/aboutus/avangridnetworks",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-weather-innovation-smart-energy-and-resilience-wiser"
+    ]
+   },
+   {
+    "url": "http://chmpr.umbc.edu/",
+    "status": 0,
+    "reason": "EHOSTUNREACH",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hybrid-multicore-productivity-research"
+    ]
+   },
+   {
+    "url": "http://nsfcbl.ai/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/atombeamtech.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/adobe.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/deadsetbit.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/etri.re.kr",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/l3harris.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/qualcomm.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://hyterra.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-subsurface-earth-resource-models"
+    ]
+   },
+   {
+    "url": "https://www.lockheedmartin.com/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/multi-functional-integrated-system-technology"
+    ]
+   },
+   {
+    "url": "https://energysafety.ca.gov/wp-content/uploads/2025/06//recommendations-to-energy-safety-2025-adopted-1.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/achievements/firebench"
+    ]
+   },
+   {
+    "url": "http://www.nystar.state.ny.us/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-weather-innovation-smart-energy-and-resilience-wiser"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "resources": 21,
+  "images": 21,
+  "standards": 13,
+  "link-check": 21,
+  "security": 3,
+  "alfa": 11,
+  "plain-language": 11,
+  "tech": 3,
+  "public-interest": 2,
+  "sustainability": 2,
+  "third-party": 3,
+  "deprecated-html": 2,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 4,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T13:03:04.449Z"
+}
