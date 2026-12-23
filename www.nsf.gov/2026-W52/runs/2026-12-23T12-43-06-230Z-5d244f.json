@@ -1,0 +1,260 @@
+{
+ "runId": "2026-12-23T12-43-06-230Z-5d244f",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T12:43:06.674Z",
+ "scanned": [
+  "4e1fd07bde5bb545",
+  "bc1eac19ada7a169",
+  "80be4975032c2a65",
+  "39acca612986cef6",
+  "6d80daccfee30463",
+  "fd788f0cc38a91e3",
+  "aa7d1b75eaf374c5",
+  "7cf5766bff98d80a",
+  "396bfb91d4311fac",
+  "ec36210cdd75cd2c",
+  "a70159e817de7530",
+  "5daaba0ddebe93a7",
+  "d0e40fc618cbaaee",
+  "8fe939f1e8b0a978",
+  "f0dbf96aa1f5004c",
+  "754d23b9241765b9",
+  "16c5960cff0f9a57",
+  "9578cb7210a7040b",
+  "afd2735a4432f3e0",
+  "a9631541fe408316"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 248,
+  "checked": 248,
+  "brokenCount": 20,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_Rijol0ZlSBCUgsyc7kNN-g",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/alan-t-waterman-awardee-lecture-natalie-s-king-phd/2023-09-28"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2024/nsf24073/nsf24073.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/srs-rns-sustainable-regional-systems-research-networks/506222/updates/105059"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/staff/staff_list_all.jsp?orgId=123&from_org=OISE&org=OISE&subDiv=",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/tip/stem-workforce-development-rfi-responses"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/node/42181",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/tip/stem-workforce-development-rfi-responses"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_KV4lI3dCQsyp-2D2K1a4mQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dms-virtual-office-hour-1/2024-04-17"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2021/nsf21581/nsf21581.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rings-vo-resilient-intelligent-nextg-systems-virtual-organization/506034/nsf22-590"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/national-ai-research-institutes-coordination-hub/505820/nsf20-600/solicitation",
+     "https://www.nsf.gov/funding/opportunities/ph-geophysics/13682/nsf17-554/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/national-ai-research-institutes-coordination-hub/505820/nsf20-600/solicitation"
+    ]
+   },
+   {
+    "url": "https://uscode.house.gov/view.xhtml?req=(title:42%20section:18901%20edition:prelim)%20OR%20(granuleid:USC-prelim-title42-section18901)&f=treesort&edition=prelim&num=0&jumpTo=true",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-funding-opportunities-science-engineering-research-impact/nsf24-068"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/gpc/briefing-room/2023/11/17/launch-of-white-house-initiative-on-womens-health-research/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-funding-opportunities-science-engineering-research-impact/nsf24-068"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ph-geophysics/13682/nsf17-554/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ph-geophysics/13682/nsf17-554/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsfgov.secure.force.com/icorps",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/faq-i-corpstm-team-solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/home.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/faq-i-corpstm-team-solicitation"
+    ]
+   },
+   {
+    "url": "http://www.astriluihn.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-graduate-research-fellows-nordic-research-opportunity/nsf09-064"
+    ]
+   },
+   {
+    "url": "http://www.tekes.fi/NSFfellows/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-graduate-research-fellows-nordic-research-opportunity/nsf09-064"
+    ]
+   },
+   {
+    "url": "http://www.tekes.fi/NSFfellows",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-graduate-research-fellows-nordic-research-opportunity/nsf09-064"
+    ]
+   },
+   {
+    "url": "http://rcn.no/usa",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-graduate-research-fellows-nordic-research-opportunity/nsf09-064"
+    ]
+   },
+   {
+    "url": "http://www.forskningsradet.no/servlet/Satellite?c=Informasjonstekst&cid=1224066993924&p=1224066982949&pagename=internasjonale-stipend/Hovedsidemal",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-graduate-research-fellows-nordic-research-opportunity/nsf09-064"
+    ]
+   },
+   {
+    "url": "http://www.dg.dk/aktivitetercentredefault_eng.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-nsf-graduate-research-fellows-nordic-research-opportunity/nsf09-064"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 19,
+  "alfa": 8,
+  "plain-language": 12,
+  "deprecated-html": 3,
+  "resources": 19,
+  "images": 19,
+  "link-check": 19,
+  "standards": 15,
+  "public-interest": 3,
+  "security": 2,
+  "third-party": 5,
+  "lighthouse": 2,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 19,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 5,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T12:45:46.139Z"
+}
