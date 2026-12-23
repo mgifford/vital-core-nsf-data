@@ -1,0 +1,99 @@
+{
+ "runId": "2026-12-23T14-49-09-990Z-f013d6",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T14:49:11.962Z",
+ "scanned": [
+  "01d7f43c441e5705",
+  "10c926dd092649cd",
+  "69c2fb3a5e7f1d58",
+  "4d5eabd37b0e1a7c",
+  "16111e66b9a6dfeb",
+  "8fd1222a8f7fb178",
+  "5dc66ff42941b53a",
+  "99bdf4b5ab122551",
+  "7c68ba9800cec01c",
+  "761adfa95384014e",
+  "edac91abf428fcfd",
+  "75c3ff1c469a3edf",
+  "2f79d8aa14af9d6c",
+  "22abdbdc06102bf2",
+  "5b10bc03cfef1127",
+  "c1046646d4800125",
+  "cbda8bb1e89436ee",
+  "dab1530c92b458bc",
+  "c92302a5c2965201",
+  "da6499c271c165b6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2457,
+  "checked": 500,
+  "brokenCount": 0,
+  "broken": []
+ },
+ "enginesRun": {
+  "axe": 20,
+  "plain-language": 9,
+  "resources": 20,
+  "images": 20,
+  "link-check": 20,
+  "alfa": 10,
+  "tech": 3,
+  "standards": 11,
+  "deprecated-html": 4,
+  "security": 3,
+  "sustainability": 1,
+  "lighthouse": 1,
+  "public-interest": 3,
+  "third-party": 5
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T14:54:19.335Z"
+}
