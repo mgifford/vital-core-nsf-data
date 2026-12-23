@@ -1,0 +1,341 @@
+{
+ "runId": "2026-12-23T09-50-12-530Z-7dd406",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T09:50:13.890Z",
+ "scanned": [
+  "da07287bfd23b1a1",
+  "4846e411e465bffe",
+  "9bd1497550c7253d",
+  "b55cf702ebc12e95",
+  "6e39cadb7c8dc59f",
+  "54d24acce6410053",
+  "d45b998905a89a6b",
+  "babc820dc7117077",
+  "54e0f816de217146",
+  "42d34d7dd757c011",
+  "58a63d27c56bad82",
+  "1e0195b5f80624bc",
+  "9124a03467fd1251",
+  "7bc6cbad19d6895b",
+  "a4b8cd35bf4d316f",
+  "89abc5436ea0de57",
+  "a85067e3cd69cae1",
+  "0b813aec248aecec",
+  "ccc643cdc731ea8d",
+  "7a69a77328c6a156",
+  "506b273eb66baf29",
+  "6d014a524165b753"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 317,
+  "checked": 317,
+  "brokenCount": 30,
+  "broken": [
+   {
+    "url": "https://www.nap.edu/catalog/25059/science-breakthroughs-to-advance-food-and-agricultural-research-by-2030",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/ere/ereweb/c21c/index.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "http://nifa.usda.gov/responsible-and-ethical-conduct-research",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "https://nifa.usda.gov/regulations-and-guidelines",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "https://nifa.usda.gov/policy-guide",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nifa.usda.gov/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "https://nifa.usda.gov/terms-and-conditions",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/scientists-image-magnetic-fields-edge-m87s-black-hole",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/turbulent-plasma-reveals-origins-ubiquitous-magnetic-fields"
+    ]
+   },
+   {
+    "url": "http://www.engineeringchallenges.org/challenges/nitrogen.aspx",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/signals-soil/505752/nsf22-550/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.psfc.mit.edu/news/2022/how-the-universe-got-its-magnetic-field",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/turbulent-plasma-reveals-origins-ubiquitous-magnetic-fields"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nsf/ere",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/new-research-clarifies-capacity-rivers-filter-pollutants"
+    ]
+   },
+   {
+    "url": "http://www.ehr.nsf.gov/epscor/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2023/nsf23506/nsf23506.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/expandai-2024-webinar/2024-01-25"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_GPBZldEXSB6_BS5Zwxa8DA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/expandai-2024-webinar/2024-01-25"
+    ]
+   },
+   {
+    "url": "http://www.cise.nsf.gov/anir",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.itr.nsf.gov/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hpnc-high-performance-network-connections-2003/5142/nsf03-529/solicitation"
+    ]
+   },
+   {
+    "url": "http://ast.noao.edu/csdc/usngo",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/international-gemini-observatory"
+    ]
+   },
+   {
+    "url": "https://reg.conferences.dce.ufl.edu/Physics/Register",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/events/broadening-participation-2023-mps-workshop-junior/2023-06-04"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/edu/Videos/2023STEMEdIPRFWebinars.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/webinars-virtual-office-hours-september-16-november-25-2024/2024-11-12"
+    ]
+   },
+   {
+    "url": "https://reg.conferences.dce.ufl.edu/Physics/1204",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/events/broadening-participation-2023-mps-workshop-junior/2023-06-04"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 10,
+  "plain-language": 8,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "standards": 9,
+  "lighthouse": 3,
+  "third-party": 8,
+  "deprecated-html": 3,
+  "security": 2,
+  "sustainability": 1,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T09:53:32.114Z"
+}
