@@ -1,0 +1,130 @@
+{
+ "runId": "2026-12-23T11-44-00-144Z-c37954",
+ "week": "2026-W52",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T11:44:02.279Z",
+ "scanned": [
+  "533f3f3aa627cc96",
+  "b253c889fe73c361",
+  "96b08e71832e6bed",
+  "9a272fd4fd07a704",
+  "4e6124dbff82a5ba",
+  "88d89a2a4c6b2b0f",
+  "aa70b4e2eea33426",
+  "887120360755e8d5",
+  "ab94980f78a732f7",
+  "6bbf6dcadee98f1f",
+  "215de4811212ff15",
+  "3819e33da86739b0",
+  "424ca67513bfadbd",
+  "67c12f5721898fe1",
+  "9c68bcc55e286fa6",
+  "4d13236195bb3638",
+  "c32910a3bab5b9c2",
+  "73ecaf50066b9f90",
+  "6219d4800ecd4b02",
+  "5b90585715210ea2",
+  "08f56321a74f6225",
+  "186c5060e813e278",
+  "737eb12499369a3e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2802,
+  "checked": 500,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/gss17-tech-notes.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2022",
+     "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2021"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/wmpd/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2022",
+     "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2021"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/gradpostdoc/2017/html/gss17-dt-taba001.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2022",
+     "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2021"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "resources": 23,
+  "images": 23,
+  "standards": 12,
+  "link-check": 23,
+  "plain-language": 11,
+  "security": 3,
+  "third-party": 5,
+  "alfa": 16,
+  "sustainability": 2,
+  "tech": 4,
+  "deprecated-html": 3,
+  "public-interest": 5,
+  "lighthouse": 6
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 10,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T11:49:15.164Z"
+}
