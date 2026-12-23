@@ -1,0 +1,130 @@
+{
+ "runId": "2026-12-23T15-57-07-795Z-b76aab",
+ "week": "2026-W52",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T15:57:09.023Z",
+ "scanned": [
+  "a33a425d828fa975",
+  "d4ad11c3d6bc5e88",
+  "a9d04c3ee1463def",
+  "55bcfb48426353a6",
+  "dee3250841b55ca1",
+  "272e93784b76bce5",
+  "b3688fac7cae6bbb",
+  "61a51fceba7e1ad4",
+  "64423434463ef2c6",
+  "3a0a4f4f33c10b14",
+  "444fb1200b7c5f03",
+  "b286b09780f373b7",
+  "f303cc3a5e0de81c",
+  "cb26a904f998d61e",
+  "5e399ff7986e529d",
+  "4d3cc21f054b008f",
+  "17799a1517f72889",
+  "e5a7ceedb86660da",
+  "a3f52b748ff152b3",
+  "bea0a97205d7261e",
+  "601c2ab033b45fc9",
+  "dfc449f062062d99",
+  "b9de026cd7b6994a",
+  "10cbec191f18db24",
+  "6c71765e076dd3a1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 120,
+  "checked": 120,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://github.com/18F/18f.gsa.gov/blob/master/_sass/_libs/wds/stylesheets/elements/_buttons.scss",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/styleguide/components"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/a-sustainable-alternative-to-performance-plastics-makes-a-debut",
+     "https://seedfund.nsf.gov/centers/ceps/novel-additives-promise-strong-lightweight-composites-for-commercial-transportation"
+    ]
+   },
+   {
+    "url": "http://www.sqzbiotech.com/",
+    "status": 409,
+    "reason": "HTTP 409",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=sqz-biotechnologies-company"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "resources": 25,
+  "images": 25,
+  "standards": 12,
+  "link-check": 25,
+  "sustainability": 7,
+  "alfa": 14,
+  "plain-language": 11,
+  "security": 1,
+  "third-party": 6,
+  "public-interest": 2,
+  "lighthouse": 2,
+  "deprecated-html": 6,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T15:59:52.181Z"
+}
