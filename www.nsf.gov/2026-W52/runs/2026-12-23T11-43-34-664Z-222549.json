@@ -1,0 +1,338 @@
+{
+ "runId": "2026-12-23T11-43-34-664Z-222549",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T11:43:35.128Z",
+ "scanned": [
+  "bb152a930ead7be6",
+  "8c6b67b4a321c063",
+  "7866f46213d2740c",
+  "7be96ee87890120b",
+  "a65732cfa6c95988",
+  "c8f1a32991a801c5",
+  "e9784886fbd2e0f5",
+  "db110cce581bdd4f",
+  "0aa39c2a71b93a99",
+  "a9f7a2c2e84cdcc9",
+  "d2b2363e165a82c0",
+  "c9f779a3041975b1",
+  "f97a7616271c343a",
+  "d6f26983984968a3",
+  "4d60a148910fae72",
+  "8a67245e81ab2cf0",
+  "290d6a5418a2cbfc",
+  "eeecbd219503530a",
+  "a49031649f047d5c",
+  "3e735cf62239a8c9",
+  "322522b419351946",
+  "b8f028b2fc1050a3",
+  "08003fee1ea187e4",
+  "6e7daabbad5aebd3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 345,
+  "checked": 345,
+  "brokenCount": 29,
+  "broken": [
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-program-fairness-artificial-intelligence-collaboration/505651/nsf21-585/solicitation",
+     "https://www.nsf.gov/funding/opportunities/science-technology-centers-integrative-partnerships/5541/nsf22-521/solicitation",
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/bpc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-program-fairness-artificial-intelligence-collaboration/505651/nsf21-585/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-program-fairness-artificial-intelligence-collaboration/505651/nsf21-585/solicitation",
+     "https://www.nsf.gov/funding/opportunities/science-technology-centers-integrative-partnerships/5541/nsf22-521/solicitation"
+    ]
+   },
+   {
+    "url": "http://usinfo.state.gov/topical/pol/terror/01013102.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/act-approaches-combat-terrorism/5702/nsf04-561"
+    ]
+   },
+   {
+    "url": "http://www.chemistry.gatech.edu/sensingforum-02/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/act-approaches-combat-terrorism/5702/nsf04-561"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/mps/activities/acweb/may02/rise.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/act-approaches-combat-terrorism/5702/nsf04-561"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/mps/activities/acweb/may02/hartudman_letter_0502.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/act-approaches-combat-terrorism/5702/nsf04-561"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/programs/stc/index.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/science-technology-centers-integrative-partnerships/5541/nsf22-521/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/science-technology-centers-integrative-partnerships/5541/nsf22-521/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.saferfederalworkforce.gov/contractors/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/science-technology-centers-integrative-partnerships/5541/nsf22-521/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/statistics/wmpd/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/ostp/pcast",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/12984.html",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog.php",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/sites/default/files/microsites/ostp/stem_stratplan_2013.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/12999.html",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "http://informalscience.org/documents/TheUserFriendlyGuide.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "http://informalscience.org/documents/Eval_Framework.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/1997/nsf97153/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/broadeningparticipation/framework-evaluating-impacts-broadening-participation-projects_1101.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsdeiqrj4qHxA3q8n-1VrOPm2UgEYdS68",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/information-intelligent-systems-iis-office-hours-16/2024-09-19"
+    ]
+   },
+   {
+    "url": "https://iosblog.nsfbio.com/virtual-office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/may-virtual-office-hours-division-integrative-organismal"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/bio/pubs/awards/2010awards.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/2010-project/5337/5562"
+    ]
+   },
+   {
+    "url": "https://iosblog.nsfbio.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/may-virtual-office-hours-division-integrative-organismal"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_VckBbTuSRa2IE9cQxVJNsg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/may-virtual-office-hours-division-integrative-organismal"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22586/nsf22586.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/may-virtual-office-hours-division-integrative-organismal"
+    ]
+   },
+   {
+    "url": "http://www.mckinsey.com/insights/business_technology/big_data_the_next_frontier_for_innovation",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf16-538/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 12,
+  "resources": 22,
+  "images": 22,
+  "third-party": 8,
+  "link-check": 22,
+  "plain-language": 15,
+  "security": 2,
+  "sustainability": 4,
+  "standards": 8,
+  "tech": 2,
+  "deprecated-html": 2,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T11:47:25.544Z"
+}
