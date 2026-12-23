@@ -1,0 +1,135 @@
+{
+ "runId": "2026-12-23T14-49-33-196Z-b6bc5d",
+ "week": "2026-W52",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T14:49:35.764Z",
+ "scanned": [
+  "2af33455558d99da",
+  "e071b593ca9f1961",
+  "883b751f52410f00",
+  "b3b2b3f62a8232f7",
+  "b31955a78a209788",
+  "5755d7f7c7a9a5bd",
+  "93d76bfe12243816",
+  "ccafd5e1f7798624",
+  "63fd0fe79a116c76",
+  "b6c73e686662ac5d",
+  "78a6862b7cd929af",
+  "d832050d3968dca6",
+  "ff3e7cde03642747",
+  "bf5aca4836ec560a",
+  "416d4b7f8179eb22",
+  "38fa4b4f2b3b93d6",
+  "fa7e92f6335ae004",
+  "457ed099dde1dedf",
+  "a920748aa0c2d46b",
+  "3f4cfeeb79075181",
+  "64da23a057461f5e",
+  "5868105e315f364a",
+  "2d083697a31995a3",
+  "4ffdd8f671caf5f6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 150,
+  "checked": 150,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "http://www.trellisrobotics.com/",
+    "status": 522,
+    "reason": "HTTP 522",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/phase-1/details?company=trellis-robotics-inc"
+    ]
+   },
+   {
+    "url": "https://solaridipm.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/solarid-ar"
+    ]
+   },
+   {
+    "url": "http://www.miradatechnologies.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=mirada-technologies-inc"
+    ]
+   },
+   {
+    "url": "https://identity.research.gov/sso/UI/Login?realm=/research&spEntityID=https%3A%2F%2Fwww.research.gov%2Fsso%2Fsp&module=nsf&goto=http%3A%2F%2Fidentity.research.gov%3A80%2Fsso%2Fidpssoinit%3FNameIDFormat%3Durn%3Aoasis%3Anames%3Atc%3ASAML%3A2.0%3Anameid-format%3Atransient%26metaAlias%3D%2Fresearch%2Fidp%26spEntityID%3Dhttps%3A%2F%2Fwww.research.gov%2Fsso%2Fsp%26binding%3Durn%3Aoasis%3Anames%3Atc%3ASAML%3A2.0%3Abindings%3AHTTP-POST%26RelayState%3Dhttps%3A%2F%2Fwww.research.gov%2Fresearch-portal%2Fredirect.jsp%3FTARGET%3Dproperty%3A%3ArpprApplicationUrl",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/phase-1/reporting"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "link-check": 24,
+  "standards": 7,
+  "plain-language": 10,
+  "deprecated-html": 3,
+  "tech": 3,
+  "alfa": 10,
+  "third-party": 6,
+  "public-interest": 2,
+  "lighthouse": 1,
+  "security": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T14:52:11.122Z"
+}
