@@ -1,0 +1,178 @@
+{
+ "runId": "2026-12-23T12-43-35-557Z-87b808",
+ "week": "2026-W52",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T12:43:38.990Z",
+ "scanned": [
+  "65538b78715222d9",
+  "e4d0d35d8a326580",
+  "e6851a8b4124e5bb",
+  "5496f673165e3b00",
+  "58c9b55629d2930d",
+  "129f5dd22cc007bb",
+  "1f02b31b04ed752c",
+  "8f52a7811ae87f7d",
+  "1b1d5cc0f731b838",
+  "4f1917e0e457c381",
+  "7e5aa6688800ff95",
+  "d7585ece83967439",
+  "59b91e2ddd7b0162",
+  "988060243f185127",
+  "f49dfd0bade9f9cd",
+  "46d64c4e904fc8dd",
+  "22531bff90a9b841",
+  "e1fb7e88c81bda76",
+  "ed91e9c6dbbdae17",
+  "c528677d930d877c",
+  "dbccfab0a7b3695c",
+  "b216c8b75fc2f0a8",
+  "966d4db6f9a3de9a",
+  "c8c1873559976b71",
+  "67e2540ac044cf59"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 909,
+  "checked": 500,
+  "brokenCount": 9,
+  "broken": [
+   {
+    "url": "https://clearflame.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/what-we-fund",
+     "https://seedfund.nsf.gov/showcase/news"
+    ]
+   },
+   {
+    "url": "https://celludot.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase/news"
+    ]
+   },
+   {
+    "url": "https://www.knoxnews.com/story/money/business/2025/01/12/40-under-40-sam-rosolina-microbial-insights/75673324007/",
+    "status": 402,
+    "reason": "HTTP 402",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase/news"
+    ]
+   },
+   {
+    "url": "https://silvismaterials.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase/news"
+    ]
+   },
+   {
+    "url": "https://ryplabs.com/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase/news"
+    ]
+   },
+   {
+    "url": "https://digital.bnpengage.com/emagazine-acers-bulletin-october-november-2024/cover-story-usa-markets-intro/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase/news"
+    ]
+   },
+   {
+    "url": "https://www.channel3000.com/madison-magazine/local-veterans-in-the-game-development-community-are-leveling-up/article_cca33978-c88d-11ef-8264-5b3c60e36301.html",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase/news"
+    ]
+   },
+   {
+    "url": "https://www.sfweekly.com/marketplace/fund-the-future-the-importance-of-investing-in-womens-health-research-and-innovation/article_9cb6bba2-42fc-11ef-9d77-2fcf4f92b851.html",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase/news"
+    ]
+   },
+   {
+    "url": "https://www.vtcng.com/state_and_world/health_news/new-blood-test-can-detect-sepsis-in-under-10-minutes/article_84d24068-9f24-5b2c-b8db-e3ce805276cd.html",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase/news"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 7,
+  "axe": 25,
+  "plain-language": 13,
+  "resources": 25,
+  "images": 25,
+  "standards": 11,
+  "lighthouse": 4,
+  "link-check": 25,
+  "deprecated-html": 3,
+  "third-party": 4,
+  "alfa": 14,
+  "public-interest": 3,
+  "tech": 1,
+  "security": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T12:47:13.717Z"
+}
