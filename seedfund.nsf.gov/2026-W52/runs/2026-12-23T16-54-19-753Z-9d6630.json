@@ -1,0 +1,120 @@
+{
+ "runId": "2026-12-23T16-54-19-753Z-9d6630",
+ "week": "2026-W52",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T16:54:22.632Z",
+ "scanned": [
+  "3a8cbdb6029e4a79",
+  "ef7d394e0db5b95d",
+  "0a110007bc797016",
+  "1e5c60a0ffe9e0d0",
+  "cabad81bfd5ada95",
+  "793379d2b7254c80",
+  "6b121022bfa9f4a6",
+  "9aa9f76b9e40e38b",
+  "cead68e4b0bab4cb",
+  "1aa88b6eedf10586",
+  "04ec43ebad24b834",
+  "022123bcb57a6f73",
+  "64d431671b1ebfd1",
+  "e8c89951f83a943d",
+  "d7665ba9b1d0a813",
+  "989d6ebf62e16dad",
+  "d7965a2c46b1782e",
+  "237ebf391d8655c1",
+  "7f345c97fb5fe9a8",
+  "353e527435340ba3",
+  "c1fa5d27fe10fcdd",
+  "4e04ad8622a08062",
+  "a45f9c362d7b0534",
+  "8b02b02ce836220d",
+  "10d1ce1721aa70e1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 112,
+  "checked": 112,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "http://www.simmbion.org/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/phase-2/details?company=simmbion-llc"
+    ]
+   },
+   {
+    "url": "http://www.pathex.co/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=path-ex"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 14,
+  "plain-language": 15,
+  "resources": 25,
+  "images": 25,
+  "standards": 13,
+  "security": 2,
+  "lighthouse": 3,
+  "link-check": 25,
+  "public-interest": 4,
+  "third-party": 9,
+  "deprecated-html": 3,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T16:57:13.822Z"
+}
