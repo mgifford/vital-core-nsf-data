@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-12-22T19:37:48.666Z",
+ "updatedAt": "2026-12-23T19:17:22.007Z",
  "links": {
   "http://ncses.nsf.gov/pubs/nsf23300/": {
    "status": 0,
@@ -2577,7 +2577,8 @@
    "foundOn": [
     "https://ncses.nsf.gov/surveys/doctorate-recipients/2023",
     "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-32",
-    "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-4"
+    "https://ncses.nsf.gov/pubs/nsb202332/data/table/SHED-4",
+    "https://ncses.nsf.gov/pubs/nsb202332/figure/HED-13"
    ]
   },
   "https://ncses.nsf.gov/pubs/nsf24311/assets/data-tables/tables/nsf24311-tab030.pdf": {
@@ -3106,13 +3107,15 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W49",
+   "lastSeen": "2026-W52",
    "_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W52"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/surveys/early-career-doctorates/2017"
+    "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2022",
+    "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2021"
    ]
   },
   "https://www.whitehouse.gov/wp-content/uploads/2022/02/02-2022-Critical-and-Emerging-Technologies-List-Update.pdf": {
@@ -3611,13 +3614,15 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W51",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W52",
    "_weeks": [
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsf22319"
+    "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2022",
+    "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2021"
    ]
   },
   "https://ncsesdata.nsf.gov/gradpostdoc/2014/html/GSS2014_TTA_01.html": {
@@ -4178,6 +4183,20 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://ncses.nsf.gov/pubs/nsb20197/trends-in-undergraduate-and-graduate-s-e-degree-awards"
+   ]
+  },
+  "https://ncsesdata.nsf.gov/gradpostdoc/2017/gss17-tech-notes.pdf": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W52",
+   "lastSeen": "2026-W52",
+   "_weeks": [
+    "2026-W52"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2022",
+    "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2021"
    ]
   }
  }
