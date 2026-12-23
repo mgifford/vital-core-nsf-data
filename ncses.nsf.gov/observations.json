@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "domain": "ncses.nsf.gov",
- "updated_at": "2026-12-23T16:03:19.637Z",
+ "updated_at": "2026-12-23T16:54:30.281Z",
  "urls": {
   "00024c6c18bda83f": {
    "page_id": "00024c6c18bda83f",
@@ -55577,10 +55577,10 @@
    "page_id": "c4b48983925d5ee5",
    "url": "https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2024",
    "first_discovered_at": "2026-10-26T14:12:49.602Z",
-   "last_attempt_at": "2026-12-14T02:03:48.372Z",
-   "last_success_at": "2026-12-14T02:03:48.372Z",
+   "last_attempt_at": "2026-12-23T16:54:12.923Z",
+   "last_success_at": "2026-12-23T16:54:12.923Z",
    "last_status": 200,
-   "last_week": "2026-W51",
+   "last_week": "2026-W52",
    "outcome": "success",
    "fail_count": 0,
    "clean": false,
@@ -64471,11 +64471,11 @@
    "page_id": "e48fd7eb347ed13f",
    "url": "https://ncses.nsf.gov/pubs/nsf26307/surveypage/table/16078",
    "first_discovered_at": "2026-12-23T15:58:31.246Z",
-   "last_attempt_at": null,
+   "last_attempt_at": "2026-12-23T16:54:11.195Z",
    "last_success_at": null,
-   "last_status": null,
-   "last_week": null,
-   "outcome": "never_scanned",
+   "last_status": "redirect",
+   "last_week": "2026-W52",
+   "outcome": "failed",
    "fail_count": 0,
    "clean": null,
    "last_failed_week": null
