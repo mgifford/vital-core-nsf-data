@@ -1,0 +1,253 @@
+{
+ "runId": "2026-12-23T14-49-44-937Z-ababc3",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T14:49:45.449Z",
+ "scanned": [
+  "7a4d7056d873146c",
+  "b4248efe6b082c9e",
+  "7783d2a3087e6e9c",
+  "fedf4ade8ee3274b",
+  "51d889e2a557fa12",
+  "971a60fb76b7544f",
+  "a11a631758ba7c55",
+  "2f508aa0d17cfb19",
+  "04bceea802beaec7",
+  "2d23c4af7bac452f",
+  "b1ea857b349a6250",
+  "fb1fce47a9cf6c1c",
+  "5c2ad4a587a37d3f",
+  "b245fdc3fa18f98d",
+  "54e002e84fb8e510",
+  "3695194d524fccf0",
+  "37b6c7cd5375126f",
+  "e318f845459f92af",
+  "46675e960789abac",
+  "1142dfb092de731a",
+  "79035bd29fea58d2"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 286,
+  "checked": 286,
+  "brokenCount": 19,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_NO3GeKkiQlqVwjqzzttumg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-07-30"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_VlY1R9iBTOCtdA_Gt7huaA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-07-30"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_r2vYauHnR-C3w3un0qCw4g",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-07-30"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_UEH_-DWETTWPTDfoY3iD4g",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-07-30"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItf-qvqT8qHWOJuL7vmnwghmDOTfRcSVY",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-07-30"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIscumqrjkjE_2asneZ2Ho6sJO5XezH46U",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-07-30"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsf--sqDsrGQCqaMagYEN_jkbRlwjdifU",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-etse-upcoming-webinars-office-hours/2024-07-30"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-working-nsf-program-officer/2021-03-10"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_rcG95iI9QOOed-VfarsHFQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hour-working-nsf-program-officer/2021-03-10"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/events/advanced-computing-systems-services",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/advanced-computing-systems-services-adapting-rapid-evolution/nsf20-606"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2020/nsf20010/nsf20010.jsp?org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/advanced-computing-systems-services-adapting-rapid-evolution/nsf20-606"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/events/advanced-computing-systems-services-program-webinar",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/advanced-computing-systems-services-adapting-rapid-evolution/nsf20-606"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2024/05/USG-Policy-for-Oversight-of-DURC-and-PEPP.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-ukribbsrc-nsfbio-lead-agency-opportunity-biological/nsf24-112"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-ukribbsrc-nsfbio-lead-agency-opportunity-biological/nsf24-112"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/ostp/news-updates/2024/04/29/framework-for-nucleic-acid-synthesis-screening/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-ukribbsrc-nsfbio-lead-agency-opportunity-biological/nsf24-112"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/staff/sub_div.jsp?org=IIS&orgId=3948",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/iii-information-integration-informatics-cluster/500052/100090"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/science-technology-centers-integrative-partnerships/5541/nsf24-594/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_rFxFN37jR4CN5zajuzppsw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-supplemental-funding-opportunities-expanding-k-12"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/edu/PWDSEAPrograms.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/workplace-equity-persons-disabilities-stem-stem-education/506194/nsf23-593"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "alfa": 9,
+  "plain-language": 5,
+  "resources": 20,
+  "images": 20,
+  "link-check": 20,
+  "security": 4,
+  "third-party": 9,
+  "public-interest": 2,
+  "deprecated-html": 2,
+  "standards": 9,
+  "sustainability": 1,
+  "lighthouse": 1,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T14:52:45.840Z"
+}
