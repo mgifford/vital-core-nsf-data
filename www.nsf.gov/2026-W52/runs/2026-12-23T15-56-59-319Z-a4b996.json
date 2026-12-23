@@ -1,0 +1,256 @@
+{
+ "runId": "2026-12-23T15-56-59-319Z-a4b996",
+ "week": "2026-W52",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T15:56:59.860Z",
+ "scanned": [
+  "280d95e796b2692a",
+  "b46896db3e5700a0",
+  "45d0275d059e3e7f",
+  "c23f0d5f77234ed1",
+  "297b267328323082",
+  "b41310255efa7516",
+  "a0e9a76fc8e683e5",
+  "3e4adf6caddb8cf0",
+  "a170b8e5df6a1c85",
+  "7b3c554744080ec6",
+  "41d555e4e259a72d",
+  "f895e1537afc55b9",
+  "ede42c4942347b2c",
+  "95da7f87088cb702",
+  "dae4de6fc8db2180",
+  "0d94a295bc49d42f",
+  "c5645e4a80edf50f",
+  "4246620d20961124",
+  "875a42b26366b061",
+  "783b875572485a15",
+  "9c8581456f25f49e",
+  "6606ffda16850dde"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 325,
+  "checked": 325,
+  "brokenCount": 19,
+  "broken": [
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/urolmim-understanding-rules-life-microbiome-interactions-mechanisms/505694/nsf21-534/solicitation",
+     "https://www.nsf.gov/funding/opportunities/digital-library-earth-system-education-project-office/12804/nsf04-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/urolmim-understanding-rules-life-microbiome-interactions-mechanisms/505694/nsf21-534/solicitation",
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf22-585/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_TO-2xJjDSXWUuEQJ1O9URQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/virtual-webinar-new-chirrp-opportunity"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/digital-library-earth-system-education-project-office/12804/nsf04-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/digital-library-earth-system-education-project-office/12804/nsf04-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/digital-library-earth-system-education-project-office/12804/nsf04-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/digital-library-earth-system-education-project-office/12804/nsf04-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/digital-library-earth-system-education-project-office/12804/nsf04-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/digital-library-earth-system-education-project-office/12804/nsf04-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/digital-library-earth-system-education-project-office/12804/nsf04-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItd-uhrTIuGQUQUlucWxWywWFLg8T9MsE",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/crest-planning-proposals-crest-centers-chemistry-research/2024-02-09"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/activities/ceose/reports/2019-2020-ceose-biennial-report-508.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf22-585/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/oia/activities/ceose/reports/2011-2012-ceose-biennial-report-508.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf22-585/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/23472/chapter/1",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf22-585/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/broadeningparticipation/bp.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf22-585/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_rZs4l0pMR9WXAz5vaUdHkw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/how-are-we-doing-adopting-tasks-reduce-software-supply-chain"
+    ]
+   },
+   {
+    "url": "https://mrsec.illinois.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/mps/materials-research-science-engineering-centers"
+    ]
+   },
+   {
+    "url": "https://nsf.sharepointspace.com/acci_public/default.aspx",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-cyberinfrastructure-framework-21st-century-science/nsf10-015"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/nano",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nanotechnology-undergraduate-education-engineering/13656/nsf14-541"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "plain-language": 13,
+  "resources": 22,
+  "images": 22,
+  "standards": 8,
+  "public-interest": 2,
+  "link-check": 22,
+  "alfa": 10,
+  "deprecated-html": 1,
+  "security": 3,
+  "lighthouse": 1,
+  "tech": 1,
+  "sustainability": 1,
+  "third-party": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T16:00:11.329Z"
+}
