@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-23T02:55:54.533Z",
+ "updatedAt": "2026-12-24T02:59:51.488Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -54562,6 +54562,882 @@
    },
    "errors": [
     "title, forms-fail, forms-tagging-fail, headings-none, "
+   ]
+  },
+  "http://www.nsf.gov/mps/activities/acweb/may02/hartudman_letter_0502.pdf": {
+   "checkedAt": "2026-12-24T02:55:01.802Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "finalUrl": "https://www.nsf.gov/mps/activities/acweb/may02/hartudman_letter_0502.pdf",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "http://www.nsf.gov/mps/activities/acweb/may02/rise.pdf": {
+   "checkedAt": "2026-12-24T02:55:04.105Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "finalUrl": "https://www.nsf.gov/mps/activities/acweb/may02/rise.pdf",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/ar_1960.pdf": {
+   "checkedAt": "2026-12-24T02:55:05.786Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "etag": "\"ec1113a43d1fe99d5a35037f3760061b\"",
+   "lastModified": "Tue, 01 Apr 2025 13:20:55 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "larger than the 25.0 MB limit (40.3 MB)"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/2010/oig10002/oig10002.pdf": {
+   "checkedAt": "2026-12-24T02:55:13.814Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "etag": "\"01ad2f89c1f711f963228b4c051ffffb\"",
+   "lastModified": "Fri, 13 Dec 2024 15:19:22 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "larger than the 25.0 MB limit (29.2 MB)"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/ogc11003.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.458Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "c314c00d85b907da097d6646ff5bf34e",
+   "bytes": 1170707,
+   "etag": "W/\"c314c00d85b907da097d6646ff5bf34e\"",
+   "lastModified": "Wed, 12 Mar 2025 15:59:47 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-08-20",
+    "title": "2012 CHIEF FOIA OFFICER'S REPORT a",
+    "pages": 15,
+    "words": 5292,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, headings-none, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/nsb/meetings/2025/0505/meeting.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.459Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "6a2ce6b21be6ce20c96760dd5a10e615",
+   "bytes": 103411,
+   "etag": "W/\"6a2ce6b21be6ce20c96760dd5a10e615\"",
+   "lastModified": "Mon, 28 Jul 2025 15:46:28 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-04-25",
+    "title": "Sunshine Meeting Act Notice - National Science Board’s Committee on Awards & Facilities (A&F) Teleconference",
+    "pages": 1,
+    "words": 195,
+    "images": 0,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/2002/nsf02105/nsf02105.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.460Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "549d73ce7c66ddd19263aba08cb55040",
+   "bytes": 1000465,
+   "etag": "W/\"549d73ce7c66ddd19263aba08cb55040\"",
+   "lastModified": "Fri, 13 Dec 2024 15:07:51 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2002-04-02",
+    "title": "FY 2001 GPRA  PERFORMANCE REPORT  (nsf02105)",
+    "pages": 171,
+    "words": 62922,
+    "images": 36,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/2006/nsf06009/nsf06009.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.460Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "9713cbfa849a7cf705894dda9225f9d1",
+   "bytes": 29850,
+   "etag": "W/\"9713cbfa849a7cf705894dda9225f9d1\"",
+   "lastModified": "Fri, 13 Dec 2024 15:12:36 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2005-12-15",
+    "title": "Dear Colleague Letter              nsf06009",
+    "pages": 1,
+    "words": 324,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/2012/nsf12119/nsf12119.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.461Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "a6335481facfae7184c23f4f7dc8fd5d",
+   "bytes": 1575586,
+   "etag": "W/\"a6335481facfae7184c23f4f7dc8fd5d\"",
+   "lastModified": "Fri, 13 Dec 2024 15:24:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2012-09-12",
+    "title": "OCE Newsletter (12119)",
+    "pages": 18,
+    "words": 7910,
+    "images": 42,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "pass",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-warn, tables-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/2015/nsf15089/nsf15089.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.461Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "f42473928508b4372e17a9b6b52aeb96",
+   "bytes": 5619952,
+   "etag": "W/\"f42473928508b4372e17a9b6b52aeb96\"",
+   "lastModified": "Fri, 13 Dec 2024 15:27:24 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Analysis exceeded 120s per-file limit"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/policydocs/fellowship/biopostdocfellow_june11.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.462Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "41faab15690de2b872e65e50c1d7cfed",
+   "bytes": 78946,
+   "etag": "W/\"41faab15690de2b872e65e50c1d7cfed\"",
+   "lastModified": "Fri, 13 Dec 2024 15:20:34 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2011-06-09",
+    "title": "Microsoft Word - biopostdocfellow_june11",
+    "pages": 15,
+    "words": 5633,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/policydocs/nsf04613.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.462Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "e1843a1bff6dac114e53dcf2485fd687",
+   "bytes": 28263,
+   "etag": "W/\"e1843a1bff6dac114e53dcf2485fd687\"",
+   "lastModified": "Fri, 13 Dec 2024 15:14:06 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2007-03-05",
+    "title": "SBE 0354453",
+    "pages": 3,
+    "words": 913,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-warn, lists-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/policydocs/nsf08543.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.463Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "320de099d742f0fc45ba37cae34bf62d",
+   "bytes": 29439,
+   "etag": "W/\"320de099d742f0fc45ba37cae34bf62d\"",
+   "lastModified": "Fri, 13 Dec 2024 15:17:43 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2009-03-20",
+    "title": "SBE 0354453",
+    "pages": 1,
+    "words": 134,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, lists-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/policydocs/papp/gpg07140.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.463Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "39407b1c1252fa1b560c01ae11379ab5",
+   "bytes": 1095297,
+   "etag": "W/\"39407b1c1252fa1b560c01ae11379ab5\"",
+   "lastModified": "Fri, 13 Dec 2024 15:14:19 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-09-14",
+    "title": "Microsoft Word - deskaag_1.doc",
+    "pages": 68,
+    "words": 31047,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged, lang, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/policydocs/pappguide/nsf09_1/nsf091.pdf?VersionId=l5OyUfQYeXb_UpwL_va78ji.SC23TgCt": {
+   "checkedAt": "2026-12-24T02:59:51.463Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "de0d9ec3cffac840b1a90b2634a62156",
+   "bytes": 1695102,
+   "etag": "W/\"de0d9ec3cffac840b1a90b2634a62156\"",
+   "lastModified": "Fri, 13 Dec 2024 15:17:09 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Analysis exceeded 120s per-file limit"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/policydocs/pia/research_gov_pia.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.464Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "6ba23bfc46cf13d08207cee3d84c0f0f",
+   "bytes": 149079,
+   "etag": "W/\"6ba23bfc46cf13d08207cee3d84c0f0f\"",
+   "lastModified": "Fri, 13 Dec 2024 15:17:36 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2009-02-23",
+    "title": "Microsoft Word - Research-gov PIA 2009-2-20 FINAL.doc",
+    "pages": 8,
+    "words": 2004,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "pass",
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/policydocs/rgcamarch09.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.464Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "053bf980d41856e56f37e4bdfc9be390",
+   "bytes": 28639,
+   "etag": "W/\"053bf980d41856e56f37e4bdfc9be390\"",
+   "lastModified": "Fri, 13 Dec 2024 15:17:18 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2008-12-15",
+    "title": null,
+    "pages": 1,
+    "words": 214,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, lists-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/pubs/reports/npgi0107.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.465Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "ddca9acd6a2bd35caeffa3f2ffb569c0",
+   "bytes": 3179481,
+   "etag": "W/\"ddca9acd6a2bd35caeffa3f2ffb569c0\"",
+   "lastModified": "Fri, 13 Dec 2024 15:14:29 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2007-03-30",
+    "title": null,
+    "pages": 8,
+    "words": 3829,
+    "images": 36,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": null,
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, lang, figures missing alt text (count=25), headings-none, tables-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2003/nsf03529/nsf03529.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.465Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "5a56f7530769d9bad62c1d09667c3f01",
+   "bytes": 140850,
+   "etag": "W/\"5a56f7530769d9bad62c1d09667c3f01\"",
+   "lastModified": "Sat, 27 Jan 2024 02:34:51 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2004-02-23",
+    "title": "High Performance Network Connections - 2003   (nsf03529)",
+    "pages": 12,
+    "words": 5045,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, lang, lists-fail, tables-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2003/nsf03535/nsf03535.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.466Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "0e7f7af44e8134ed2991261109223e95",
+   "bytes": 256744,
+   "etag": "W/\"0e7f7af44e8134ed2991261109223e95\"",
+   "lastModified": "Sat, 27 Jan 2024 02:34:43 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-07-29",
+    "title": "Small Business Innovation Research and Small Business Technology Transfer Programs Phase I Solicitation FY-2003    nsf03535",
+    "pages": 18,
+    "words": 8569,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lang, lists-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2003/nsf03577/nsf03577.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.466Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "0deb0ba4d96fd6ec5bd11645b178b458",
+   "bytes": 266209,
+   "etag": "W/\"0deb0ba4d96fd6ec5bd11645b178b458\"",
+   "lastModified": "Sat, 27 Jan 2024 02:33:59 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-08-03",
+    "title": "Research Experiences for Undergraduates    nsf03577",
+    "pages": 15,
+    "words": 7585,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lang, lists-fail, tables-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2004/nsf04518/nsf04518.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.466Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "9f5b5ba0a1f0182ce2eaeaf01505429f",
+   "bytes": 334051,
+   "etag": "W/\"9f5b5ba0a1f0182ce2eaeaf01505429f\"",
+   "lastModified": "Sat, 27 Jan 2024 02:32:50 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2010-08-13",
+    "title": "Interdisciplinary Grants in the Mathematical Sciences (IGMS) nsf04518",
+    "pages": 8,
+    "words": 4383,
+    "images": 4,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lists-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2004/nsf04583/nsf04583.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.467Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "31803d4a7654ac57d5eddca9e953ad78",
+   "bytes": 420770,
+   "etag": "W/\"31803d4a7654ac57d5eddca9e953ad78\"",
+   "lastModified": "Sat, 27 Jan 2024 02:31:42 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2004-05-19",
+    "title": "Digital Library for Earth System Education (DLESE) Project Office nsf04583",
+    "pages": 12,
+    "words": 5075,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lang, lists-fail, tables-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2005/nsf05559/nsf05559.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.467Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "43c90ad7ab239bb468affff3ee8cdfa1",
+   "bytes": 399308,
+   "etag": "W/\"43c90ad7ab239bb468affff3ee8cdfa1\"",
+   "lastModified": "Sat, 27 Jan 2024 02:30:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-10-06",
+    "title": "Course, Curriculum, and Laboratory Improvement (CCLI) nsf05559",
+    "pages": 15,
+    "words": 8318,
+    "images": 3,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lang, lists-fail, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2005/nsf05560/nsf05560.pdf": {
+   "checkedAt": "2026-12-24T02:59:51.467Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "620a3389514e3fde77b25f7ab5ca8bd2",
+   "bytes": 451724,
+   "etag": "W/\"620a3389514e3fde77b25f7ab5ca8bd2\"",
+   "lastModified": "Sat, 27 Jan 2024 02:30:00 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2015-09-03",
+    "title": "Cyberinfrastructure TEAM (CI-TEAM): Demonstration Projects nsf05560",
+    "pages": 11,
+    "words": 5317,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "fail",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tagged-content-fail, lang, lists-fail, tables-fail, "
    ]
   }
  }
