@@ -1,0 +1,115 @@
+{
+ "runId": "2026-12-24T11-48-38-302Z-a016a8",
+ "week": "2026-W52",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-24T11:48:39.045Z",
+ "scanned": [
+  "4b4b7a78da7ce857",
+  "9067f8882604e136",
+  "00e8a0a212ba793f",
+  "73ecf247bbfa007e",
+  "8d8322ad30e19efa",
+  "53eac881a8d52c53",
+  "9d5cd843e92c06c7",
+  "d03b4b56cf4fc228",
+  "e215a830939447b9",
+  "bcc203094a87f4f0",
+  "d8568e2a2cc8fa47",
+  "46858f1543f746f1",
+  "aa0f27016c91c5d4",
+  "02f684f35ec02e38",
+  "1bbc5dc9b2a6635d",
+  "9198281ad4aaaa51",
+  "86ff29184c5769a3",
+  "938fa446dfc51a59",
+  "5decc28c7d3db8aa"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 105,
+  "checked": 105,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://web.demo.research.gov/proposalprep/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/phase-2/instructions"
+    ]
+   },
+   {
+    "url": "https://www.usmd.edu/newsroom/news/2397",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/minnowtech"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 19,
+  "alfa": 13,
+  "plain-language": 12,
+  "resources": 19,
+  "images": 19,
+  "standards": 13,
+  "public-interest": 4,
+  "link-check": 19,
+  "security": 1,
+  "lighthouse": 2,
+  "deprecated-html": 4,
+  "third-party": 2,
+  "sustainability": 2,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 19,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-24T11:50:40.005Z"
+}
