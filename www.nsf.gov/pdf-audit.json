@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-25T02:46:31.553Z",
+ "updatedAt": "2026-12-26T02:38:54.780Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -56488,6 +56488,645 @@
    },
    "errors": [
     "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf.gov/cise/bpc/White_Paper.pdf": {
+   "checkedAt": "2026-12-26T02:38:12.313Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "finalUrl": "https://www.nsf.gov/cise/bpc/White_Paper.pdf",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/bio/pubs/BIODMP061511.pdf": {
+   "checkedAt": "2026-12-26T02:38:18.773Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/eng/iip/sbir/documents/PhaseI_Budget_Guide.pdf": {
+   "checkedAt": "2026-12-26T02:38:21.054Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/geo/opp/documents/policy/AIL-POL_1000%2003%20Code%20of%20Conduct.pdf": {
+   "checkedAt": "2026-12-26T02:38:25.133Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/nsb/committees/archive/hurricane/initiative.pdf": {
+   "checkedAt": "2026-12-26T02:38:27.305Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/broadeningparticipation/framework-evaluating-impacts-broadening-participation-projects_1101.pdf": {
+   "checkedAt": "2026-12-26T02:38:34.079Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oia/activities/ceose/reports/2011-2012-ceose-biennial-report-508.pdf": {
+   "checkedAt": "2026-12-26T02:38:37.930Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oia/activities/ceose/reports/2019-2020-ceose-biennial-report-508.pdf": {
+   "checkedAt": "2026-12-26T02:38:40.179Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oise/eapsi/2017/2017_australia_eapsi_handbook.pdf": {
+   "checkedAt": "2026-12-26T02:38:42.417Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oise/eapsi/2017/2017_china_eapsi_handbook.pdf": {
+   "checkedAt": "2026-12-26T02:38:44.758Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oise/eapsi/2017/2017_eapsi_program_dates.pdf": {
+   "checkedAt": "2026-12-26T02:38:46.992Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2020/nsf20591/nsf20591.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.749Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "f944943d7b51d4d0af3f68cb32e6d4eb",
+   "bytes": 869470,
+   "etag": "W/\"f944943d7b51d4d0af3f68cb32e6d4eb\"",
+   "lastModified": "Sat, 27 Jan 2024 01:59:16 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2021-09-13",
+    "title": "Computer and Information Science and Engineering (CISE): Core Programs (nsf20591)  | NSF - National Science Foundation",
+    "pages": 16,
+    "words": 11572,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2021/nsf21534/nsf21534.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.750Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "33bb550b91e89412e650511ce0e7241f",
+   "bytes": 826708,
+   "etag": "W/\"33bb550b91e89412e650511ce0e7241f\"",
+   "lastModified": "Sat, 27 Jan 2024 01:58:15 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2020-11-24",
+    "title": "Understanding the Rules of Life: Microbiome Interactions and Mechanisms (URoL:MIM) (nsf21534) | NSF - National Science Foundation",
+    "pages": 12,
+    "words": 9057,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2021/nsf21585/nsf21585.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.751Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "48fbc89a5b01621deb549d93f97ea1ca",
+   "bytes": 824641,
+   "etag": "W/\"48fbc89a5b01621deb549d93f97ea1ca\"",
+   "lastModified": "Sat, 27 Jan 2024 01:57:21 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-11-22",
+    "title": "NSF Program on Fairness in Artificial Intelligence in Collaboration with Amazon (FAI) (nsf21585) | NSF - National Science Foundation",
+    "pages": 13,
+    "words": 9532,
+    "images": 10,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22521/nsf22521.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.751Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "5533e39cdcb337d28bf66b86f740a48b",
+   "bytes": 1411745,
+   "etag": "W/\"5533e39cdcb337d28bf66b86f740a48b\"",
+   "lastModified": "Fri, 09 Aug 2024 18:04:36 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-08-09",
+    "title": "Science and Technology Centers: Integrative Partnerships (STC) (nsf22521) | NSF - National Science Foundation",
+    "pages": 16,
+    "words": 13585,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22540/nsf22540.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.752Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "8c22811f52302745d2e9090225f4cf92",
+   "bytes": 785196,
+   "etag": "W/\"8c22811f52302745d2e9090225f4cf92\"",
+   "lastModified": "Tue, 21 Jan 2025 21:55:20 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-21",
+    "title": "Hydrologic Sciences (HS) (nsf22540) | NSF - National Science Foundation",
+    "pages": 11,
+    "words": 7721,
+    "images": 6,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "fail",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, headings-none, lists-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22550/nsf22550.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.752Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "8923468ffc4474cecc2b36d3dd543267",
+   "bytes": 855962,
+   "etag": "W/\"8923468ffc4474cecc2b36d3dd543267\"",
+   "lastModified": "Sat, 27 Jan 2024 01:55:47 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2022-03-28",
+    "title": "2022 Signals in the Soil (SitS) (nsf22550) | NSF - National Science Foundation",
+    "pages": 17,
+    "words": 14241,
+    "images": 11,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged, annotations-untagged, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2022/nsf22618/nsf22618.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.752Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "f3e0fe943d723832bf6895000763c867",
+   "bytes": 1577946,
+   "etag": "W/\"f3e0fe943d723832bf6895000763c867\"",
+   "lastModified": "Sat, 27 Jan 2024 01:54:33 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2023-11-21",
+    "title": "Formal Methods in the Field (FMitF) (nsf22618) | NSF - National Science Foundation",
+    "pages": 11,
+    "words": 8431,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, lists-warn, tables-fail, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23565/nsf23565.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.753Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "c02b9d350abf4868980a473f759b8f64",
+   "bytes": 865751,
+   "etag": "W/\"c02b9d350abf4868980a473f759b8f64\"",
+   "lastModified": "Thu, 04 Apr 2024 17:42:22 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2024-04-04",
+    "title": "NSF 23-565: Centers of Research Excellence in Science and Technology HBCU Research Infrastructure for Science and Engineering | NSF - U.S. National Science Foundation",
+    "pages": 21,
+    "words": 9572,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "fail",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "tagged-content-fail, headings-warn, lists-warn, annotations-tagging-fail, "
+   ]
+  },
+  "https://nsf.gov/nsb/publications/vision2030.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.753Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "1dda835a342c2015c30ef1d3bdf580cc",
+   "bytes": 16457228,
+   "etag": "\"1dda835a342c2015c30ef1d3bdf580cc\"",
+   "lastModified": "Fri, 13 Dec 2024 15:35:13 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/nsb/publications/2020/nsb202015.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2020-05-05",
+    "title": "National Science Board: Vision 2030",
+    "pages": 24,
+    "words": 9033,
+    "images": 59,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": []
+  },
+  "https://www.nsf.gov/bfa/dias/policy/sbir/sbiri_0524.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.755Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "74840205b9905521d6425002f3198e07",
+   "bytes": 488770,
+   "etag": "W/\"74840205b9905521d6425002f3198e07\"",
+   "lastModified": "Wed, 26 Feb 2025 16:53:28 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/files/sbiri-0524-r.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-23",
+    "title": "SBIR/STTR Phase I Grant General Conditions (SBIR-I) dated May 20, 2024",
+    "pages": 35,
+    "words": 14862,
+    "images": 2,
+    "category": "Policy",
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "alt-nested-fail, "
+   ]
+  },
+  "https://www.nsf.gov/eng/iip/sbir/Forms/SBIR_STTR_Funding_Agreement.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.756Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "a6bc6c11a57b8f1a566a0418274e3207",
+   "bytes": 32854,
+   "etag": "\"616877f0218f2e28727fbf93c89b55d7\"",
+   "lastModified": "Wed, 02 Dec 2026 20:21:18 GMT",
+   "finalUrl": "https://seedfund.nsf.gov/resources/awardees/phase-1/",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
+   ]
+  },
+  "https://www.nsf.gov/nsb/publications/vision2030.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.756Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "1dda835a342c2015c30ef1d3bdf580cc",
+   "bytes": 16457228,
+   "etag": "\"1dda835a342c2015c30ef1d3bdf580cc\"",
+   "lastModified": "Fri, 13 Dec 2024 15:35:13 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/nsb/publications/2020/nsb202015.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": true,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2020-05-05",
+    "title": "National Science Board: Vision 2030",
+    "pages": 24,
+    "words": 9033,
+    "images": 59,
+    "category": null,
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": []
+  },
+  "https://www.nsf.gov/nsb/sei/companion-brief/NSB-2018-7.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.758Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "30c3206e540191421c0eb29758e9d4ba",
+   "bytes": 176198,
+   "etag": "\"030c3206e540191421c0eb29758e9d4ba\"",
+   "lastModified": null,
+   "finalUrl": "https://ncses.nsf.gov/indicators",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
+   ]
+  },
+  "https://www.nsf.gov/od/iia/activities/ceose/reports/Full_2011-2012_CEOSE_Report_to_Congress_Final_03-04-2014.pdf": {
+   "checkedAt": "2026-12-26T02:38:54.758Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "0c5042a9244a1334a039efb2794d5e27",
+   "bytes": 94174,
+   "etag": "\"1798188338-gzip\"",
+   "lastModified": "Fri, 25 Dec 2026 08:45:38 GMT",
+   "finalUrl": "https://www.nsf.gov/od/oia",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
    ]
   }
  }
