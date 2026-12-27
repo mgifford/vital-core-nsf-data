@@ -1,6 +1,6 @@
 {
  "domain": "www.nsf.gov",
- "updatedAt": "2026-12-26T02:38:54.780Z",
+ "updatedAt": "2026-12-27T01:54:33.855Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -57127,6 +57127,695 @@
    "attempts": 1,
    "errors": [
     "Not a PDF file: no %PDF- header"
+   ]
+  },
+  "https://www.nsf.gov/od/oise/eapsi/2017/2017_japan_eapsi_handbook.pdf": {
+   "checkedAt": "2026-12-27T01:53:46.180Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oise/eapsi/2017/2017_korea_eapsi_handbook.pdf": {
+   "checkedAt": "2026-12-27T01:53:48.399Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oise/eapsi/2017/2017_new_zealand_eapsi_handbook.pdf": {
+   "checkedAt": "2026-12-27T01:53:50.772Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oise/eapsi/2017/2017_taiwan_eapsi_handbook.pdf": {
+   "checkedAt": "2026-12-27T01:53:52.967Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/od/oise/eapsi/2017/2017%20Singapore%20EAPSI%20Handbook.pdf": {
+   "checkedAt": "2026-12-27T01:53:55.015Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/pubs/2018/nsf18045/nsf18045.pdf": {
+   "checkedAt": "2026-12-27T01:53:56.516Z",
+   "week": "2026-W52",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/pubs/2021/nsf21201/nsf21201.pdf": {
+   "checkedAt": "2026-12-27T01:53:58.017Z",
+   "week": "2026-W52",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/pubs/policydocs/pappguide/nsf15001/gpg_3ex1.pdf": {
+   "checkedAt": "2026-12-27T01:53:59.518Z",
+   "week": "2026-W52",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/pubs/policydocs/pappguide/nsf16001/gpg_3ex1.pdf": {
+   "checkedAt": "2026-12-27T01:54:01.020Z",
+   "week": "2026-W52",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "disallowed by robots.txt for the scanner"
+   ]
+  },
+  "https://www.nsf.gov/sbe/bcs/arch/SAA_Data_Management_Plan_Guidance.pdf": {
+   "checkedAt": "2026-12-27T01:54:03.066Z",
+   "week": "2026-W52",
+   "httpStatus": 404,
+   "etag": "\"d665c80a02b6102979cd73beb4d22d9b\"",
+   "lastModified": "Mon, 23 Nov 2026 17:23:20 GMT",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 404"
+   ]
+  },
+  "https://www.nsf.gov/sbe/DMP/SBE_DataMgmtPlanPolicy_RevisedApril2018.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.822Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "405054fe11f67d17218372a3e772dc92",
+   "bytes": 61067,
+   "etag": "\"1798315682-gzip\"",
+   "lastModified": "Sat, 26 Dec 2026 20:08:02 GMT",
+   "finalUrl": "https://www.nsf.gov/sbe/data-management",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/files/MIP-Webinar-2025Jan14-Slides.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.822Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "cd58fb534a63af18ec323a60060e1397",
+   "bytes": 3229576,
+   "etag": "W/\"cd58fb534a63af18ec323a60060e1397\"",
+   "lastModified": "Thu, 23 Jan 2025 12:50:00 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2025-01-23",
+    "title": "MIP webinar soliciation NSF 25-521",
+    "pages": 29,
+    "words": 3012,
+    "images": 74,
+    "category": "Slides",
+    "checks": {
+     "tagged": "pass",
+     "title": "pass",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "figures missing alt text (count=3), "
+   ]
+  },
+  "https://www.nsf.gov/bfa/dias/policy/coa/faqs_coatemplatejan2023.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.823Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "fafba45f6ffcfc66ccbac4dfe94a3cb7",
+   "bytes": 79606,
+   "etag": "\"1798320520-gzip\"",
+   "lastModified": "Sat, 26 Dec 2026 21:28:40 GMT",
+   "finalUrl": "https://www.nsf.gov/funding/senior-personnel-documents/faq/coa",
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "Not a PDF file: no %PDF- header"
+   ]
+  },
+  "https://www.nsf.gov/bfa/dias/policy/papp/pappg17_1/45cfr690118_template.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.823Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "2bae1b628e69c7561f1ff31fd645ad28",
+   "bytes": 63136,
+   "etag": "W/\"2bae1b628e69c7561f1ff31fd645ad28\"",
+   "lastModified": "Wed, 20 Aug 2025 13:02:56 GMT",
+   "finalUrl": "https://nsf-gov-resources.nsf.gov/files/45cfr690118-template.pdf",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": true,
+    "published": "2016-11-04",
+    "title": null,
+    "pages": 1,
+    "words": 149,
+    "images": 0,
+    "category": "Policy",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": "pass",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/65_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.824Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "7b57b62b5a53565252818871947c4783",
+   "bytes": 43889,
+   "etag": "W/\"7b57b62b5a53565252818871947c4783\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:00 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2019 Budget Request",
+    "pages": 2,
+    "words": 557,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tables-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/66_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.824Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "aac2afb3fcc10fde6ea1638caa568c17",
+   "bytes": 41788,
+   "etag": "W/\"aac2afb3fcc10fde6ea1638caa568c17\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:00 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2019 Budget Request",
+    "pages": 4,
+    "words": 1449,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/67_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.824Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "3ec04e4d9fc5e21134a110ee155875ce",
+   "bytes": 241976,
+   "etag": "W/\"3ec04e4d9fc5e21134a110ee155875ce\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:00 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": null,
+    "pages": 20,
+    "words": 6993,
+    "images": 1,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "fail",
+     "headings": null,
+     "lists": "fail",
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, figures missing alt text (count=1), headings-none, lists-fail, tables-warn, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/68_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.824Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "5cd63749c73d49343e125a4c5de99478",
+   "bytes": 197907,
+   "etag": "W/\"5cd63749c73d49343e125a4c5de99478\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:00 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2019 Budget Request",
+    "pages": 26,
+    "words": 11573,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": "fail",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, tables-fail, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/69_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.824Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "754e6b98d97e059da13240edfe1c6241",
+   "bytes": 61296,
+   "etag": "W/\"754e6b98d97e059da13240edfe1c6241\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2019 Budget Request",
+    "pages": 8,
+    "words": 1873,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": "pass",
+     "tables": "pass",
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": "pass",
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/70_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.824Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "8071f3172ddef85667b0a89f175e5100",
+   "bytes": 10627,
+   "etag": "W/\"8071f3172ddef85667b0a89f175e5100\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "Technical Information",
+    "pages": 2,
+    "words": 100,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/71_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.825Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "2c5305cce4d794c1ddbc1685bcae6b7c",
+   "bytes": 18545,
+   "etag": "W/\"2c5305cce4d794c1ddbc1685bcae6b7c\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2019 Budget Request",
+    "pages": 2,
+    "words": 615,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": "pass",
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/72_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.825Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "8f10352ae3b4ca385f474f8917ffab23",
+   "bytes": 20269,
+   "etag": "W/\"8f10352ae3b4ca385f474f8917ffab23\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 Budget",
+    "pages": 2,
+    "words": 647,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/73_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.825Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "9a4ec2d5caf0d54fa41e3e3379da096a",
+   "bytes": 20468,
+   "etag": "W/\"9a4ec2d5caf0d54fa41e3e3379da096a\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 Budget",
+    "pages": 2,
+    "words": 694,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/74_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.825Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "f62c54d6017450a0c1e5ad043b9238a2",
+   "bytes": 13111,
+   "etag": "W/\"f62c54d6017450a0c1e5ad043b9238a2\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2020 Budget",
+    "pages": 1,
+    "words": 190,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, "
+   ]
+  },
+  "https://nsf-gov-resources.nsf.gov/about/budget/fy2020/pdf/75_fy2020.pdf": {
+   "checkedAt": "2026-12-27T01:54:33.825Z",
+   "week": "2026-W52",
+   "httpStatus": 200,
+   "md5": "bc31ce76bc26778ba3716121c9e88c36",
+   "bytes": 13387,
+   "etag": "W/\"bc31ce76bc26778ba3716121c9e88c36\"",
+   "lastModified": "Fri, 25 Aug 2023 13:37:01 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": false,
+    "broken": false,
+    "exempt": false,
+    "published": "2019-03-15",
+    "title": "NSF FY 2019 Budget Request",
+    "pages": 1,
+    "words": 191,
+    "images": 0,
+    "category": "Budget",
+    "checks": {
+     "tagged": "pass",
+     "title": "fail",
+     "language": "pass",
+     "bookmarks": "pass",
+     "taggedContent": "pass",
+     "figuresAlt": "pass",
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "pass",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "title, headings-none, "
    ]
   }
  }
