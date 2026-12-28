@@ -1,0 +1,140 @@
+{
+ "runId": "2026-12-28T11-15-03-566Z-2521e9",
+ "week": "2026-W53",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T11:15:04.818Z",
+ "scanned": [
+  "b7c980f411081953",
+  "cbcc84ab265984d9",
+  "1e1d872ee9f27751",
+  "87b70df7dbea2f30",
+  "a7360030e3a04642",
+  "4ffdd8f671caf5f6",
+  "d2478ba345a7d132",
+  "7b35e47497868b6e",
+  "206d852dc9864ba0",
+  "98356b6e74285710",
+  "cd72a4c70c69e2ee",
+  "89e36f25cb83a970",
+  "364d7c36a6680cd5",
+  "59a4e51340ef5240",
+  "06ed1e5dbea5be71",
+  "58e25d814936e7db",
+  "d61151990e52205f",
+  "0e5c2bb698f4c07b",
+  "82fc674e07b5fd6e",
+  "723d8ae82d6ceeeb",
+  "ab03e8724a879721",
+  "ad5fdbf8ccb9ae84",
+  "37289e6b87c5c8f3",
+  "eebd40b4dd27caea"
+ ],
+ "errors": [
+  {
+   "pageId": "aad1d9cec52b0989",
+   "url": "https://seedfund.nsf.gov/fastlane/form-prep-2",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://seedfund.nsf.gov/fastlane/form-prep-2\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 143,
+  "checked": 143,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://seedfund.nsf.gov/resources/awardees/supplement/overview/[/assets/files/awardees/ED-Supp-Template.docx](https://seedfund.nsf.gov/assets/files/awardees/ED-Supp-Template.docx)",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
+    ]
+   },
+   {
+    "url": "https://iperf.asee.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/supplement/overview"
+    ]
+   },
+   {
+    "url": "https://airloomenergy.com/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/airloom-energy"
+    ]
+   },
+   {
+    "url": "http://www.precisionpolyolefins.com/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=precision-polyolefins-llc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "public-interest": 3,
+  "link-check": 24,
+  "alfa": 13,
+  "plain-language": 16,
+  "security": 2,
+  "standards": 13,
+  "lighthouse": 2,
+  "tech": 2,
+  "third-party": 4
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 1,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T11:18:30.404Z"
+}
