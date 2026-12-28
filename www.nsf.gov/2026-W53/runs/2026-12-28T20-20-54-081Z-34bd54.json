@@ -1,0 +1,338 @@
+{
+ "runId": "2026-12-28T20-20-54-081Z-34bd54",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T20:20:54.602Z",
+ "scanned": [
+  "fe72e96a6c682242",
+  "9db8d4a41de38006",
+  "9dcc89e56ac545e3",
+  "e3dd8ed4ac4f8930",
+  "44eb6523895a51d8",
+  "aca5383e0da70f47",
+  "6f9d48ea77a046c1",
+  "553a3cfc5fa0052e",
+  "c74d1e02a0b750fd",
+  "160e9737baaccde1",
+  "d1e41e00002a63b6",
+  "579fc8684c4511cf",
+  "a1e7404870ff8be5",
+  "1767681ee492c36b",
+  "6ac9b40b96631a79",
+  "d1dbd7aa5eb62195",
+  "ce39ce2036c6c5fa",
+  "034dbac93c1dc0d9",
+  "2d58a16f382c30e0",
+  "8c5c7e8bcc2dde1f",
+  "7bf6ec22d77b98bd",
+  "1746c36efa891423",
+  "364283a1c8b5f5ca",
+  "d6d12723e69eb11e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 314,
+  "checked": 314,
+  "brokenCount": 29,
+  "broken": [
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sgp-sedimentary-geology-paleobiology/13691/nsf17-536/solicitation",
+     "https://www.nsf.gov/funding/opportunities/pfi-partnerships-innovation/5261/nsf05-566/solicitation",
+     "https://www.nsf.gov/funding/opportunities/earthscope/501035/nsf17-511/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sgp-sedimentary-geology-paleobiology/13691/nsf17-536/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/ear/resubmission_policy.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sgp-sedimentary-geology-paleobiology/13691/nsf17-536/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sgp-sedimentary-geology-paleobiology/13691/nsf17-536/solicitation",
+     "https://www.nsf.gov/funding/opportunities/earthscope/501035/nsf17-511/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.atetv.org/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ate-advanced-technological-education/nsf21-598/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ate-advanced-technological-education/nsf21-598/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/od/oia/programs/epscor/eligibility_table_fy2011.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/rii-c2-epscor-research-infrastructure-improvement-program-inter/5672/nsf10-598"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/crssprgm/pfi/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfi-partnerships-innovation/5261/nsf05-566/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfi-partnerships-innovation/5261/nsf05-566/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfi-partnerships-innovation/5261/nsf05-566/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfi-partnerships-innovation/5261/nsf05-566/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfi-partnerships-innovation/5261/nsf05-566/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfi-partnerships-innovation/5261/nsf05-566/solicitation"
+    ]
+   },
+   {
+    "url": "http://cte.ed.gov/employabilityskills/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ate-advanced-technological-education/nsf21-598/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_djLHVmEWSOOfPX5c8vfLjA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/informative-webinar-expandqise-prospective-pis-copis-virtual"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2024/nsf24523/nsf24523.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/informative-webinar-expandqise-prospective-pis-copis-virtual"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_DZG9VyO4QI2uorJNh-swmw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/informative-webinar-expandqise-prospective-pis-copis-virtual"
+    ]
+   },
+   {
+    "url": "http://www.earthscope.org/assets/uploads/pages/ES_EnO_Impl_Plan_2_07.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earthscope/501035/nsf17-511/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.earthscope.org/assets/uploads/pages/es_sci_plan_hi.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earthscope/501035/nsf17-511/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.earthscope.org/sites/default/files/escope/assets/uploads/pages/esdatapolicy.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earthscope/501035/nsf17-511/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/ear/EAR_data_policy_204.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earthscope/501035/nsf17-511/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earthscope/501035/nsf17-511/solicitation"
+    ]
+   },
+   {
+    "url": "https://public.nrao.edu/telescopes/alma/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/focus-areas/astronomy-space"
+    ]
+   },
+   {
+    "url": "https://public.nrao.edu/cdl/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/focus-areas/astronomy-space"
+    ]
+   },
+   {
+    "url": "https://public.nrao.edu/telescopes/vla/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/focus-areas/astronomy-space"
+    ]
+   },
+   {
+    "url": "https://public.nrao.edu/telescopes/vlba/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/focus-areas/astronomy-space"
+    ]
+   },
+   {
+    "url": "https://public.nrao.edu/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/focus-areas/astronomy-space"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/good-bye?https://creativecommons.org/licenses/by-sa/4.0/",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/focus-areas/astronomy-space"
+    ]
+   },
+   {
+    "url": "https://greenbankobservatory.org/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/focus-areas/astronomy-space"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 15,
+  "plain-language": 10,
+  "resources": 21,
+  "images": 21,
+  "link-check": 21,
+  "sustainability": 3,
+  "deprecated-html": 3,
+  "standards": 10,
+  "third-party": 4,
+  "lighthouse": 3,
+  "tech": 1,
+  "security": 2
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T20:24:49.189Z"
+}
