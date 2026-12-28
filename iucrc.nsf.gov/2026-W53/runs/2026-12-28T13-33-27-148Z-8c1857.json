@@ -1,0 +1,153 @@
+{
+ "runId": "2026-12-28T13-33-27-148Z-8c1857",
+ "week": "2026-W53",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T13:33:29.002Z",
+ "scanned": [
+  "c72f3a1d04ca72a4",
+  "7e141d1ef84cf0dc",
+  "7697a5f0d56621a1",
+  "6445828a57a60e5f",
+  "89a60b496be41404",
+  "b8e2e3a7905ec935",
+  "ba33937b4efe3f34",
+  "51be754c54945aeb",
+  "564d4a83757398b7",
+  "308e0488f8896ccc",
+  "e1078eb25568e7df",
+  "b2f05717ce6432c1",
+  "d1a71ad17c2cbde1",
+  "af7132aeafa60245",
+  "0f3dbacf5c96e38e",
+  "4625dea4fd069df6",
+  "bdf32fd9a1ccfa86",
+  "1290634836381462",
+  "c3a5f1571abf2b19",
+  "7bf7cc327b0ac966",
+  "01ff38c2a829ed27",
+  "e0923ae76e0412ad",
+  "203d82ff99d62ae4",
+  "133b1c33eaf2c712",
+  "7bf418d9c009a882"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 226,
+  "checked": 226,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://www.lanl.gov/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-non-ferrous-structural-alloy"
+    ]
+   },
+   {
+    "url": "http://www.janssen.com/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/advanced-mammalian-biomanufacturing-innovation-center"
+    ]
+   },
+   {
+    "url": "https://chapulfarms.com/chapul-farms",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-insect-biomanufacturing-and-innovation-cibi"
+    ]
+   },
+   {
+    "url": "https://info.bwc.ohio.gov/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-disruptive-musculoskeletal-innovations"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/achievements/membrane-based-technologies"
+    ]
+   },
+   {
+    "url": "https://www.amd.com/en.html",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "resources": 23,
+  "images": 23,
+  "third-party": 6,
+  "link-check": 23,
+  "plain-language": 9,
+  "sustainability": 4,
+  "alfa": 10,
+  "standards": 8,
+  "public-interest": 2,
+  "lighthouse": 2,
+  "tech": 4,
+  "deprecated-html": 1,
+  "security": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T13:36:22.441Z"
+}
