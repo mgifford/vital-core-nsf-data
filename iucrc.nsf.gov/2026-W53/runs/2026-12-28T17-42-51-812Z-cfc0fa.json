@@ -1,0 +1,137 @@
+{
+ "runId": "2026-12-28T17-42-51-812Z-cfc0fa",
+ "week": "2026-W53",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T17:42:52.658Z",
+ "scanned": [
+  "74d6ca561adf3a93",
+  "7ced58e1fe57f5b5",
+  "9abd8d598ecf78ab",
+  "a565d36ae70a47eb",
+  "c3b54239ed1d3919",
+  "2a4bf47cd1d4243b",
+  "f0aaac923ca168e3",
+  "4f01deb779cf6e3d",
+  "ed854310377f66f4",
+  "1969de495e88916a",
+  "89aeca6c9b3a7051",
+  "12d33aa143cda61d",
+  "1e875ad20189815f",
+  "f481df78f0fca5d0",
+  "697b6110d5b4a36c",
+  "7908ce9ecebc45bd",
+  "b27f6c93e53005f3",
+  "aff84d2f5d0bb447",
+  "fecaa8c89d20c88c",
+  "00f75ff96e970346",
+  "f46db172fb9bdf9b",
+  "6dfaa349496a376a",
+  "102f751138d824f0",
+  "92aabf4e9fbe1ad5",
+  "a0d39f043cb71f24"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 155,
+  "checked": 155,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://iucrc.nsf.gov/sites/default/files/2020-04/annual-costs.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation/annual-costs-archive"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2020/nsf20080/nsf20080.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/pubs/2020/nsf20570/nsf20570.htm?org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/universities/solicitation"
+    ]
+   },
+   {
+    "url": "https://crss.us/index.html",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-research-in-storage-systems"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "deprecated-html": 4,
+  "standards": 8,
+  "public-interest": 6,
+  "alfa": 10,
+  "plain-language": 7,
+  "security": 2,
+  "third-party": 5,
+  "lighthouse": 1,
+  "sustainability": 3,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T17:45:30.573Z"
+}
