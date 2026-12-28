@@ -1,0 +1,139 @@
+{
+ "runId": "2026-12-28T13-33-25-605Z-cff857",
+ "week": "2026-W53",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T13:33:26.284Z",
+ "scanned": [
+  "11a3ca1ad1a3ef05",
+  "2b01149d08ee621b",
+  "c1517f3e4e263328",
+  "f9985012368cc288",
+  "31ed1cc83d2e46fe",
+  "8b156ec02427d9f9",
+  "79ba68804e67850e",
+  "c2aa6e43a769e15f",
+  "4f2e3818d12277b4",
+  "5bd0785f7478d37b",
+  "478a973986cadeb5",
+  "b180fc142772a6cd",
+  "2ce516ddca7ddce6",
+  "67472f8071e96610",
+  "da260a4d80931551",
+  "87be30b7ced61ca5",
+  "e6203ddb2f95f266",
+  "556f1d4a738b4758",
+  "d2fabdebdf84f54e",
+  "c0a05233483e12a2",
+  "82dfd0a3b80c8715",
+  "7300d36c9c86bb76",
+  "8811ba37c19af33e",
+  "f2ba61646038abc1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3095,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.bea.gov/system/files/papers/WP2006-3.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsf24312"
+    ]
+   },
+   {
+    "url": "http://databank.worldbank.org/data/download/site-content/CLASS.xls",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20201/glossary"
+    ]
+   },
+   {
+    "url": "https://bulkdata.uspto.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-31",
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-27",
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-G"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/sbirsearch/award/all",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-31",
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-27",
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-G",
+     "https://ncses.nsf.gov/pubs/nsb20224/table/SINV-37"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "tech": 5,
+  "link-check": 24,
+  "alfa": 15,
+  "plain-language": 13,
+  "standards": 15,
+  "sustainability": 4,
+  "lighthouse": 1,
+  "deprecated-html": 2,
+  "third-party": 3
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T13:38:29.456Z"
+}
