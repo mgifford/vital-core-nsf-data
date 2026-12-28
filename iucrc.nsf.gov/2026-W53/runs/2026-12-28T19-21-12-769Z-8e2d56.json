@@ -1,0 +1,240 @@
+{
+ "runId": "2026-12-28T19-21-12-769Z-8e2d56",
+ "week": "2026-W53",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T19:21:15.875Z",
+ "scanned": [
+  "1bb13e7e8794ec0e",
+  "6b7d52150e8574dd",
+  "6482386a4c1660a4",
+  "a455022bd5c803f5",
+  "dca116d9b112fb37",
+  "6f9247dd70d23d63",
+  "5c20e8c690445650",
+  "5b0feb90a723e240",
+  "c907094144528796",
+  "1d474bbbcc2f3e78",
+  "6bf8a9f2bfcd421f",
+  "aa2bb65a27d91da0",
+  "aec13f12aba374a4",
+  "fcf1fe3418cefe2b",
+  "a4bfd6ea1b2f0cb7",
+  "743b68bcbe8ee18b",
+  "2510038527ab736a",
+  "a8c2bba5974cfa78",
+  "05bfc5d7f5d7a8fe",
+  "662f6d4953cd1c8a",
+  "7b8d424dc4fcb7b3",
+  "e09249c1fb565a55",
+  "970e2491656bd049",
+  "5fa8a82255c752a0"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 283,
+  "checked": 283,
+  "brokenCount": 17,
+  "broken": [
+   {
+    "url": "https://crsf.umaine.edu/forest-research/cafs/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-forestry-systems"
+    ]
+   },
+   {
+    "url": "https://www.quinaultindiannation.com/163/Quinault-Division-of-Natural-Resources-Q",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-forestry-systems"
+    ]
+   },
+   {
+    "url": "https://www.spi-ind.com/Operations/Seneca",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-forestry-systems"
+    ]
+   },
+   {
+    "url": "https://www.vaneck.com/de/en/our-firm/forest-project/",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-forestry-systems"
+    ]
+   },
+   {
+    "url": "https://internationalforestcogov.com/",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-forestry-systems"
+    ]
+   },
+   {
+    "url": "https://www.arl.army.mil/",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/multi-functional-integrated-system-technology"
+    ]
+   },
+   {
+    "url": "https://mds-rely.org/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-materials-data-science-for-reliability-and-degradation-mds-rely"
+    ]
+   },
+   {
+    "url": "https://www.raytheon.com/cyber",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
+    ]
+   },
+   {
+    "url": "https://www.usaa.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-interdisciplinary-research-on-convective-storms"
+    ]
+   },
+   {
+    "url": "http://nsfcbl.ai/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/adobe.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/atombeamtech.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/deadsetbit.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/qualcomm.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/etri.re.kr",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-big-data-learning/l3harris.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-big-data-learning"
+    ]
+   },
+   {
+    "url": "http://www.analog.com/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-hardware-and-embedded-system-security-and-trust"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 4,
+  "axe": 22,
+  "alfa": 14,
+  "plain-language": 9,
+  "resources": 22,
+  "images": 22,
+  "standards": 17,
+  "security": 1,
+  "link-check": 22,
+  "lighthouse": 4,
+  "public-interest": 2,
+  "third-party": 4,
+  "deprecated-html": 2,
+  "tech": 5
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T19:24:36.235Z"
+}
