@@ -1,0 +1,483 @@
+{
+ "runId": "2026-12-28T11-12-56-961Z-bc16a1",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T11:12:57.446Z",
+ "scanned": [
+  "b6a956f41bc38430",
+  "9f5478c921d422d5",
+  "f5018ba89032e5f2",
+  "eead207eb19fc905",
+  "303062d494631379",
+  "f5402a52fff906f6",
+  "d6b553681761da68",
+  "956f83609d06c34d",
+  "5aca3f14a2d7a099",
+  "19642ce8ccaa2909",
+  "f1d0b1b41171f06e",
+  "fe583df1cb6fc1a5",
+  "757571846790c106",
+  "2a82222b01436ac8",
+  "1f2e927fab659eec",
+  "c3fe727b679722c3",
+  "9430410c9c26cdaf",
+  "e6bbdaa8de035699",
+  "67a10063009a7ae1",
+  "3cc8faa7615e2c2b",
+  "c781f7700653c868",
+  "1858e3cdfed8896d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 306,
+  "checked": 306,
+  "brokenCount": 47,
+  "broken": [
+   {
+    "url": "https://debblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-early-career-researchers/2021-03-08"
+    ]
+   },
+   {
+    "url": "https://debblog.nsfbio.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-early-career-researchers/2021-03-08"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_xLmrYjP7RRyCkX2yGuzymg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-early-career-researchers/2021-03-08"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/deb/DEB%20Virtual%20Office%20Hour%20ECR.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-early-career-researchers/2021-03-08"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/deb/DEB%20Virtual%20Office%20Hours%20-%20Early%20Career.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/deb-virtual-office-hour-early-career-researchers/2021-03-08"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/the-press-office/2013/06/14/presidential-memorandum-expanding-americas-leadership-wireless-innovatio",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/sites/default/files/microsites/ostp/pcast_spectrum_report_final_july_20_2012.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/ast/2015_ears_workshop_final_report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/ast/ears_workshop_final_report_ce_final_corr.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/12800/spectrum-management-for-science-in-the-21st-century",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/catalog/11719/handbook-of-frequency-allocations-and-spectrum-protection-for-scientific-uses",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation",
+     "https://www.nsf.gov/funding/opportunities/us-ignite/505136/nsf16-553/solicitation",
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/iip/sbir/definitions.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation",
+     "https://www.nsf.gov/funding/opportunities/us-ignite/505136/nsf16-553/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf14043",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation",
+     "https://www.nsf.gov/funding/opportunities/us-ignite/505136/nsf16-553/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation",
+     "https://www.nsf.gov/funding/opportunities/us-ignite/505136/nsf16-553/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/sites/whitehouse.gov/files/images/NSCI%20Strategic%20Plan.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/spx-scalable-parallelism-extreme/505348/nsf19-505"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/nsci",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/spx-scalable-parallelism-extreme/505348/nsf19-505"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/news/civic-innovation-challenge-awards-support-community-based",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/improving-disaster-resiliency-focusing-local-challenges"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_b-kN-N0LT8mLqF8JUG_2dw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/epscor-research-fellows-office-hours/2024-03-21"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2019/nsf19582/nsf19582.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/cise-research-experiences-undergraduates-reu-program-webinar"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/the-press-office/2012/06/13/we-can-t-wait-president-obama-signs-executive-order-make-broadband-const",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/us-ignite/505136/nsf16-553/solicitation"
+    ]
+   },
+   {
+    "url": "http://earsworkshop.wireless.vt.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ears-enhancing-access-radio-spectrum/503480/nsf16-537/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.whitehouse.gov/administration/eop/ostp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/us-ignite/505136/nsf16-553/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.us-ignite.org/hub/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/us-ignite/505136/nsf16-553/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.ncjrs.gov/pdffiles1/nij/249776.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/us-ignite/505136/nsf16-553/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2003/nsf032/bicexamples.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.inside.nsf.gov/od/oia/programs/mri/start.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/divisions/che/news/c_notices.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.geo.nsf.gov/EAR/IF/facil.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.geo.nsf.gov/cgi-bin/geo/showprog.plid=39&div=oce",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.geo.nsf.gov/oce/ocefac_over.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/divisions/dms/news/c_notices.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/mps/ast/ati.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubsys/ods/getpub.cfm?nsf0025",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/dbi/dbi_instrument.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/progdes/nsf98119.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/stis1995/nsf9513/nsf9513.txt",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2000/nsf005/nsf005.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/1998/nsf98132/nsf98132.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2001/nsf0128rev/nsf0128rev.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/imr-instrumentation-materials-research/5452/nsf05-522/solicitation"
+    ]
+   },
+   {
+    "url": "http://decision-analysis.society.informs.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/drms-decision-risk-management-sciences/5423/pd98-1321"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "alfa": 12,
+  "resources": 22,
+  "images": 22,
+  "standards": 12,
+  "link-check": 22,
+  "plain-language": 10,
+  "third-party": 8,
+  "deprecated-html": 2,
+  "security": 4,
+  "public-interest": 4,
+  "lighthouse": 3,
+  "tech": 2,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T11:16:34.161Z"
+}
