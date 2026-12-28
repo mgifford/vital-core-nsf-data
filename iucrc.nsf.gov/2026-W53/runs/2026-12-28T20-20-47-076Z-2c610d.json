@@ -1,0 +1,137 @@
+{
+ "runId": "2026-12-28T20-20-47-076Z-2c610d",
+ "week": "2026-W53",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T20:20:47.920Z",
+ "scanned": [
+  "bf2665a589266a3b",
+  "3ce1d8da3b2f7243",
+  "5f203d98fb8735bf",
+  "168cc649b810bb38",
+  "1de555a04b0a8378",
+  "f4dde08c846d9326",
+  "1eccc4e47ef6db61",
+  "03c01f86d677fbd6",
+  "d02babcf0e4bc563",
+  "a61512c1f52d06c4",
+  "381a2a3c45b50df8",
+  "9212677a4fa1fea1",
+  "7391fce832cf4516",
+  "acbd368e2b7ea93a",
+  "3373e1abfc8cbbca",
+  "6fb1400e2198563c",
+  "b7edaba4fd0950e5",
+  "2cfa44ab869bef19",
+  "ec1d56132b4ae10e",
+  "9a7ea8a56b872626",
+  "fd727701f775e846",
+  "1c7bd59cf1ba69af",
+  "8da37a7b0875a26e",
+  "9a643f971dbcdee9",
+  "d271b2cdf5b82275"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 155,
+  "checked": 155,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.avangrid.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/wind-energy-science-technology-and-research"
+    ]
+   },
+   {
+    "url": "https://www.ge.com/renewableenergy/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/wind-energy-science-technology-and-research"
+    ]
+   },
+   {
+    "url": "http://www.netcentric.cse.unt.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/net-centric-and-cloud-software-and-system"
+    ]
+   },
+   {
+    "url": "https://getcruise.com/",
+    "status": 0,
+    "reason": "CERT_HAS_EXPIRED",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/efficient-vehicles-and-sustainable-transportation-systems"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "plain-language": 13,
+  "deprecated-html": 4,
+  "resources": 22,
+  "images": 22,
+  "link-check": 22,
+  "standards": 10,
+  "sustainability": 3,
+  "alfa": 9,
+  "tech": 4,
+  "third-party": 4,
+  "security": 1,
+  "public-interest": 1,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T20:23:04.252Z"
+}
