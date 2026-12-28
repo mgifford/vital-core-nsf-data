@@ -1,0 +1,141 @@
+{
+ "runId": "2026-12-28T17-40-45-700Z-201667",
+ "week": "2026-W53",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T17:40:49.090Z",
+ "scanned": [
+  "1e7957d1f40a606c",
+  "cf6acdbee8c7683b",
+  "1de509068538445f",
+  "4e870677a5640072",
+  "32a43fde85531505",
+  "0967deaa8401dfb9",
+  "c4b48983925d5ee5",
+  "281826790bb35579",
+  "c3f4bc711c764ca8",
+  "094f7dad89a58c5c",
+  "64e29a5413eb0666",
+  "b49fd27c71584621",
+  "f77ee3f2b8a03358",
+  "0d5fd813ce94efe3",
+  "ce4d791bd50ea0bb",
+  "02a1c279a7744462",
+  "dcb39eb87f0f97db",
+  "2e04727ae27c6de4",
+  "6409d0581eaba548",
+  "b656e14336ad2b90",
+  "6e97db78e90474bc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 3087,
+  "checked": 500,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.bea.gov/data/gdp/gross-domestic-product%C2%A0(accessed",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb202326/figure/URD-6"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/rdas",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/earned-doctorates/2023"
+    ]
+   },
+   {
+    "url": "http://ncses.nsf.gov/sed/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/earned-doctorates/2023"
+    ]
+   },
+   {
+    "url": "https://ncses.nsf.gov/wmpd",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/earned-doctorates/2023"
+    ]
+   },
+   {
+    "url": "https://ncsesdata.nsf.gov/rdas/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://ncses.nsf.gov/surveys/earned-doctorates/2023"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "plain-language": 11,
+  "resources": 21,
+  "images": 21,
+  "standards": 10,
+  "link-check": 21,
+  "alfa": 9,
+  "tech": 3,
+  "security": 1,
+  "sustainability": 1,
+  "third-party": 2,
+  "public-interest": 3,
+  "lighthouse": 1,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 7,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T17:44:38.838Z"
+}
