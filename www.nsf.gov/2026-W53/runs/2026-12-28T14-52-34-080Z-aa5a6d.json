@@ -1,0 +1,181 @@
+{
+ "runId": "2026-12-28T14-52-34-080Z-aa5a6d",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T14:52:34.600Z",
+ "scanned": [
+  "b5a239b06df705c5",
+  "7d8bb83f3da8e3fa",
+  "1a13c786c799b99e",
+  "110a09c9d2a04f45",
+  "927330438233c469",
+  "34f4f0c17808bc50",
+  "268a919c386d6815",
+  "ed41d0fb2f4da6cc",
+  "7ff061189a5507c3",
+  "702d094a0b8c31d4",
+  "9033682569fec066",
+  "7492f05101ff2667",
+  "f76dda4251b39412",
+  "c252250fc0be3bc2",
+  "2d7204487831303b",
+  "29c28e8ef574ee0c",
+  "b5e5e3b4b05a9cf5",
+  "4a1835c9c62c5d87",
+  "0ef2ab9cbbba78b6",
+  "b9ea85e518d6b5de",
+  "bec740fe69aa9c92"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 352,
+  "checked": 352,
+  "brokenCount": 10,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/mps/che/workshops/data_chemistry_workshop_report_03262018.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-data-driven-discovery-science-chemistry-d3sc/nsf18-075"
+    ]
+   },
+   {
+    "url": "http://www.iram-institute.org/EN/30-meter-telescope.php",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/astronomers-capture-first-image-black-hole"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/oad/cise_bp.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf19-589/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf19-589/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs/nsf14-576/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045&org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf19-589/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_po2TXu0XQRaToJGwxyCA5g",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/i-corps-hubs-qa-webinar"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs/nsf14-576/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs/nsf14-576/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2014/nsf14043/nsf14043.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs/nsf14-576/solicitation"
+    ]
+   },
+   {
+    "url": "http://aro.as.arizona.edu/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.nsf.gov/news/astronomers-capture-first-image-black-hole"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "resources": 20,
+  "images": 20,
+  "standards": 10,
+  "third-party": 6,
+  "link-check": 20,
+  "alfa": 8,
+  "plain-language": 10,
+  "deprecated-html": 3,
+  "security": 1,
+  "tech": 1,
+  "lighthouse": 1,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T14:55:53.357Z"
+}
