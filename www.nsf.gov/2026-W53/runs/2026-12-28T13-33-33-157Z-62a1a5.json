@@ -1,0 +1,207 @@
+{
+ "runId": "2026-12-28T13-33-33-157Z-62a1a5",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T13:33:33.619Z",
+ "scanned": [
+  "38040d8077c15315",
+  "5fbe132c6e7ae88d",
+  "6713088ca72b7825",
+  "a6067edf93b4e715",
+  "e93076e7570aac7b",
+  "23fbbd742fa3bc6a",
+  "0ecf4da29bc6ddad",
+  "f31fdcf79a444de3",
+  "69da429b10b98009",
+  "054ebb461bc41800",
+  "61352972594ba972",
+  "751a02733d2379fb",
+  "2c344b4f0e97dab8",
+  "377211acac5ca161",
+  "bb378be78a1464a7",
+  "a66f47b0359e3acb",
+  "1768e329b444bf66",
+  "17545ffd6471ae07",
+  "37a5c93b11dcc5f9",
+  "31b8281bf6978155",
+  "3813b5818ef90b7b",
+  "22f984a8ffc199c4",
+  "8fd891b4e8d102c4",
+  "262232b7a14671f5"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 320,
+  "checked": 320,
+  "brokenCount": 13,
+  "broken": [
+   {
+    "url": "https://iperf.asee.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/postdocs"
+    ]
+   },
+   {
+    "url": "https://iperf.asee.org/eligibility/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/postdocs"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ascent-addressing-systems-challenges-through-engineering-teams/505732/nsf20-511/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ascent-addressing-systems-challenges-through-engineering-teams/505732/nsf20-511/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_KuwbD3_3TZGXwiKnMQeeOw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/navigating-ear-postdoctoral-fellowship-program-0/2024-11-18"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/initiative/committee-on-the-organization-and-management-of-research-in-astronomy-and-astrophysics",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/events/postponed-astronomy-astrophysics-advisory-committee-january/2025-01-30"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_ihbu7M8uTYG1GQjf0F6YHw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/postponed-astronomy-astrophysics-advisory-committee-january/2025-01-30"
+    ]
+   },
+   {
+    "url": "https://www.nature.com/articles/s41586-022-05049-6",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/news/awash-potential-wastewater-provides-early-detection-sars-cov"
+    ]
+   },
+   {
+    "url": "https://research.gwu.edu/sites/research.gwu.edu/files/downloads/CEW_FinalReport_040714.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-cybersecurity-education-eagers-pushing-dimensions-domain/nsf14-075"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/staff/sub_div.jsp?org=IIS&orgId=3947",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/systems-context-cluster/13400/14713"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/office-hours/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hours-opportunities-primarily"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_rcG95iI9QOOed-VfarsHFQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hours-opportunities-primarily"
+    ]
+   },
+   {
+    "url": "https://mcbblog.nsfbio.com/category/blog/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/events/mcb-virtual-office-hours-opportunities-primarily"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "resources": 23,
+  "images": 23,
+  "third-party": 8,
+  "lighthouse": 2,
+  "link-check": 23,
+  "alfa": 14,
+  "plain-language": 10,
+  "standards": 15,
+  "security": 2,
+  "sustainability": 2,
+  "public-interest": 2,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T13:37:12.585Z"
+}
