@@ -1,0 +1,104 @@
+{
+ "runId": "2026-12-29T16-43-45-107Z-d66811",
+ "week": "2026-W53",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T16:43:45.987Z",
+ "scanned": [
+  "34e59341be98cdc6",
+  "97478b6ebd315411",
+  "0cccd5db5c699d90",
+  "8f06028bd28f93c8",
+  "50c707c7d670d9fd",
+  "6295d510f882666d",
+  "ebb963981d434a9e",
+  "6ad9b0de3787d346",
+  "952128556fce4cf5",
+  "11b83b3337b2d25f",
+  "598d8dde160f15e0",
+  "56eabf61a28eb4b5",
+  "6487905d26daeaaf",
+  "49948783cd1ecbac",
+  "5543fdafda653b10",
+  "69b98ed530f6037b",
+  "26905d461a71efd5",
+  "9e2a52bdc6277631",
+  "c9456120041df621",
+  "07048a4482b93b4a",
+  "f850868546ebf885",
+  "32ff4b7c976cb09f",
+  "db0d5584b8c5cb73",
+  "6f95df55da483fc0",
+  "3af92f08719fb6aa"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 128,
+  "checked": 128,
+  "brokenCount": 0,
+  "broken": []
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 15,
+  "resources": 25,
+  "images": 25,
+  "standards": 15,
+  "lighthouse": 4,
+  "link-check": 25,
+  "sustainability": 3,
+  "tech": 7,
+  "alfa": 10,
+  "third-party": 5,
+  "security": 4,
+  "public-interest": 2,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T16:46:53.511Z"
+}
