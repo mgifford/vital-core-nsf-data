@@ -1,0 +1,272 @@
+{
+ "runId": "2026-12-29T15-45-10-001Z-41ade4",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T15:45:12.258Z",
+ "scanned": [
+  "5525595289ab22bd",
+  "c82532e0169f17d4",
+  "891484f87381dfba",
+  "dd3b34ca358adcf5",
+  "f356b91efffba706",
+  "f7b855d0c77139be",
+  "a466a21c60cd02f7",
+  "85757c0b94e1d4a8",
+  "14bf34dae0987f9b",
+  "f3b89c2c3cbaf344",
+  "79611a5a93179f3f",
+  "d3924386067f6dde",
+  "913e26702886191f",
+  "0604259398a718a8",
+  "57f775abeae6f26f",
+  "84a8e49b2eaa8346",
+  "c595168733becde7",
+  "fad079d6141719ed",
+  "b09db091b03ca9b6",
+  "363d442f57aa6563",
+  "59d5c864f2e728c8",
+  "a5f1793724cb79aa",
+  "cb6aa24edd6f5622",
+  "ff33d2cb527bd49a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 302,
+  "checked": 302,
+  "brokenCount": 21,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_KV4lI3dCQsyp-2D2K1a4mQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dms-virtual-office-hours-27"
+    ]
+   },
+   {
+    "url": "https://www.nature.com/articles/s42003-022-03085-6.epdf?sharing_token=3PM92qe7YO8zW5MTganJwNRgN0jAjWel9jnR3ZoTv0M3jhEsJya8-EhzXbe8fmoPkOkhf4aAgr08nTBaz28ZFf9nf-9XGls_68J0kUXl6x67WrKN77_uRjFZk2vhCW5FVim_2lstbY5NIRAVWNJHe9NwjOcvdnOpOUr866SvMBo%3D",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/plant-smoke-detectors-evolve-hormone-sensors"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJIsdeiqrj4qHxA3q8n-1VrOPm2UgEYdS68",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/information-intelligent-systems-iis-office-hours-17"
+    ]
+   },
+   {
+    "url": "https://www.nature.com/articles/s41558-023-01603-w",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/sea-level-rise-poses-particular-risk-asian-megacities"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22586/nsf22586.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/2025-engcbet-career-program-webinar"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/WDgpFS46TiKeFpIiq5WsSQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/2025-engcbet-career-program-webinar"
+    ]
+   },
+   {
+    "url": "https://c/Users/ehuertas/AppData/Local/Microsoft/Windows/INetCache/Content.Outlook/WGCG96LG/CUE%20webinar%202024.docx",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.nsf.gov/events/educateai-computing-undergraduate-education-iusecue-webinar/2024-05-09"
+    ]
+   },
+   {
+    "url": "https://www.nserc-crsng.gc.ca/Innovate-Innover/NSF-NSF/index_eng.asp",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gc-global-centers/nsf23-557"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItde2urTkoGwmTtDH7Gjg_WAlQrdQTCGU",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/educateai-computing-undergraduate-education-iusecue-webinar/2024-05-09"
+    ]
+   },
+   {
+    "url": "http://nsf.gov/staff/staff_bio.jsp?lan=dlfisher&org=NSF&from_org=NSF",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/netse-network-science-engineering/503325/103539"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/pubs/2010/nsf10528/nsf10528.htm?org=NSF",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/netse-network-science-engineering/503325/103539"
+    ]
+   },
+   {
+    "url": "https://www.informalscience.org/sites/default/files/TheUserFriendlyGuide.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf23-563/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.informalscience.org/sites/default/files/Eval_Framework.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf23-563/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf13127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf23-563/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf03-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf03-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2003/nsf03517/htpp://www.nsf.gov/pubsys/ods/getpub.cfm?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf03-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf03-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf03-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf03-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/qsb-quantitative-systems-biotechnology/5495/nsf03-517/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 4,
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "standards": 8,
+  "public-interest": 3,
+  "link-check": 24,
+  "alfa": 15,
+  "plain-language": 13,
+  "third-party": 5,
+  "security": 2,
+  "tech": 3,
+  "deprecated-html": 1,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T15:48:27.254Z"
+}
