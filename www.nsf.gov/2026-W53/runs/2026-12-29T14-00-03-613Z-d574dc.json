@@ -1,0 +1,227 @@
+{
+ "runId": "2026-12-29T14-00-03-613Z-d574dc",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T14:00:06.491Z",
+ "scanned": [
+  "57679cae70565a36",
+  "867d987efd781b4f",
+  "0e7a881ccfb15005",
+  "3870c78b8a94be10",
+  "11bc77e5e018e201",
+  "12d5c83e8417aea2",
+  "963ef712f4851d68",
+  "d7438d8aec189635",
+  "8660744bfd313f9c",
+  "1c4a9ee7cd61aab1",
+  "74db27bd312b5cca",
+  "62db6a00363cf7df",
+  "01304942a6c7634c",
+  "9440a4c19fe7a5a0",
+  "430edf7b33876dd2",
+  "06a3b1169e41b0c1",
+  "b765401b14f8ea05",
+  "dd8e1510ef55b863",
+  "00bead2f095d9aa9",
+  "505add3c59fdf244",
+  "0ecc3d8b0919e5af"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 338,
+  "checked": 338,
+  "brokenCount": 16,
+  "broken": [
+   {
+    "url": "https://coreinstitute.formstack.com/forms/core_2023",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/initiatives/convergence-accelerator/updates/nsfs-convergence-accelerator-funding-use"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_EbpN3RlVSc-M4yD-o2WynQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/astronomy-astrophysics-advisory-committee-6"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/initiative/committee-on-the-organization-and-management-of-research-in-astronomy-and-astrophysics",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/events/astronomy-astrophysics-advisory-committee-6"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/edu/CREST.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-planning-proposals-centers-research-excellence-science/nsf24-029"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf20025",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program/nsf20-525"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_854SLoyjT6SkAw8Y30pBDQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/information-intelligent-systems-iis-office-hours-cise/2022-06-16"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/node/112977",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/nsb/updates/statement-sexual-harassment-misconduct-us-antarctic-program"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22586/nsf22586.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/2022-nsf-career-foundation-wide-program-briefing/2022-05-10"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2020/nsf20025/nsf20025.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/2022-nsf-career-foundation-wide-program-briefing/2022-05-10"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/grand_chall.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/funding-opportunities-neuroscience/500023/100049"
+    ]
+   },
+   {
+    "url": "https://cue.northwestern.edu/",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/iuse-cue-improving-undergraduate-stem-education-computing/505630/nsf22-588/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.includesnetwork.org/events/event-description?CalendarEventKey=058c60a6-2931-4f2c-a33c-c73fcff46580&CommunityKey=5e902dcd-362e-47be-a076-16bc71e2f038&Home=%2fhome",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-includes-planning-grants/505679/updates/94694"
+    ]
+   },
+   {
+    "url": "https://nsf.gov/ehr/INCLUDESVideo.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/nsf-includes-planning-grants/505679/updates/94694"
+    ]
+   },
+   {
+    "url": "http://paesmem.net/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ease-excellence-awards-science-engineering-program/5473/nsf16-534"
+    ]
+   },
+   {
+    "url": "http://cadlab.cs.ucla.edu/expeditions_pi_meeting/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/expeditions-expeditions-computing"
+    ]
+   },
+   {
+    "url": "https://doi.org/10.17226/24926",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/iuse-cue-improving-undergraduate-stem-education-computing/505630/nsf22-588/solicitation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 20,
+  "resources": 20,
+  "images": 20,
+  "standards": 12,
+  "lighthouse": 4,
+  "link-check": 20,
+  "plain-language": 10,
+  "third-party": 6,
+  "alfa": 8,
+  "deprecated-html": 1,
+  "public-interest": 2,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T14:04:09.271Z"
+}
