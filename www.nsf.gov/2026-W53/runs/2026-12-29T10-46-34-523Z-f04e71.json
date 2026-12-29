@@ -1,0 +1,207 @@
+{
+ "runId": "2026-12-29T10-46-34-523Z-f04e71",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T10:46:35.127Z",
+ "scanned": [
+  "7292d787c4e6aa0a",
+  "13a72c4bfa131487",
+  "4cb8ce4d51f64aa5",
+  "11550cbd3bff246c",
+  "d246a4a44a35385f",
+  "916910e2b864b354",
+  "e11e4ef766473ee4",
+  "e6e45490e31e447e",
+  "3cb6bc72d8030941",
+  "47a4eecfcb5aa230",
+  "3d43fa3a33848884",
+  "2692059c187d0bd5",
+  "7ed46c0da430de77",
+  "84060611a952eb04",
+  "a356e96a35e1135d",
+  "47ead6cc422a7004",
+  "5ff42bf84ee9e2a4",
+  "bde9aeff9d22256f",
+  "81114852de61de06",
+  "b73d6e61301e3da0",
+  "7d3418316b2eace8",
+  "20d8b68f852e64c9",
+  "87667dc8e93f0d4a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 289,
+  "checked": 289,
+  "brokenCount": 13,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/pubs/2023/nsf23614/nsf23614.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-nih-smart-health-solicitation-webinar-0"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_EpgdXszkSXizPbalCsJuig",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-nih-smart-health-solicitation-webinar-0"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2001/nsf01113/nsf01113.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-sbe-physical-anthropology-program-changes-ddi-program/nsf03-059"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_x4uhC_i9T3G8HqbJbTlIdQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/division-biological-infrastructure-dbi-virtual-office-hours-0/2024-11-19"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf06-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf06-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf06-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf06-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf06-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/shb-cise-cross-cutting-programs-fy-2011/13451/nsf06-517/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.surveymonkey.com/r/pac_potential_reviewer",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pac-perception-action-cognition"
+    ]
+   },
+   {
+    "url": "https://www.surveymonkey.com/r/sbe_pac_mailing_list",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pac-perception-action-cognition"
+    ]
+   },
+   {
+    "url": "http://www.opm.gov/fedhol/index.htm",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-sbe-physical-anthropology-program-changes-ddi-program/nsf03-059"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "plain-language": 9,
+  "resources": 21,
+  "images": 21,
+  "standards": 11,
+  "security": 1,
+  "link-check": 21,
+  "sustainability": 4,
+  "alfa": 9,
+  "third-party": 4,
+  "public-interest": 2,
+  "lighthouse": 3,
+  "tech": 3,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T10:50:41.434Z"
+}
