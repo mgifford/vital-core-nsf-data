@@ -1,0 +1,176 @@
+{
+ "runId": "2026-12-29T12-55-18-273Z-f30239",
+ "week": "2026-W53",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T12:55:19.129Z",
+ "scanned": [
+  "fa5a83013d5c48df",
+  "9de9dab646bde450",
+  "ae811fdf5d484bfb",
+  "2114299063fcd666",
+  "ddff410ca594ea8e",
+  "b78d21630edb2acc",
+  "08f8222fbe092ac3",
+  "25e1eab0b5fe277b",
+  "b8cc7a0997ef8184",
+  "49e1576645851fcb",
+  "9a03c2a541822b26",
+  "33ddf92e53c69627",
+  "338c30990bfa1fdc",
+  "6b847ee9fb73e203",
+  "4dde3ff038aa5b63",
+  "3e51345c637ceb65",
+  "70607f7e896afd8a",
+  "164e830557062c08",
+  "ecbf06e1359c4235",
+  "c4c0f4f61b09a8b5",
+  "bae1d3973065408b",
+  "b59c09ecf5355ffb",
+  "5bebca62896e5dd1",
+  "6fcb309ae5c223d9",
+  "e63795ce73b9b21f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 245,
+  "checked": 245,
+  "brokenCount": 9,
+  "broken": [
+   {
+    "url": "https://www.amd.com/en.html",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-intelligent-distributed-embedded-applications-and-systems-ideas"
+    ]
+   },
+   {
+    "url": "http://sibs.uncc.edu/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/sustainably-integrated-buildings-and-sites"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-soil-technologies-soiltech",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3"
+    ]
+   },
+   {
+    "url": "http://www.ces.asu.edu/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-embedded-systems"
+    ]
+   },
+   {
+    "url": "https://www.wright.edu/center-for-surveillance-research",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-surveillance-research"
+    ]
+   },
+   {
+    "url": "http://www.samsungsem.com/global/index.do",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics"
+    ]
+   },
+   {
+    "url": "http://www.sabic.com/en/products/specialties",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-dielectrics-and-piezoelectrics"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-research-in-systems-and-storage-crss",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/information-communication-and-computing"
+    ]
+   },
+   {
+    "url": "https://faradaycopper.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-to-advance-the-science-of-exploration-to-reclamation-in-mining-caserm"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "plain-language": 10,
+  "resources": 22,
+  "images": 22,
+  "standards": 11,
+  "third-party": 6,
+  "link-check": 22,
+  "alfa": 7,
+  "public-interest": 3,
+  "deprecated-html": 2,
+  "lighthouse": 4,
+  "security": 1,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T12:58:23.794Z"
+}
