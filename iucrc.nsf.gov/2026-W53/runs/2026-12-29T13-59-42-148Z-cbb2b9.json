@@ -1,0 +1,186 @@
+{
+ "runId": "2026-12-29T13-59-42-148Z-cbb2b9",
+ "week": "2026-W53",
+ "domain": "iucrc.nsf.gov",
+ "canonical": {
+  "origin": "https://iucrc.nsf.gov",
+  "configured": "https://iucrc.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T13:59:43.025Z",
+ "scanned": [
+  "675bd0f705d85ad8",
+  "ec5a166cec524733",
+  "002fef63abed1048",
+  "72f70afcec7651cc",
+  "b316c4fe06fe4692",
+  "38468354b72e05af",
+  "1a16a9d61a9470fd",
+  "497a931523aca590",
+  "b36c2ef821ca30d5",
+  "cca2f520c8377229",
+  "bf72588c17844bc9",
+  "e660082b7b357ab8",
+  "aa3335b6ac950ef7",
+  "ce39adf7089f18e6",
+  "e7565176cdb66f56",
+  "783090f53a4af8fc",
+  "cb34e906e333e380",
+  "27180125c3161a59",
+  "53afd17962d23421",
+  "d88ed4f900b785a7",
+  "8a2ac1988ac01f59",
+  "d7b1500ed1920743",
+  "91607c5617604add",
+  "789090050aa8462a",
+  "7b58fe8616bcde64"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 169,
+  "checked": 169,
+  "brokenCount": 10,
+  "broken": [
+   {
+    "url": "https://www.fau.edu/engineering/eecs/research/cake/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-advanced-knowledge-enablement"
+    ]
+   },
+   {
+    "url": "http://fiwin.ece.gatech.edu/Index.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/fiber-wireless-integration-and-networking-for-heterogeneous-mobile-data-communications"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-for-soil-technologies-soiltech",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/2",
+     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment"
+    ]
+   },
+   {
+    "url": "https://www.usdairy.com/about-us/dmi",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology-center"
+    ]
+   },
+   {
+    "url": "https://www.sigmaaldrich.com/US/en?srsltid=AfmBOorxuVrt2gplXvKgtqsNaKj2qbU-M0pvX3CwheKIseugrfy6IVon",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology-center"
+    ]
+   },
+   {
+    "url": "https://www.usbr.gov/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology-center"
+    ]
+   },
+   {
+    "url": "http://www.chotnsf.org/",
+    "status": 520,
+    "reason": "HTTP 520",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-for-health-organization-and-transformation"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi/intel.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi"
+    ]
+   },
+   {
+    "url": "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi/nec.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/center-on-pervasive-personalized-intelligence-ppi"
+    ]
+   },
+   {
+    "url": "https://www.ak-bio.com/",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://iucrc.nsf.gov/centers/membrane-engineering-science-and-technology-center"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "resources": 22,
+  "images": 22,
+  "third-party": 5,
+  "link-check": 22,
+  "plain-language": 10,
+  "security": 2,
+  "public-interest": 3,
+  "tech": 3,
+  "deprecated-html": 2,
+  "standards": 13,
+  "sustainability": 2,
+  "alfa": 10,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T14:02:19.430Z"
+}
