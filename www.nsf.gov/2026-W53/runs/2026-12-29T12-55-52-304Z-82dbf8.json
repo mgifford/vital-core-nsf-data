@@ -1,0 +1,215 @@
+{
+ "runId": "2026-12-29T12-55-52-304Z-82dbf8",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T12:55:54.841Z",
+ "scanned": [
+  "eeddc9a491b6889d",
+  "b0770b57c7448eb9",
+  "55e929275054127e",
+  "cf969972e9548c87",
+  "144a5aba0a59c06d",
+  "cb6ded1a6133bc91",
+  "0a5ee075ec19cf71",
+  "9aab907476a5521d",
+  "8de20d0f42646256",
+  "8a1f2f3fa07ebf0c",
+  "54d554fbbd63fdb8",
+  "3447623e32fdea7f",
+  "d79f12d3ca77068e",
+  "a64dedc09a8e6d84",
+  "a29acfe80799410e",
+  "a4093e99dae7a86c",
+  "7d83c0c20ea79eec",
+  "f160070f61298d83",
+  "d070322906648460",
+  "8f49fb058b0d784f",
+  "f7b4eb0d7e6d0fe0",
+  "24ef72517831badf",
+  "655d513ae0b9c60b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 247,
+  "checked": 247,
+  "brokenCount": 14,
+  "broken": [
+   {
+    "url": "https://blog.opentreeoflife.org/data-sharing/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dimensions-biodiversity/503446/nsf21-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dimensions-biodiversity/503446/nsf21-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nrf.ac.za/funding/framework-documents/funding-framework-documents",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dimensions-biodiversity/503446/nsf21-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dimensions-biodiversity/503446/nsf21-545/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nature.com/articles/s42003-024-06489-8",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/news/making-strides-understanding-decision-making"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/meeting/register/vJItf-usrTkiHOKBwuOJPTOI6XQrTzPRyQw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/invention-impact-wireside-chat-0/2021-04-21"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/eng/cmmi/documents/RSI_Cluster_Webinar_Jan_7.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gem-geotechnical-engineering-materials/505409/pd16-1636"
+    ]
+   },
+   {
+    "url": "http://www.nap.edu/openbook.php?record_id=11558",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/gem-geotechnical-engineering-materials/505409/pd16-1636"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/24767",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-growing-convergence-research/nsf18-058"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_9Tv7D7-bS7-91-MgjIhIUw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/inclusive-wildland-fire-science-planning-proposals-webinar"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_J_SpLMDHRb6bTYk58lyeqg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/geo-quarterly-webinar-0/2022-05-12"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2020/nsf20542/nsf20542.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/geo-quarterly-webinar-0/2022-05-12"
+    ]
+   },
+   {
+    "url": "https://nrfsubmission.nrf.ac.za/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dimensions-biodiversity/503446/nsf21-545/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/mps/che/nuggets/nuggets_inorganic.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/inorganic-bioinorganic-organometallic-chemistry/5373/pd07-3905"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 23,
+  "alfa": 17,
+  "resources": 23,
+  "images": 23,
+  "link-check": 23,
+  "third-party": 6,
+  "plain-language": 13,
+  "tech": 2,
+  "deprecated-html": 4,
+  "standards": 7,
+  "lighthouse": 2,
+  "public-interest": 1,
+  "security": 1,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T12:58:58.285Z"
+}
