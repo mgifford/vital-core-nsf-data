@@ -1,6 +1,6 @@
 {
  "domain": "seedfund.nsf.gov",
- "updatedAt": "2026-12-28T22:57:26.600Z",
+ "updatedAt": "2026-12-29T20:26:06.236Z",
  "links": {
   "https://relavomedical.com/": {
    "status": 0,
@@ -69,7 +69,7 @@
    "status": 0,
    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W43",
     "2026-W46",
@@ -77,13 +77,13 @@
     "2026-W48",
     "2026-W49",
     "2026-W50",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 7,
+   "weeksBroken": 8,
    "foundOn": [
-    "https://seedfund.nsf.gov/news/caption-health",
-    "https://seedfund.nsf.gov/showcase",
-    "https://seedfund.nsf.gov/topics/super-intelligence-f"
+    "https://seedfund.nsf.gov/topics/artificial-intelligence",
+    "https://seedfund.nsf.gov/showcase/news"
    ]
   },
   "https://standards.usa.gov/": {
@@ -144,7 +144,8 @@
     "https://seedfund.nsf.gov/centers/ceps/redefining-protein-therapeutics-with-an-expanded-amino-acid-universe",
     "https://seedfund.nsf.gov/centers/ceps/high-carotenoid-orange-corn-promises-nutritional-enhancement",
     "https://seedfund.nsf.gov/centers/ceps/novel-rnai-technology-targets-leading-global-crop-pest",
-    "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees"
+    "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees",
+    "https://seedfund.nsf.gov/centers/ceps/combating-pests-with-a-new-class-of-rna-based-pesticides"
    ]
   },
   "http://www.pcka.com/": {
@@ -681,12 +682,13 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W44",
-    "2026-W47"
+    "2026-W47",
+    "2026-W53"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/history/details?company=solarid-ar-llc"
    ]
@@ -722,18 +724,18 @@
    "status": 402,
    "reason": "HTTP 402",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W47",
     "2026-W48",
     "2026-W51",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 6,
+   "weeksBroken": 7,
    "foundOn": [
-    "https://seedfund.nsf.gov/news/MicrobialInsights",
     "https://seedfund.nsf.gov/showcase/news"
    ]
   },
@@ -874,7 +876,7 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W44",
     "2026-W45",
@@ -883,13 +885,13 @@
     "2026-W48",
     "2026-W49",
     "2026-W51",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 8,
+   "weeksBroken": 9,
    "foundOn": [
-    "https://seedfund.nsf.gov/news/clearflame",
     "https://seedfund.nsf.gov/what-we-fund",
-    "https://seedfund.nsf.gov/showcase/news"
+    "https://seedfund.nsf.gov/news/clearflame"
    ]
   },
   "http://www.imagenenergy.com/": {
@@ -927,11 +929,12 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W53",
    "_weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W53"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=thermocap-laboratories-inc"
    ]
@@ -988,14 +991,15 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W45",
     "2026-W50",
     "2026-W51",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=luxvue-technology"
    ]
@@ -1381,13 +1385,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W46",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W46",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W53"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/news/liminal"
    ]
@@ -1644,12 +1649,13 @@
    "status": 409,
    "reason": "HTTP 409",
    "firstSeen": "2026-W48",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W48",
-    "2026-W50"
+    "2026-W50",
+    "2026-W53"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=leading-edge-crystal-technologies-inc"
    ]
@@ -1779,13 +1785,14 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W50",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W50",
     "2026-W51",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/news/shark-wheel"
    ]
@@ -1931,21 +1938,22 @@
    ],
    "weeksBroken": 3,
    "foundOn": [
-    "https://seedfund.nsf.gov/news/CelluDot"
+    "https://seedfund.nsf.gov/news/CelluDot",
+    "https://seedfund.nsf.gov/showcase/news"
    ]
   },
   "https://digital.bnpengage.com/emagazine-acers-bulletin-october-november-2024/cover-story-usa-markets-intro/": {
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W51",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W51",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
-    "https://seedfund.nsf.gov/news/Membrion",
     "https://seedfund.nsf.gov/showcase/news"
    ]
   },
@@ -2129,6 +2137,19 @@
    "weeksBroken": 1,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=geminatio-inc"
+   ]
+  },
+  "https://www.nsf.gov/policies/document/indirect-cost-rate": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W53",
+   "lastSeen": "2026-W53",
+   "_weeks": [
+    "2026-W53"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://seedfund.nsf.gov/critical-information"
    ]
   }
  }

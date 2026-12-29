@@ -1,6 +1,6 @@
 {
  "domain": "iucrc.nsf.gov",
- "updatedAt": "2026-12-28T22:57:24.054Z",
+ "updatedAt": "2026-12-29T20:26:04.247Z",
  "links": {
   "https://iucrc.nsf.gov/centers/center-for-research-in-systems-and-storage-crss": {
    "status": 404,
@@ -21,7 +21,8 @@
    ],
    "weeksBroken": 10,
    "foundOn": [
-    "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni="
+    "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/focus-area/information-communication-and-computing"
    ]
   },
   "https://iucrc.nsf.gov/centers/center-for-electric-connected-and-autonomous-technologies-for-mobility-ecat": {
@@ -140,7 +141,10 @@
    "weeksBroken": 10,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/4",
-    "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni="
+    "https://iucrc.nsf.gov/centers?foc=&prifoc=1&sta=&uni=",
+    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/3",
+    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment/page/2",
+    "https://iucrc.nsf.gov/centers/focus-area/energy-and-environment"
    ]
   },
   "https://mds-rely.org/": {
@@ -330,7 +334,8 @@
    ],
    "weeksBroken": 10,
    "foundOn": [
-    "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance"
+    "https://iucrc.nsf.gov/centers/center-for-advanced-semiconductor-chips-with-accelerated-performance",
+    "https://iucrc.nsf.gov/centers/center-for-intelligent-distributed-embedded-applications-and-systems-ideas"
    ]
   },
   "http://www.ccomc.rutgers.edu/": {
@@ -761,16 +766,17 @@
    "status": 0,
    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W48",
     "2026-W49",
-    "2026-W51"
+    "2026-W51",
+    "2026-W53"
    ],
-   "weeksBroken": 6,
+   "weeksBroken": 7,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-spatiotemporal-thinking-computing-and-applications"
    ]
@@ -935,7 +941,8 @@
    ],
    "weeksBroken": 5,
    "foundOn": [
-    "https://iucrc.nsf.gov/centers/center-for-advanced-subsurface-earth-resource-models"
+    "https://iucrc.nsf.gov/centers/center-for-advanced-subsurface-earth-resource-models",
+    "https://iucrc.nsf.gov/centers/center-to-advance-the-science-of-exploration-to-reclamation-in-mining-caserm"
    ]
   },
   "http://fiwin.ece.gatech.edu/Index.htm": {
@@ -1797,11 +1804,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W52",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-electric-connected-and-autonomous-technologies-for-mobility-ecat"
    ]
@@ -1810,11 +1818,12 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W52",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://iucrc.nsf.gov/centers/center-for-electric-connected-and-autonomous-technologies-for-mobility-ecat"
    ]
