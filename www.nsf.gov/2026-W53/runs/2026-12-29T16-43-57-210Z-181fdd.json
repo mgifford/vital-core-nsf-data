@@ -1,0 +1,214 @@
+{
+ "runId": "2026-12-29T16-43-57-210Z-181fdd",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T16:43:59.054Z",
+ "scanned": [
+  "9d69a069279c9f44",
+  "9741c2794823dcea",
+  "e537a712a8388f6e",
+  "fc87cd23d7a461fa",
+  "fe0f9791c6fc4511",
+  "c51a71dcb74ac173",
+  "27a4a87412ebe969",
+  "9eda85982868048c",
+  "a735ba552a98075a",
+  "736db0da876f1aa8",
+  "87e5638ff63a60e5",
+  "6ea30f1ef779c30f",
+  "6fa5e18cdf4a06dd",
+  "3f8ad6f13f411e60",
+  "e7fda154ff3dfdc6",
+  "bad6fb9c9e965932",
+  "f093adcfe92aa632",
+  "d2574e1a6a9abf96",
+  "623b3a7f3b49d265"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 272,
+  "checked": 272,
+  "brokenCount": 14,
+  "broken": [
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_-fk_4fiTRj2xmNirxJdAsA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/nsf-epscor-office-hour-response-envisioning-future-nsf/2023-11-15"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/bio/pubs/awards/arts.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-programmatic-changes-systematics-biodiversity-science/nsf17-052"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earthcube/504780/nsf15-603/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cssi-cyberinfrastructure-systems-scientific-innovation/nsf20-592/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cise-mps-interdisciplinary-faculty-program-quantum/504743/nsf12-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2014/nsf14043/nsf14043.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earthcube/504780/nsf15-603/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earthcube/504780/nsf15-603/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cise-mps-interdisciplinary-faculty-program-quantum/504743/nsf12-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/earthcube/504780/nsf15-603/solicitation",
+     "https://www.nsf.gov/funding/opportunities/cise-mps-interdisciplinary-faculty-program-quantum/504743/nsf12-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/oac/vision/blueprint-2019/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cssi-cyberinfrastructure-systems-scientific-innovation/nsf20-592/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.cdc.gov/coronavirus/2019-ncov/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/geo/opp/updates/update-travel-protocols-alaska-arctic-fieldwork"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cssi-cyberinfrastructure-systems-scientific-innovation/nsf20-592/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fda.gov/emergency-preparedness-and-response/coronavirus-disease-2019-covid-19/covid-19-vaccines",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/geo/opp/updates/update-travel-protocols-alaska-arctic-fieldwork"
+    ]
+   },
+   {
+    "url": "http://www07.grants.gov/applicants/app_help_reso.jsp",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/cise-mps-interdisciplinary-faculty-program-quantum/504743/nsf12-540/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_USE0V2QqRf6cYO4abJci6g",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/ai-augmenting-clinical-teamsopportunity-technical-hurdles"
+    ]
+   },
+   {
+    "url": "https://toolik.alaska.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/geo/opp/updates/update-travel-protocols-alaska-arctic-fieldwork"
+    ]
+   },
+   {
+    "url": "https://www.nature.com/articles/s41467-022-27988-4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/news/astronomers-find-second-known-earth-trojan-asteroid"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 18,
+  "alfa": 10,
+  "resources": 18,
+  "images": 18,
+  "link-check": 18,
+  "standards": 10,
+  "security": 1,
+  "plain-language": 10,
+  "third-party": 3,
+  "tech": 1,
+  "public-interest": 1,
+  "deprecated-html": 2,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 18,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 5,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T16:46:15.941Z"
+}
