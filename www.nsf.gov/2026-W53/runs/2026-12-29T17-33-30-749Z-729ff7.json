@@ -1,0 +1,392 @@
+{
+ "runId": "2026-12-29T17-33-30-749Z-729ff7",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T17:33:32.652Z",
+ "scanned": [
+  "f977f4f0df64931e",
+  "ed924a85c1d5ad66",
+  "a6f4e55572e9f9be",
+  "d1a27bd67f565b83",
+  "134ecdafc610008d",
+  "dabf0073975cc472",
+  "44e0c23ad4e1b10e",
+  "d2180d0f655e4fae",
+  "908f66588b63400a",
+  "7fbe566b1b855839",
+  "c6a766486f55994f",
+  "df3254e0442a915d",
+  "3a4560f0dc5b07f0",
+  "2eb84fe8c5702b13",
+  "b698f0e931b24f4d",
+  "ff3b028c0ffda3c3",
+  "05e869af3b84e86f",
+  "be0974c18a2402f5",
+  "ba176d8e604567cc",
+  "9cb15c6cfb082317",
+  "ec92999d01f88e58",
+  "013b2a33569f05cb",
+  "4e20982d130a5c34",
+  "6e9cbfe9c41a2925"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 348,
+  "checked": 348,
+  "brokenCount": 36,
+  "broken": [
+   {
+    "url": "http://www.nsf.gov/eng/cmmi/documents/NSF_ProgramBriefing_v1.13_20141202.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sys-systems-science/504788/pd17-8085"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/edu/Videos/2023STEMEdIPRFWebinars.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/stem-ed-iprf-webinars-virtual-office-hours-september-29/2023-11-07"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_OEVBRkGPTkiQMYRWHy2uvA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/nsf-launches-nsf-finders-foundry-accelerate-technology"
+    ]
+   },
+   {
+    "url": "https://legacy.ats.aq/e/ep.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/catalog/21741/a-strategic-vision-for-nsf-investments-in-antarctic-and-southern-ocean-research",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsidc.org/data/agdc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.iedadata.org/dmp/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://ezdmp.org/index",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation",
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://strs.unols.org/public/diu_login.aspx",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/plr/antarct/aca/aca.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.mgi.gov/sites/default/files/documents/materials_genome_initiative-final.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf21-522"
+    ]
+   },
+   {
+    "url": "https://www.mgi.gov/sites/default/files/documents/mgi_strategic_plan_-_dec_2014.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf21-522"
+    ]
+   },
+   {
+    "url": "https://science.osti.gov/-/media/_/pdf/about/pcast/202006/PCAST_June_2020_Report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf21-522"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/bcs/arch/suppdiss.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/bcs/anthro/suppdiss.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/bcs/grs/suppdiss.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/bcs/ling/suppdiss.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/bcs/pac/suppdiss.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/bcs/phys/suppdiss.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/ses/drms/ddrip.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/ses/econ/ddrip.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/ses/law/lawguide.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/ses/polisci/ddrip.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/ses/soc/socckl.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/ses/sdest/sddiss.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://amrc.ssec.wisc.edu/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/antarctic-research/5519/nsf19-595/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/sbe-doctoral-dissertation-research-improvement-grants/13453/nsf05-574/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_lmYOJQ90QcyBMZqCt10sag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/building-research-capacity-new-faculty-biology-brc-bio/2024-04-02"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22500/nsf22500.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/building-research-capacity-new-faculty-biology-brc-bio/2024-04-02"
+    ]
+   },
+   {
+    "url": "https://petsprizechallenges.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/tip/updates/winners-announced-first-phase-us-uk-privacy-enhancing"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "alfa": 12,
+  "plain-language": 7,
+  "resources": 24,
+  "images": 24,
+  "standards": 15,
+  "link-check": 24,
+  "third-party": 4,
+  "public-interest": 1,
+  "security": 3,
+  "deprecated-html": 3,
+  "sustainability": 2,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T17:36:15.399Z"
+}
