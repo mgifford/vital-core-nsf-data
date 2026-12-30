@@ -1,0 +1,144 @@
+{
+ "runId": "2026-12-30T17-19-16-810Z-4084c4",
+ "week": "2026-W53",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T17:19:17.307Z",
+ "scanned": [
+  "65538b78715222d9",
+  "7e6b9cd0cc2139f1",
+  "27a1e89fbcd94cbc",
+  "d05a747a29f1ab3a",
+  "e31a4b816e2f52f1",
+  "164d4095143cb7b4",
+  "0c0e8d594c1ee270",
+  "117048bd3fbbaeb4",
+  "07007eab55cec96c",
+  "8934bf1f667b4f76",
+  "9a2566b51b1f2fc1",
+  "5bedb8fa8f76288d",
+  "1be7cb8aa55ae896",
+  "2795fb6dc6f0a283",
+  "dc92f9eeb1e29e1a",
+  "17799a1517f72889",
+  "17f26dfbf0824691",
+  "47d50dc5f1f11820",
+  "d7665ba9b1d0a813",
+  "ce06e7f79983892f",
+  "64da23a057461f5e",
+  "91d25fe76c9aaebd",
+  "130dcdfb780fd5ed",
+  "d0ff0d23f95d7195",
+  "9c5d33415d141a88"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 286,
+  "checked": 286,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "http://betahatch.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase"
+    ]
+   },
+   {
+    "url": "https://captionhealth.com/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://seedfund.nsf.gov/showcase"
+    ]
+   },
+   {
+    "url": "https://seedfund.nsf.gov/centers/focus-area/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/centers/ceps/photonic-smart-coatings-unlock-new-efficiencies-in-solar-panels"
+    ]
+   },
+   {
+    "url": "https://www.knoxnews.com/story/money/business/2025/01/12/40-under-40-sam-rosolina-microbial-insights/75673324007/",
+    "status": 402,
+    "reason": "HTTP 402",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/MicrobialInsights"
+    ]
+   },
+   {
+    "url": "https://identity.research.gov/sso/UI/Login?realm=/research&spEntityID=https%3A%2F%2Fwww.research.gov%2Fsso%2Fsp&module=nsf&goto=http%3A%2F%2Fidentity.research.gov%3A80%2Fsso%2Fidpssoinit%3FNameIDFormat%3Durn%3Aoasis%3Anames%3Atc%3ASAML%3A2.0%3Anameid-format%3Atransient%26metaAlias%3D%2Fresearch%2Fidp%26spEntityID%3Dhttps%3A%2F%2Fwww.research.gov%2Fsso%2Fsp%26binding%3Durn%3Aoasis%3Anames%3Atc%3ASAML%3A2.0%3Abindings%3AHTTP-POST%26RelayState%3Dhttps%3A%2F%2Fwww.research.gov%2Fresearch-portal%2Fredirect.jsp%3FTARGET%3Dproperty%3A%3ArpprApplicationUrl",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/phase-1/reporting"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "plain-language": 15,
+  "resources": 25,
+  "images": 25,
+  "public-interest": 6,
+  "link-check": 25,
+  "alfa": 15,
+  "third-party": 7,
+  "standards": 13,
+  "sustainability": 3,
+  "tech": 4,
+  "deprecated-html": 1,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T17:22:31.518Z"
+}
