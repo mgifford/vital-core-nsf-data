@@ -1,0 +1,136 @@
+{
+ "runId": "2026-12-30T16-26-06-530Z-db4965",
+ "week": "2026-W53",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T16:26:08.217Z",
+ "scanned": [
+  "6f29cd05b26c80eb",
+  "eccb9737cec505b0",
+  "d7b393472dcb6bde",
+  "e0544b4d54fbe3b7",
+  "0e9c96b2174b9354",
+  "660bf5fccc5a86b4",
+  "e9b960d69f0d4280",
+  "3a34e181adfa8d6d",
+  "ded43740589fabe4",
+  "79b0ae054812f078",
+  "1de1374b0a4e940d",
+  "c0438ce0db74e8dd",
+  "bcaae9b315743544",
+  "559eac01ab6869b0",
+  "828bfabf7a02899b",
+  "dc4ac03ceadd0337"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2245,
+  "checked": 500,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.census.gov/programs-surveys/acs/data/pums.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/references"
+    ]
+   },
+   {
+    "url": "https://digitalcommons.ilr.cornell.edu/cgi/viewcontent.cgi?article=1991&context=key_workplace",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/references"
+    ]
+   },
+   {
+    "url": "https://economics.mit.edu/files/8851",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/references"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/bulletins/2010/b10-02.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20198/references"
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/sbirsearch/award/all",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-4",
+     "https://ncses.nsf.gov/pubs/nsb20224/data/table/SINV-94",
+     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-11"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 16,
+  "plain-language": 12,
+  "resources": 16,
+  "images": 16,
+  "link-check": 16,
+  "lighthouse": 1,
+  "alfa": 4,
+  "third-party": 5,
+  "deprecated-html": 1,
+  "sustainability": 1,
+  "public-interest": 4,
+  "standards": 4
+ },
+ "tally": {
+  "ok": 16,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 10,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T16:29:04.096Z"
+}
