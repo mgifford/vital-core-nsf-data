@@ -1,0 +1,207 @@
+{
+ "runId": "2026-12-30T16-25-54-310Z-15d06e",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T16:25:55.587Z",
+ "scanned": [
+  "9f7f5fd590da64a3",
+  "f20cb29b7f3a166c",
+  "eedec2c88c626e1d",
+  "55e5a760615021af",
+  "aeb819ff9a9bf36c",
+  "1587582567ad51a4",
+  "cce1cf7315bec2d2",
+  "4681106f7e96badd",
+  "93ac6765f9b7bf99",
+  "37f2b0a81db67284",
+  "6132e8cb84118f5a",
+  "8e3bad57483cfc42",
+  "7363beed006e93df",
+  "1eea639617d82075",
+  "de8d13f39a35ddc8",
+  "af9919b7ceffc9c2",
+  "765303a4449ad95a",
+  "afc0119e57dba2c6",
+  "65af884f50641c24",
+  "847a67cf188e930b",
+  "048c928c7419b729",
+  "28e53e351e152075",
+  "cad18437f5d08116",
+  "230bf9b3ae6ce3ec"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 254,
+  "checked": 254,
+  "brokenCount": 13,
+  "broken": [
+   {
+    "url": "http://www.fic.nih.gov/programs/research_grants/ecology/eid_review2005.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eeid-ecology-evolution-infectious-diseases/5269/nsf07-513/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.fic.nih.gov/programs/research_grants/ecology/index.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eeid-ecology-evolution-infectious-diseases/5269/nsf07-513/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eeid-ecology-evolution-infectious-diseases/5269/nsf07-513/solicitation"
+    ]
+   },
+   {
+    "url": "http://grants.nih.gov/grants/funding/women_min/guidelines_update.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eeid-ecology-evolution-infectious-diseases/5269/nsf07-513/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/eeid-ecology-evolution-infectious-diseases/5269/nsf07-513/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_OFWaQE7JTQ2cglvWCbQDqw",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-office-hours"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2022/nsf22611/nsf22611.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/hsi-office-hours"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/home/crssprgm/career/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mms-methodology-measurement-statistics"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/MMS/Survey_Methodology_Research_Award_List_FY_2011_thru_2016.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mms-methodology-measurement-statistics"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/ses/mms/midaward.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mms-methodology-measurement-statistics"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/ses/mms/workshop_reports.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/mms-methodology-measurement-statistics"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_KV4lI3dCQsyp-2D2K1a4mQ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/dms-virtual-office-hours-27/2023-05-15"
+    ]
+   },
+   {
+    "url": "https://antarcticsun.usap.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/science-matters/3-things-learned-icecubes-first-10-years"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 22,
+  "plain-language": 11,
+  "resources": 22,
+  "images": 22,
+  "third-party": 9,
+  "link-check": 22,
+  "deprecated-html": 3,
+  "standards": 11,
+  "alfa": 12,
+  "security": 6,
+  "public-interest": 4,
+  "sustainability": 2,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 22,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T16:28:55.637Z"
+}
