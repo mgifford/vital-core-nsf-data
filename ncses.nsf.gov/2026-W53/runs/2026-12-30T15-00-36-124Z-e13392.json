@@ -1,0 +1,99 @@
+{
+ "runId": "2026-12-30T15-00-36-124Z-e13392",
+ "week": "2026-W53",
+ "domain": "ncses.nsf.gov",
+ "canonical": {
+  "origin": "https://ncses.nsf.gov",
+  "configured": "https://ncses.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T15:00:36.674Z",
+ "scanned": [
+  "f85d026954a504c0",
+  "060db60e44c1bd12",
+  "336c1b49659f3bc5",
+  "9bb60bc914283743",
+  "90dd8c0dbcd4b6ad",
+  "34a7f25110e63e47",
+  "8a45e85525bb4021",
+  "a8aae8ef5dc8ced9",
+  "2318b2160d8f277d",
+  "c4b56a4d7f413981",
+  "510edc9259719244",
+  "0e498e567d50bdf7",
+  "5ac9dbb08d1ff294",
+  "ff36281da96e4a6e",
+  "eaa8f65bdc052f26",
+  "688162b44fa34c33",
+  "1ed71e51ea8faff2",
+  "56c95ecec8f343fe",
+  "a385f864f519c6c3",
+  "a127e5e38fa96abd",
+  "3fc41c0f12fb672a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 2348,
+  "checked": 500,
+  "brokenCount": 0,
+  "broken": []
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 12,
+  "plain-language": 16,
+  "resources": 21,
+  "images": 21,
+  "standards": 9,
+  "link-check": 21,
+  "deprecated-html": 2,
+  "security": 4,
+  "third-party": 3,
+  "tech": 1,
+  "sustainability": 2,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T15:05:49.019Z"
+}
