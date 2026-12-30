@@ -1,0 +1,129 @@
+{
+ "runId": "2026-12-30T15-00-33-220Z-03e6d5",
+ "week": "2026-W53",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T15:00:35.921Z",
+ "scanned": [
+  "0cd64e0d11499486",
+  "6d0d1c244688bb19",
+  "383861a37059eb91",
+  "7c427ca2d544b9dd",
+  "9b4292c7ac0d1568",
+  "fedd6c8f9bdc7ea1",
+  "ee2624f91fe38b05",
+  "a64bbf8f19c153f6",
+  "c7366ec28bb63a96",
+  "dfc449f062062d99",
+  "b8fb3500f941aa46",
+  "ebef8e6e1dd90d5f",
+  "d832050d3968dca6",
+  "6a1162639a31f716",
+  "e1b64258248477f2",
+  "401c85de9fd5c665",
+  "fb2959213a9787a7",
+  "123b45d25ef869c9",
+  "96c056da43189648",
+  "547ece7cf590ac8c",
+  "a8b27da5fdcf5e02",
+  "bf73ce10b9bbf294",
+  "bcc203094a87f4f0",
+  "5bad1c9342b220f5",
+  "9fe9147d85524fb0"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 131,
+  "checked": 131,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "http://www.clearflame.com/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=clearflame-engines-inc"
+    ]
+   },
+   {
+    "url": "https://valencell.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://seedfund.nsf.gov/news/valencell"
+    ]
+   },
+   {
+    "url": "https://web.demo.research.gov/proposalprep/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://seedfund.nsf.gov/resources/awardees/phase-2/instructions"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "alfa": 12,
+  "plain-language": 14,
+  "resources": 25,
+  "images": 25,
+  "standards": 11,
+  "third-party": 8,
+  "link-check": 25,
+  "tech": 3,
+  "deprecated-html": 4,
+  "public-interest": 2,
+  "sustainability": 4,
+  "lighthouse": 2,
+  "security": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T15:03:32.702Z"
+}
