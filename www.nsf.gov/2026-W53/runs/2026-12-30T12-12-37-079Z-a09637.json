@@ -1,0 +1,321 @@
+{
+ "runId": "2026-12-30T12-12-37-079Z-a09637",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T12:12:37.725Z",
+ "scanned": [
+  "fad6116acd4212dc",
+  "1769dfb8d8ce96df",
+  "e821bbbc93dcae97",
+  "f285e4602ec55eb6",
+  "cbf533a6b1c084ef",
+  "c4a4f38d0ba4348a",
+  "59bbbab7f79a2239",
+  "483ca4808d59622c",
+  "d6759f3a2adac14a",
+  "39458b649269a1dc",
+  "f08b1893aa13f6c1",
+  "cd91a64a79d822bc",
+  "e3757098a3aa627a",
+  "9ad0811bb483eb19",
+  "33ca9946d060de39",
+  "6c71ac7ff510aac0",
+  "7c30928210433f8d",
+  "5110288ef92540e9",
+  "7f6c0354f22f4828",
+  "0ab9bb8fcfd3238a",
+  "cd11f043f5ce2a8a",
+  "f4559c8a0b919b39",
+  "d5d79d8ae3bc42fa",
+  "952e0e470ea0bb8c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 325,
+  "checked": 325,
+  "brokenCount": 27,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf19046",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/pfi-partnerships-innovation/504790/updates/115984"
+    ]
+   },
+   {
+    "url": "http://www.usbrazilsec.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dcl-enabling-us-brazil-collaboration-cybersecurity-research/nsf17-024"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/staff/orglist.jsp",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/research-coordination-networks/11691/nsf13-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/research-coordination-networks/11691/nsf13-520/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs/nsf18-564/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/geo/sees/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/research-coordination-networks/11691/nsf13-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2014/nsf14043/nsf14043.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/research-coordination-networks/11691/nsf13-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=aag",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/research-coordination-networks/11691/nsf13-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/policies/SOR_PA_NSF-50_Principal_Investigator_Proposal_File.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/research-coordination-networks/11691/nsf13-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/div/index.jsp?div=OISE",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/research-coordination-networks/11691/nsf13-520/solicitation"
+    ]
+   },
+   {
+    "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.research.gov%2Fresearch-web%2Fcontent%2Fcontactus&data=05%7C02%7Cjabbott%40nsf.gov%7C3551be0c311b4c253d8308defef271c7%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639228514389568149%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Nm4iVdIWR7a9e9tpzKJBFF7M%2F7xNnJscdmtHsOYfHDQ%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2018/12/STEM-Education-Strategic-Plan-2018.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/12984/chapter/1",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/21900/chapter/1",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/23472/chapter/1",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/12190/chapter/1",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/24968/chapter/1",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/21740/chapter/1",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nap.edu/read/13398/chapter/1",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf18045",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation",
+     "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs/nsf18-564/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/od/broadeningparticipation/bp.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/itest-rc-innovative-technology-experiences-students-teachers-resource/5467/nsf19-583/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.mgi.gov/sites/default/files/documents/materials_genome_initiative-final.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf25-508"
+    ]
+   },
+   {
+    "url": "https://www.mgi.gov/sites/default/files/documents/MGI-2021-Strategic-Plan.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf25-508"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2023/nsf23056/nsf23056.jsp?WT.mc_ev=click&WT.mc_id=&utm_medium=email&utm_source=govdelivery",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf25-508"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/briefing-room/presidential-actions/2022/09/12/executive-order-on-advancing-biotechnology-and-biomanufacturing-innovation-for-a-sustainable-safe-and-secure-american-bioeconomy/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/biofoundries-biofoundries-enable-access-infrastructure-resources/506172/nsf23-585/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2023/03/Bold-Goals-for-U.S.-Biotechnology-and-Biomanufacturing-Harnessing-Research-and-Development-To-Further-Societal-Goals-FINAL.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/biofoundries-biofoundries-enable-access-infrastructure-resources/506172/nsf23-585/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.saferfederalworkforce.gov/contractors/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/biofoundries-biofoundries-enable-access-infrastructure-resources/506172/nsf23-585/solicitation"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_Jy5RpCoCSayLZ7W22F_tMg",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/ecrs-10th-anniversary-past-present-future/2023-03-07"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 24,
+  "resources": 24,
+  "images": 24,
+  "lighthouse": 3,
+  "link-check": 24,
+  "plain-language": 11,
+  "third-party": 10,
+  "alfa": 10,
+  "sustainability": 2,
+  "standards": 10,
+  "deprecated-html": 2,
+  "tech": 1,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 24,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T12:16:13.535Z"
+}
