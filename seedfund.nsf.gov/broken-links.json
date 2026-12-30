@@ -1,6 +1,6 @@
 {
  "domain": "seedfund.nsf.gov",
- "updatedAt": "2026-12-29T20:26:06.236Z",
+ "updatedAt": "2026-12-30T19:53:24.044Z",
  "links": {
   "https://relavomedical.com/": {
    "status": 0,
@@ -39,15 +39,16 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W43",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W43",
     "2026-W46",
     "2026-W49",
     "2026-W50",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
     "https://seedfund.nsf.gov/showcase"
    ]
@@ -83,7 +84,9 @@
    "weeksBroken": 8,
    "foundOn": [
     "https://seedfund.nsf.gov/topics/artificial-intelligence",
-    "https://seedfund.nsf.gov/showcase/news"
+    "https://seedfund.nsf.gov/showcase/news",
+    "https://seedfund.nsf.gov/news/caption-health",
+    "https://seedfund.nsf.gov/showcase"
    ]
   },
   "https://standards.usa.gov/": {
@@ -145,7 +148,9 @@
     "https://seedfund.nsf.gov/centers/ceps/high-carotenoid-orange-corn-promises-nutritional-enhancement",
     "https://seedfund.nsf.gov/centers/ceps/novel-rnai-technology-targets-leading-global-crop-pest",
     "https://seedfund.nsf.gov/centers/ceps/gene-editing-promises-new-disease-resistant-citrus-trees",
-    "https://seedfund.nsf.gov/centers/ceps/combating-pests-with-a-new-class-of-rna-based-pesticides"
+    "https://seedfund.nsf.gov/centers/ceps/combating-pests-with-a-new-class-of-rna-based-pesticides",
+    "https://seedfund.nsf.gov/centers/ceps/digital-fabrication-of-aluminum-components-redefines-the-metal-manufacturing-industry",
+    "https://seedfund.nsf.gov/centers/ceps/photonic-smart-coatings-unlock-new-efficiencies-in-solar-panels"
    ]
   },
   "http://www.pcka.com/": {
@@ -447,7 +452,7 @@
    "status": 0,
    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
    "firstSeen": "2026-W44",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W44",
     "2026-W45",
@@ -455,11 +460,12 @@
     "2026-W49",
     "2026-W50",
     "2026-W51",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 7,
+   "weeksBroken": 8,
    "foundOn": [
-    "https://seedfund.nsf.gov/centers/ceps/a-fast-cost-effective-path-to-decarbonization-of-heavy-duty-vehicles"
+    "https://seedfund.nsf.gov/portfolio/details?company=clearflame-engines-inc"
    ]
   },
   "https://seedfund.nsf.gov/resources/awardees/supplement/[/assets/files/awardees/ED-Supp-Template.docx](https://seedfund.nsf.gov/assets/files/awardees/ED-Supp-Template.docx)": {
@@ -736,7 +742,8 @@
    ],
    "weeksBroken": 7,
    "foundOn": [
-    "https://seedfund.nsf.gov/showcase/news"
+    "https://seedfund.nsf.gov/showcase/news",
+    "https://seedfund.nsf.gov/news/MicrobialInsights"
    ]
   },
   "https://www.skiptek.com/": {
@@ -1205,16 +1212,17 @@
    ]
   },
   "http://www.ntact.com/": {
-   "status": 404,
-   "reason": "HTTP 404",
+   "status": 503,
+   "reason": "HTTP 503",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W45",
     "2026-W50",
-    "2026-W51"
+    "2026-W51",
+    "2026-W53"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/portfolio/details?company=fas-holdings-group"
    ]
@@ -1238,12 +1246,13 @@
    "status": 0,
    "reason": "EAI_AGAIN",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W46",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W45",
-    "2026-W46"
+    "2026-W46",
+    "2026-W53"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/news/cypris-materials"
    ]
@@ -1252,12 +1261,13 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W46",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W45",
-    "2026-W46"
+    "2026-W46",
+    "2026-W53"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/project-pitch/guide"
    ]
@@ -1266,12 +1276,13 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W46",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W45",
-    "2026-W46"
+    "2026-W46",
+    "2026-W53"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/project-pitch/guide"
    ]
@@ -1280,17 +1291,18 @@
    "status": 0,
    "reason": "fetch failed",
    "firstSeen": "2026-W45",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W45",
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W51"
+    "2026-W51",
+    "2026-W53"
    ],
-   "weeksBroken": 5,
+   "weeksBroken": 6,
    "foundOn": [
-    "https://seedfund.nsf.gov/awardees/history/details?company=alloy-enterprises-inc"
+    "https://seedfund.nsf.gov/centers/ceps/digital-fabrication-of-aluminum-components-redefines-the-metal-manufacturing-industry"
    ]
   },
   "https://legacy.www.sbir.gov/tutorials/individual-agency-requirements/": {
@@ -1476,13 +1488,14 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W47",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W47",
     "2026-W49",
-    "2026-W51"
+    "2026-W51",
+    "2026-W53"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
     "https://seedfund.nsf.gov/news/valencell"
    ]
@@ -1705,12 +1718,13 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W48",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W48",
-    "2026-W50"
+    "2026-W50",
+    "2026-W53"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/awardees/phase-2/details?company=crookes-research-llc"
    ]
@@ -1771,12 +1785,13 @@
    "status": 0,
    "reason": "ENOTFOUND",
    "firstSeen": "2026-W50",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W50",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 2,
+   "weeksBroken": 3,
    "foundOn": [
     "https://seedfund.nsf.gov/resources/awardees/phase-1/reporting"
    ]
@@ -2117,11 +2132,12 @@
    "status": 502,
    "reason": "HTTP 502",
    "firstSeen": "2026-W52",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 1,
+   "weeksBroken": 2,
    "foundOn": [
     "https://seedfund.nsf.gov/resources/awardees/phase-2/instructions"
    ]

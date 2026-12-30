@@ -1,6 +1,6 @@
 {
  "domain": "ncses.nsf.gov",
- "updatedAt": "2026-12-29T20:26:02.372Z",
+ "updatedAt": "2026-12-30T19:53:18.774Z",
  "links": {
   "http://ncses.nsf.gov/pubs/nsf23300/": {
    "status": 0,
@@ -2659,7 +2659,9 @@
     "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-17",
     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-33",
     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-35",
-    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-2"
+    "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-2",
+    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-22",
+    "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-12"
    ]
   },
   "https://www.src.isr.umich.edu/": {
@@ -3103,15 +3105,17 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W49",
-   "lastSeen": "2026-W52",
+   "lastSeen": "2026-W53",
    "_weeks": [
     "2026-W49",
     "2026-W51",
-    "2026-W52"
+    "2026-W52",
+    "2026-W53"
    ],
-   "weeksBroken": 3,
+   "weeksBroken": 4,
    "foundOn": [
-    "https://ncses.nsf.gov/pubs/nsb20245/table/SLBR-24"
+    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-25",
+    "https://ncses.nsf.gov/pubs/nsb20245/data/table/SLBR-18"
    ]
   },
   "https://ncses.nsf.gov/wmpd/": {
@@ -4266,6 +4270,84 @@
     "https://ncses.nsf.gov/pubs/nsb20241/table/SINV-12",
     "https://ncses.nsf.gov/pubs/nsb20241/data/table/SINV-I",
     "https://ncses.nsf.gov/pubs/nsb20241/figure/INV-20"
+   ]
+  },
+  "https://www.nap.edu/catalog/12190/learning-science-in-informal-environments-people-places-and-pursuits": {
+   "status": 503,
+   "reason": "HTTP 503",
+   "firstSeen": "2026-W53",
+   "lastSeen": "2026-W53",
+   "_weeks": [
+    "2026-W53"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20244/references"
+   ]
+  },
+  "https://doi.org/10.17226/25183": {
+   "status": 0,
+   "reason": "timeout",
+   "firstSeen": "2026-W53",
+   "lastSeen": "2026-W53",
+   "_weeks": [
+    "2026-W53"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20244/references"
+   ]
+  },
+  "https://www.census.gov/programs-surveys/acs/data/pums.html": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W53",
+   "lastSeen": "2026-W53",
+   "_weeks": [
+    "2026-W53"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20198/references"
+   ]
+  },
+  "https://digitalcommons.ilr.cornell.edu/cgi/viewcontent.cgi?article=1991&context=key_workplace": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W53",
+   "lastSeen": "2026-W53",
+   "_weeks": [
+    "2026-W53"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20198/references"
+   ]
+  },
+  "https://economics.mit.edu/files/8851": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W53",
+   "lastSeen": "2026-W53",
+   "_weeks": [
+    "2026-W53"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20198/references"
+   ]
+  },
+  "https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/bulletins/2010/b10-02.pdf": {
+   "status": 404,
+   "reason": "HTTP 404",
+   "firstSeen": "2026-W53",
+   "lastSeen": "2026-W53",
+   "_weeks": [
+    "2026-W53"
+   ],
+   "weeksBroken": 1,
+   "foundOn": [
+    "https://ncses.nsf.gov/pubs/nsb20198/references"
    ]
   }
  }
