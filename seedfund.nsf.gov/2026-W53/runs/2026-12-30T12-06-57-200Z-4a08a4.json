@@ -1,0 +1,121 @@
+{
+ "runId": "2026-12-30T12-06-57-200Z-4a08a4",
+ "week": "2026-W53",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T12:06:57.634Z",
+ "scanned": [
+  "ed62f9fcb99b3961",
+  "dabb3b1886574e9f",
+  "38fa4b4f2b3b93d6",
+  "568cbb6bb5fc96ad",
+  "e45de4f26a0a387c",
+  "bdc67e209119b721",
+  "0fd9858e91e9abc5",
+  "9fcba7ab94423924",
+  "ee6a6c6e1ac3a617",
+  "4578607d256c0df6",
+  "a7c7793e4d649457",
+  "42057c8bf615c21a",
+  "835e8858d7219051",
+  "fac768d53130f8d4",
+  "8f98bf5573b6fdf1",
+  "0424e1b5a00b2e1d",
+  "fa557eee9016c27a",
+  "7d41e5964221228f",
+  "0e02824fd967697e",
+  "e769ba2b4b7931f6",
+  "0a95c1545fc2a9e1",
+  "ad9d4bbb6aff097a",
+  "1b37b7f5a8eeb4b4",
+  "ed91e9c6dbbdae17",
+  "66d62882f3e624bc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 115,
+  "checked": 115,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "http://www.apricityrobotics.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://seedfund.nsf.gov/awardees/phase-2/details?company=crookes-research-llc"
+    ]
+   },
+   {
+    "url": "http://www.ntact.com/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://seedfund.nsf.gov/portfolio/details?company=fas-holdings-group"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 25,
+  "deprecated-html": 2,
+  "resources": 25,
+  "images": 25,
+  "link-check": 25,
+  "alfa": 13,
+  "standards": 16,
+  "plain-language": 13,
+  "sustainability": 1,
+  "tech": 5,
+  "third-party": 1,
+  "security": 2,
+  "public-interest": 6,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 25,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T12:09:23.054Z"
+}
