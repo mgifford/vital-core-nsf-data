@@ -1,0 +1,261 @@
+{
+ "runId": "2026-12-30T15-00-48-390Z-168ce8",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T15:00:51.188Z",
+ "scanned": [
+  "a636a09a99cdaaea",
+  "b37fe26702056f75",
+  "4ded2e66d7110c57",
+  "c862a73dc1e2503c",
+  "902a19ceff265c3d",
+  "738a7704486e22ee",
+  "4fc804976f6e234a",
+  "eedfca58b15a14ba",
+  "47b3a83880094856",
+  "4aed120974538759",
+  "e5372356dbe36ea8",
+  "122dcad35fc21109",
+  "646e257cf96e9f14",
+  "6bb5b5a14989f125",
+  "cb0d944ea531960d",
+  "8f55d4936819bb42",
+  "3a3b191079c59172",
+  "1449a91fdc5b1300",
+  "25c50025bdd5ac6d",
+  "46d2ffba19a36e76",
+  "8bc9c6f1a53f5295"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 284,
+  "checked": 284,
+  "brokenCount": 20,
+  "broken": [
+   {
+    "url": "https://www.nsf.gov/cise/oac/ci2030/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-launch-advanced-cyberinfrastructure-coordination-ecosystem/nsf22-127"
+    ]
+   },
+   {
+    "url": "http://access.qltdclient.com/about/Contact",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-launch-advanced-cyberinfrastructure-coordination-ecosystem/nsf22-127"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cise/oac/ci2030/ACCI_CI2030Report_Approved_Pub.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/information/dcl-launch-advanced-cyberinfrastructure-coordination-ecosystem/nsf22-127"
+    ]
+   },
+   {
+    "url": "http://science360.gov/obj/video/c37d3c55-0f96-4efb-ae5f-73f13cb1f2a1",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://go.usa.gov/dKj",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://bit.ly/taQsQJ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://bit.ly/rT9kEI",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://go.usa.gov/pfP",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://bit.ly/w16ALZ",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://bit.ly/rIMF0K",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "https://arpa-e-foa.energy.gov/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/mps/dmr/unsolicited_proposals.jsp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/cgi-bin/good-bye?http://www.nih.gov",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://www.darpa.mil/NewsEvents/Releases/2015/01/07.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/div/index.jsp?div=OISE",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "https://community.apan.org/afosr/w/researchareas/7668.low-density-materials.aspx",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "https://community.apan.org/afosr/w/researchareas/7689.aerospace-materials-for-extreme-environments.aspx",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   },
+   {
+    "url": "https://new.nsf.gov/sbe/bcs/sample-proposal",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ca-ddrig-cultural-anthropology-program-doctoral-dissertation-research/505057/nsf24-605"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/pubs/2024/nsf24523/nsf24523.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/expandqise-office-hours-prospective-pis-copis-virtual"
+    ]
+   },
+   {
+    "url": "http://nspires.nasaprs.com/external/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/ceramics/5352/pd15-1774"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 10,
+  "deprecated-html": 3,
+  "resources": 21,
+  "images": 21,
+  "standards": 12,
+  "link-check": 21,
+  "plain-language": 5,
+  "sustainability": 3,
+  "third-party": 5,
+  "lighthouse": 2,
+  "security": 2,
+  "tech": 2,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T15:03:34.188Z"
+}
