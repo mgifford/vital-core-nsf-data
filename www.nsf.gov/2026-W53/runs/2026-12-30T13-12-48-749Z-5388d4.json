@@ -1,0 +1,318 @@
+{
+ "runId": "2026-12-30T13-12-48-749Z-5388d4",
+ "week": "2026-W53",
+ "domain": "www.nsf.gov",
+ "canonical": {
+  "origin": "https://www.nsf.gov",
+  "configured": "https://www.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T13:12:52.068Z",
+ "scanned": [
+  "d9fb46453e9d0965",
+  "5d18d329202d41ee",
+  "8d01608fbabe5ac2",
+  "29017bc3ff2c59ab",
+  "2ba2b9125f650d00",
+  "ea378038a2b8ca2f",
+  "6315ae54cd6321a0",
+  "a633b93794716e95",
+  "54aa3f64457387ff",
+  "bfd1d1f706bc4abf",
+  "511328246e1ea12c",
+  "126af7a098fdd69b",
+  "cc71fd80cbc20277",
+  "5443e58fadf558e4",
+  "2dafce406a6e8888",
+  "8d40da5737db4c37",
+  "ee41c84a5a70a0ea",
+  "3aae8be4f546afef",
+  "03b027d749c2cdc5",
+  "fa91fc8215ca523e",
+  "059643bf8bca4636",
+  "cd59501a112b3c37"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 313,
+  "checked": 313,
+  "brokenCount": 27,
+  "broken": [
+   {
+    "url": "http://www.us-eg-sgb.com/index.htm",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/smm-structural-materials-mechanics/13357/pd10-1635"
+    ]
+   },
+   {
+    "url": "http://www.vtti.vt.edu/ISPW/ISPW-2010.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/smm-structural-materials-mechanics/13357/pd10-1635"
+    ]
+   },
+   {
+    "url": "http://web.dcp.ufl.edu/obonyo/Summer%202009%20Workshop/earthbasedbricksworkshop.html",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/smm-structural-materials-mechanics/13357/pd10-1635"
+    ]
+   },
+   {
+    "url": "http://www.esf.org/activities/eurocores/running-programmes/s3t/esf-nsf-workshop-in-pizay.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/smm-structural-materials-mechanics/13357/pd10-1635"
+    ]
+   },
+   {
+    "url": "http://www.hucc.hokudai.ac.jp/~m16120/workshop2009/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/smm-structural-materials-mechanics/13357/pd10-1635"
+    ]
+   },
+   {
+    "url": "http://technion.ac.il/~sustain/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/smm-structural-materials-mechanics/13357/pd10-1635"
+    ]
+   },
+   {
+    "url": "http://www.cfs.psu.edu/NSF09_11-10.aspx",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/smm-structural-materials-mechanics/13357/pd10-1635"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/scisip/University_entrepreneurship_programs.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/scisip/Using_Narrative_and_Data_workshop_summary.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/scisip/SoBP_Symposium_report_final.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://davidhart.gmu.edu/wp-content/uploads/2011/05/GMU-SRI-SciSIP-workshop-report-SUMMARY.pdf",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/sbe/scisip/Challenges_and_Opportunities_Business_School_Research_Grants.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/scisip/scisip_prospec.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/scisip/bcs_sosp_wkshp_rpt.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/scisip/srs_innov_metrics_wkshp.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://www.nsf.gov/sbe/scisip/ses_sosp_wksp_rpt.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/scisip-science-science-innovation-policy/501084/pd09-7626"
+    ]
+   },
+   {
+    "url": "http://www.fastlane.nsf.gov/a1/newstan.htm",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/step-science-technology-engineering-mathematics-talent-expansion/5488/nsf03-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?iin127",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/step-science-technology-engineering-mathematics-talent-expansion/5488/nsf03-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?nsb9772",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/step-science-technology-engineering-mathematics-talent-expansion/5488/nsf03-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/grants/grants_gac.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/step-science-technology-engineering-mathematics-talent-expansion/5488/nsf03-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/step-science-technology-engineering-mathematics-talent-expansion/5488/nsf03-548/solicitation"
+    ]
+   },
+   {
+    "url": "http://www.ehr.nsf.gov/ehr/due/links/other_programs.asp",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/step-science-technology-engineering-mathematics-talent-expansion/5488/nsf03-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/cgi-bin/getpub?gpm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/step-science-technology-engineering-mathematics-talent-expansion/5488/nsf03-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/ebulletin",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/step-science-technology-engineering-mathematics-talent-expansion/5488/nsf03-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://www.nsf.gov/home/cns/start.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/funding/opportunities/step-science-technology-engineering-mathematics-talent-expansion/5488/nsf03-548/solicitation"
+    ]
+   },
+   {
+    "url": "https://bit.ly/healy-website",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/live-arctic-understanding-dynamic-ocean-aboard-uscgc-healy"
+    ]
+   },
+   {
+    "url": "https://nsf.zoomgov.com/webinar/register/WN_9pXcccjyQZ2TBHdY24Q6LA",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.nsf.gov/events/funding-opportunity-webinar-human-networks-data-science"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 21,
+  "alfa": 12,
+  "plain-language": 12,
+  "resources": 21,
+  "images": 21,
+  "standards": 14,
+  "tech": 4,
+  "link-check": 21,
+  "third-party": 7,
+  "security": 6,
+  "public-interest": 5,
+  "sustainability": 3,
+  "deprecated-html": 1,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 21,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T13:16:17.140Z"
+}
