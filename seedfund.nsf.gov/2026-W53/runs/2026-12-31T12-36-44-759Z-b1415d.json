@@ -1,0 +1,98 @@
+{
+ "runId": "2026-12-31T12-36-44-759Z-b1415d",
+ "week": "2026-W53",
+ "domain": "seedfund.nsf.gov",
+ "canonical": {
+  "origin": "https://seedfund.nsf.gov",
+  "configured": "https://seedfund.nsf.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-31T12:36:45.540Z",
+ "scanned": [
+  "282c40803e9a7c71",
+  "7528cf7d8cc8b7e8",
+  "472cd37e0568ed5f",
+  "93f39093e01b69fc",
+  "485c5d4006259fdd",
+  "0d062ee67a13c2c6",
+  "98eae8878950c6e3",
+  "911c4aee34b0aa5a",
+  "ee69d67c0e9e3cd1",
+  "cbc187adecb5df78",
+  "c29326a6d13e0f78",
+  "cdc17a1608f6c13a",
+  "77daa1d3dda690e0",
+  "0d9090bf68b2e177",
+  "93a72803a6bb6a67",
+  "13ba887826816d7b",
+  "72f6fbee2733615b",
+  "989bb62d6df4e31a",
+  "64162c61e68ec4e9",
+  "d4ad11c3d6bc5e88"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core-nsf; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "linkCheck": {
+  "total": 99,
+  "checked": 99,
+  "brokenCount": 0,
+  "broken": []
+ },
+ "enginesRun": {
+  "axe": 20,
+  "plain-language": 8,
+  "resources": 20,
+  "images": 20,
+  "standards": 13,
+  "third-party": 5,
+  "link-check": 20,
+  "public-interest": 1,
+  "alfa": 6,
+  "sustainability": 2,
+  "deprecated-html": 2,
+  "tech": 2,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 20,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-31T12:38:58.816Z"
+}
